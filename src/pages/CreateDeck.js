@@ -30,6 +30,7 @@ import { matchesFilters, hasActiveFilters, getCost, getDetails, sameNameCards, c
 import { allTokens } from "../decks/AllTokens";
 import { getCardNoFromName } from "../decks/getCards";
 import { doubleEvoOtherSide, isDoubleEvo } from "../decks/doubleEvo";
+import { cardNameZh, cardEffectZh } from "../decks/zh";
 import cardPrintings from "../decks/cardPrintings.json";
 import jpCardMap from "../decks/jpCardMap.json";
 import FilterBar from "../components/deckbuilder/FilterBar";
@@ -517,14 +518,18 @@ export default function CreateDeck() {
         return !!f && f.has(buttonFilterSet);
       });
     }
-    // Search matches the card name OR its effect text, so e.g. "Storm" surfaces
-    // every card whose ability text mentions it, not just cards named "Storm".
+    // 搜索同时匹配英文与中文的卡名/效果文本。
+    // 例如 "Storm"、"疾驰"、"苏恩" 都能找到对应的卡。
     const q = search.trim().toLowerCase();
     if (q) {
       names = names.filter((n) => {
         if (n.toLowerCase().includes(q)) return true;
+        const zhName = cardNameZh(n);
+        if (zhName && zhName.toLowerCase().includes(q)) return true;
         const eff = (getDetails(n) || {}).effect;
-        return !!eff && eff.toLowerCase().includes(q);
+        if (eff && eff.toLowerCase().includes(q)) return true;
+        const zhEff = cardEffectZh(n);
+        return !!zhEff && zhEff.toLowerCase().includes(q);
       });
     }
     // Rarity is applied per-mode below (per-name when deduping, per-printing
@@ -734,7 +739,7 @@ export default function CreateDeck() {
   // CORS headers, so the browser can't call it directly) and fill the builder.
   const handleDecklogImport = async () => {
     const code = extractDecklogCode(decklogCode);
-    if (!code) { setDecklogError("Enter a decklog code or URL."); return; }
+    if (!code) { setDecklogError("请输入 decklog 分享码或链接。"); return; }
     setDecklogLoading(true); setDecklogError("");
     try {
       const base = SERVER_URL.replace(/\/$/, "");
@@ -769,7 +774,7 @@ export default function CreateDeck() {
       collect(data.list, mainNames);
       collect(data.sub_list, evoNames);
       if (mainNames.length === 0 && evoNames.length === 0) {
-        throw new Error("None of this deck's cards were recognised.");
+        throw new Error("未能识别该卡组中的任何卡牌。");
       }
       applyImportedDeck(mainNames, evoNames);
       // Replace the art map to match the freshly imported deck (applyImportedDeck
@@ -781,14 +786,14 @@ export default function CreateDeck() {
       if (data.title && !name) setName(data.title);
       if (missing.length) {
         setDecklogError(
-          `Imported, but ${missing.length} card(s) weren't recognised and were skipped.`,
+          `已导入，但有 ${missing.length} 张卡牌未能识别，已被跳过。`,
         );
       } else {
         setOpenImport(false);
         setDecklogCode("");
       }
     } catch (e) {
-      setDecklogError(e.message || "Failed to import from decklog.");
+      setDecklogError(e.message || "从 decklog 导入失败。");
     } finally {
       setDecklogLoading(false);
     }
@@ -933,7 +938,7 @@ export default function CreateDeck() {
       <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 16px", color: COLORS.text }}>
         <div style={{ display: "flex", alignItems: "center", cursor: "pointer", gap: 4 }} onClick={() => navigate("/")}>
           <ReplyIcon sx={{ fontSize: 30 }} />
-          <span style={{ fontFamily: FONT, fontSize: 16 }}>Home</span>
+          <span style={{ fontFamily: FONT, fontSize: 16 }}>主页</span>
         </div>
         <div style={{ flex: 1 }} />
         {/* On mobile the deck column is hidden; this button opens it as a modal. */}
@@ -943,7 +948,7 @@ export default function CreateDeck() {
             startIcon={<StyleIcon />}
             sx={{ color: COLORS.text, borderColor: COLORS.border, fontFamily: FONT, textTransform: "none" }}
           >
-            Deck ({deck.length})
+            卡组 ({deck.length})
           </Button>
         )}
       </div>
@@ -1042,7 +1047,7 @@ export default function CreateDeck() {
         >
           <div style={{ display: "flex", flexDirection: "column", height: "100%" }}>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "10px 14px", borderBottom: `1px solid ${COLORS.border}` }}>
-              <span style={{ fontFamily: FONT, color: COLORS.text, fontSize: 18, fontWeight: 700 }}>Deck</span>
+              <span style={{ fontFamily: FONT, color: COLORS.text, fontSize: 18, fontWeight: 700 }}>卡组</span>
               <IconButton onClick={() => setMobileDeckOpen(false)} sx={{ color: COLORS.text }}>
                 <CloseIcon />
               </IconButton>
@@ -1056,16 +1061,16 @@ export default function CreateDeck() {
 
       {/* import dialog */}
       <Dialog open={openImport} onClose={() => setOpenImport(false)} PaperProps={{ component: "form" }} fullWidth maxWidth="sm">
-        <DialogTitle>Import Deck</DialogTitle>
+        <DialogTitle>导入卡组</DialogTitle>
         <DialogContent>
-          <DialogContentText sx={{ fontWeight: 600 }}>From decklog</DialogContentText>
+          <DialogContentText sx={{ fontWeight: 600 }}>从 decklog 导入</DialogContentText>
           <DialogContentText sx={{ fontSize: 13 }}>
-            Paste a bushiroad decklog code or share URL — English or Japanese (e.g.
-            https://decklog-en.bushiroad.com/view/26JXU or https://decklog.bushiroad.com/view/4UUZP).
+            粘贴 bushiroad decklog 的分享码或链接——英文站或日文站均可（例如
+            https://decklog-en.bushiroad.com/view/26JXU 或 https://decklog.bushiroad.com/view/4UUZP）。
           </DialogContentText>
           <div style={{ display: "flex", gap: 8, alignItems: "flex-start", marginTop: 6 }}>
             <TextField
-              autoFocus margin="dense" fullWidth variant="standard" placeholder="decklog code or URL"
+              autoFocus margin="dense" fullWidth variant="standard" placeholder="decklog 分享码或链接"
               value={decklogCode}
               onChange={(e) => { setDecklogCode(e.target.value); setDecklogError(""); }}
               onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); handleDecklogImport(); } }}
@@ -1076,7 +1081,7 @@ export default function CreateDeck() {
               variant="contained" sx={{ mt: 1, flexShrink: 0, whiteSpace: "nowrap" }}
               startIcon={decklogLoading ? <CircularProgress size={16} color="inherit" /> : null}
             >
-              {decklogLoading ? "Loading…" : "Import"}
+              {decklogLoading ? "加载中…" : "导入"}
             </Button>
           </div>
           {decklogError && (
@@ -1087,14 +1092,14 @@ export default function CreateDeck() {
 
           <Divider sx={{ my: 2 }} />
 
-          <DialogContentText sx={{ fontWeight: 600 }}>Paste a decklist</DialogContentText>
-          <DialogContentText sx={{ fontSize: 13 }}>Count + card name per line; a blank line separates main and evolve.</DialogContentText>
+          <DialogContentText sx={{ fontWeight: 600 }}>粘贴卡组列表</DialogContentText>
+          <DialogContentText sx={{ fontSize: 13 }}>每行格式为：数量 卡牌名；主卡组与进化卡组之间用一个空行分隔。</DialogContentText>
           <TextField required margin="dense" fullWidth multiline variant="standard"
             value={importTextFieldVal} onChange={(e) => setImportTextFieldVal(e.target.value)} />
         </DialogContent>
         <DialogActions>
-          <Button onClick={handleDeckImport}>Submit</Button>
-          <Button onClick={handleClearImport}>Clear</Button>
+          <Button onClick={handleDeckImport}>提交</Button>
+          <Button onClick={handleClearImport}>清空</Button>
         </DialogActions>
       </Dialog>
 
@@ -1103,7 +1108,7 @@ export default function CreateDeck() {
         autoHideDuration={3000} onClose={() => setOpenSnack(false)}
         action={<IconButton size="small" color="inherit" onClick={() => setOpenSnack(false)}><CloseIcon fontSize="small" /></IconButton>}
       >
-        <SnackbarContent sx={{ backgroundColor: COLORS.glow }} message="Copied decklist to clipboard" />
+        <SnackbarContent sx={{ backgroundColor: COLORS.glow }} message="卡组列表已复制到剪贴板" />
       </Snackbar>
     </div>
   );

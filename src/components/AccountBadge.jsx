@@ -33,10 +33,10 @@ export default function AccountBadge({ style }) {
       <button
         onClick={signInWithDiscord}
         style={{ ...panelStyle, ...style }}
-        title="Sign in with Discord to store your decks in the cloud"
+        title="登录 Discord，将你的卡组保存到云端"
       >
         <img src={discordLogo} alt="" height={26} style={{ display: "block" }} />
-        SIGN IN
+        登录
       </button>
     );
   }
@@ -61,11 +61,11 @@ export default function AccountBadge({ style }) {
           textOverflow: "ellipsis",
         }}
       >
-        {discordName(user) || "Signed in"}
+        {discordName(user) || "已登录"}
       </span>
       <button
         onClick={signOut}
-        title="Sign out (back to this device's local decks)"
+        title="退出登录（回到本设备的本地卡组）"
         style={{
           background: "none",
           border: "none",

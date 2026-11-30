@@ -1,0 +1,422 @@
+{
+ "#UNICUS": {
+  "effect": "When playing this card, banish 3 Cute cards, 3 Cool cards, and 3 Passion cards from your cemetery: This card costs 9 less to play. ---------- Storm. Bane. Ward."
+ },
+ "* (Asterisk)": {
+  "effect": "Strike - Select an enemy follower on the field and deal it 2 damage. [act] [cost01], Lesson (1): Give this follower Storm."
+ },
+ "A Horrible Night TOKEN": {
+  "effect": "This can't be played if you've played another A Horrible Night this turn. ---------- For the rest of this turn, whenever your leader loses defense, deal 1 damage to each enemy leader and give your leader [defense]+1."
+ },
+ "Adelle, Jealous Dragon TOKEN": {
+  "effect": "Whenever an Ian, Dragon Buster is put from your field into the cemetery, deal 5 damage to each enemy leader."
+ },
+ "Adorn with Jewels TOKEN": {
+  "effect": "For the rest of this turn, you may play cards from your banished zone."
+ },
+ "Aftershock TOKEN": {
+  "effect": "Whenever a Draconic Duelist follower is put onto your field, place a lightning counter on this card. [act] [engage]: Select a [dragoncraft] follower on your field and give it [attack]+2. Activate only if this card has at least 5 lightning counters. [act] [engage]: Select an enemy follower on the field. Destroy it and deal 3 damage to its leader. Activate only if this card has at least 10 lightning counters."
+ },
+ "Akari & Akira": {
+  "effect": "Rush. [fanfare] Bury the top 3 cards of your deck. If you buried a Cute card, give your leader [defense]+2. If you buried a Cool card, give this Assail. If you buried a Passion card, give this [attack]+2."
+ },
+ "Akari Tsujino [Brand New!] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "All-Access Search TOKEN": {
+  "effect": "Place 3 gigabyte counters on each Gigabyte Blade on your field. Draw 2 cards."
+ },
+ "Anne's Summoning TOKEN": {
+  "effect": "Rush. Ward. [fanfare] Give your leader [defense]+2. At the start of your main phase, banish this card."
+ },
+ "Arcane Personnel Carrier TOKEN": {
+  "effect": "[act] Bury this card: Select a follower on your field. Give it Ward and, if it's a Wasteland follower, [defense]+1."
+ },
+ "Arisu Tachibana [Ikenai GO AHEAD] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Armored Tentacle TOKEN": {
+  "effect": "Ward. [lastwords] Give your leader [defense]+4."
+ },
+ "Assault Tentacle TOKEN": {
+  "effect": "Storm. [lastwords] Select an enemy follower on the field and deal it 4 damage."
+ },
+ "Astaroth's Reckoning TOKEN": {
+  "effect": "Change each enemy leader's defense to 1."
+ },
+ "Asuka Ninomiya [Gentle Evening]": {
+  "effect": "While there are at least 3 Cool followers on your field, this has Storm. [fanfare] [cost02], Lesson (1): Search your deck for a follower with \"Ranko Kanzaki\" in its name, put it into your EX area, then shuffle. It costs 4 less to play this turn."
+ },
+ "BRIGHT:LIGHTS": {
+  "effect": "[fanfare] Search your deck for a 3-cost follower and 1-cost follower, summon them, then shuffle your deck. Whenever another iM@S CG follower is put onto your field, select an enemy follower on the field and deal it 2 damage."
+ },
+ "Blood Arts TOKEN": {
+  "effect": "Deal 1 damage to your leader and each enemy follower on the field. Give each Aluzard, Timeworn Vampire on your field [attack]+1 and Drain, then give them [attack]+3/[defense]+3 if there are 3 faceup evolved followers named Aluzard, Timeworn Vampire in your evolve deck."
+ },
+ "Bullet Bike TOKEN": {
+  "effect": "[act] Bury this card: Select a follower on your field. Give it Rush and, if it's a Wasteland follower, [attack]+1."
+ },
+ "Carbuncle's Sparkle TOKEN": {
+  "effect": "Choose one. (1) Select a follower on the field and return it to its owner's hand. (2) Give your leader [defense]+4. (3) Draw 2 cards."
+ },
+ "Celestial Shikigami TOKEN": {
+  "effect": "Aura."
+ },
+ "Coco, Left Paw Hellhound TOKEN": {
+  "effect": "[lastwords] Give your leader [defense]+2. Bury the top card of your deck."
+ },
+ "Cool Pendant TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Cool Tiara TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Crest: Wilbert, Desolate Paladin TOKEN": {
+  "effect": "[act] [cost00]: Select a follower with Ward on your field and, if there are at least 3 followers with Ward on your field, give it [attack]+1/[defense]+1. If there are at least 5, give [attack]+2/[defense]+2 instead. Activate only once per turn"
+ },
+ "Curse of Suffering TOKEN": {
+  "effect": "Deal 2 damage to each enemy leader, each enemy follower, and each Amaryllis, the Princess on your field."
+ },
+ "Curse of the Black Dragon TOKEN": {
+  "effect": "This can't be played unless Overflow is active for you. At the start of your end phase, if this is in your EX area and Overflow isn't active for you, deal 1 damage to your leader. ---------- Select a Rowen, Dragon Lance on your field and give it \"If this would deal damage, it deals that much plus 1 instead\" for the rest of this turn."
+ },
+ "Cute Pendant TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Cute Tiara TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Cyclical Guidance TOKEN": {
+  "effect": "Select up to X enemy followers on the field. Deal them each 5 damage and give each Academic follower on your field [attack]+1[defense]+1. X equals the number of time your leader has gained defense this turn."
+ },
+ "Darkest Desire TOKEN": {
+  "effect": "As an additional cost to play this card, bury 2 followers. ---------- Deal 2 damage to each enemy leader. Give your leader [defense]+2."
+ },
+ "Demon of Purgatory TOKEN": {
+  "effect": "Ward. [fanfare] Select an enemy follower on the field and deal it 6 damage."
+ },
+ "Diurnal Slumber TOKEN": {
+  "effect": "Select up to 3 Togh Keyoh cards in your cemetery with different names that cost 2 or less and add them to your hand."
+ },
+ "Dutiful Steed TOKEN": {
+  "effect": "[act] Bury this card: Select a follower on your field and, if it's a Wasteland follower, give it [attack]+1/[defense]+1."
+ },
+ "Elements of Creation TOKEN": {
+  "effect": "Spellchain (10) - Deal 7 damage to each enemy leader. Give your leader [defense]+7."
+ },
+ "Eve Santaclaus [Holy Night Miracle]": {
+  "effect": "[fanfare] Look at the top 2 cards of your deck. You may put any number of them on the top of your deck in any order. Put the rest on the bottom of your deck in any order. [act] Lesson (2): Look at the top card of your deck. If it's an iM@S CG card, you may reveal it and add it to your hand. Activate only once per turn."
+ },
+ "Flame General's Regalia TOKEN": {
+  "effect": "Whenever a follower on your field evolves, select an enemy follower on the field and deal it 2 damage. [act] [cost01], [engage], bury this: Select a Commander follower on your field and give it \"Strike - Deal 2 damage to each enemy leader.\""
+ },
+ "Fortuna Regina Evolved": {
+  "effect": "On Evolve - Look at the top 4 cards of your deck. You may put one of them into your EX area. Bury the rest. [act] [cost01], Lesson (2): Select up to 2 enemy followers on the field and deal them 2 damage."
+ },
+ "Gale Arrow TOKEN": {
+  "effect": "Select an enemy follower on the field. Combo (3) - Deal it 2 damage."
+ },
+ "Gargantuan Ghost TOKEN": {
+  "effect": "Ward. At the start of your main phase, banish this card."
+ },
+ "Gilded Blade TOKEN": {
+  "effect": "Select an enemy follower on the field. Deal it 2 damage and, if there are at least 10 cards in opponents' cemeteries, deal 2 damage to its leader."
+ },
+ "Gilded Boots TOKEN": {
+  "effect": "Select a Thief follower on your field and give it Rush. If there are at least 10 cards in opponents' cemeteries, give Storm instead."
+ },
+ "Gilded Goblet TOKEN": {
+  "effect": "Give your leader [defense]+1. If there are at least 10 cards in opponents' cemeteries, give [defense]+2 instead."
+ },
+ "Ginger's Curse TOKEN": {
+  "effect": "Select an enemy follower on the field. It loses all abilities. Change its attack and defense to 1."
+ },
+ "Hagoromo Komachi": {
+  "effect": "When playing this card, discard 3 iM@S CG cards: This card costs 6 less to play. ---------- [fanfare] Select an enemy follower on the field. Deal it 4 damage and draw 2 cards."
+ },
+ "Holy Cavalier TOKEN": {
+  "effect": "Ward. Whenever this gains 🗡️, give it Rush."
+ },
+ "Holy Kitty Evolved": {
+  "effect": "(No text.)"
+ },
+ "Kaede Takagaki [Nation Blue] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Kyoko Igarashi [Love Letter] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Lelouch, Righteous Emperor": {
+  "effect": "[fanfare] Necrocharge (10): Select up to 2 [abysscraft] followers that cost 2 play points or less in your cemetery and put them onto your field. Give each other follower on your field [attack]+1/[defense]+1. NC (20): Give [attack]+3/[defense]+3 instead. While this card is on your field, each [abysscraft] follower on your field has Rush."
+ },
+ "Lilium's Dragon TOKEN": {
+  "effect": "Rush. Assail. Follower Strike - Change the enemy follower's attack and defense to 1."
+ },
+ "Lilium's Hatchling TOKEN": {
+  "effect": "Ward. [lastwords] Give your leader [defense]+1."
+ },
+ "Looking Smart! TOKEN": {
+  "effect": "Select an enemy follower on the field. Deal it 2 damage, draw a card, then discard a card."
+ },
+ "Luna's Doll TOKEN": {
+  "effect": "[fanfare] Bury the top 2 cards of your deck. [act] [engage], bury this: Draw a card. Activate only if there are at least 10 cards in your cemetery."
+ },
+ "Lyelth's Marionette TOKEN": {
+  "effect": "While this card is on the field, its name is also Puppet. Storm. Bane. Ward."
+ },
+ "Magitrain TOKEN": {
+  "effect": "[act] [cost01], [engage] any number of followers that cost a total of 5 or more on your field: Maneuver this card. (For the rest of this turn, it becomes a follower with [attack]4/[defense]5.) Rush. Strike - Select an engaged enemy follower on the field. Destroy it and give your leader [defense]+2."
+ },
+ "Medusiana TOKEN": {
+  "effect": "Rush. Assail. Bane. [fanfare] Give your leader [defense]+X, where X equals the number of Demon followers on your field. [lastwords] Each opponent buries a follower."
+ },
+ "Mercurial Might TOKEN": {
+  "effect": "[quick] If your leader would take damage this turn, it takes that much minus 1 instead. Draw a card."
+ },
+ "Mika & Rika": {
+  "effect": "[fanfare] Search your deck for an iM@S CG spell, put it into your EX area, then shuffle. It costs 3 less to play this turn. [act] Lesson (1): Select an iM@S CG spell in your cemetery and put it into your EX area. It costs 3 less to play this turn. Activate only if there are at least 10 Passion cards in your cemetery, and only once per turn."
+ },
+ "Mimi, Right Paw Hellhound TOKEN": {
+  "effect": "[lastwords] Select an enemy follower on the field. Deal it 2 damage and bury the top card of your deck."
+ },
+ "Minami Nitta [Goddess by the Sunlit Sea]": {
+  "effect": "[fanfare] Search your deck for a follower with \"Anastasia\" in its name, put it into your EX area, then shuffle. It costs 3 less to play this turn. [act] Lesson (1), [engage]: Select an enemy follower on the field and engage it. It doesn't refresh during its controller's next start phase."
+ },
+ "Miyu Mifune [Parfum Géranium]": {
+  "effect": "[fanfare] Search your deck for a 1-cost iM@S CG follower, summon it, then shuffle. [act] [cost01], Lesson (1), [engage]: Search your deck for a 1-cost iM@S CG follower, summon it, then shuffle."
+ },
+ "Mysterian Missile TOKEN": {
+  "effect": "Select an enemy follower on the field and deal it 3 damage. If there are at least 10 Academic cards in your cemetery, deal 2 damage to its leader."
+ },
+ "Nozomi, Chika & Tsumugi": {
+  "effect": "[Union Burst][fanfare] Search your deck for an amulet, reveal it, add it to your hand, then shuffle. ---------- [act] [engage] an amulet on your field: Select an enemy follower on the field and deal it 1 damage. [act] [engage], bury 3 amulets: Select an enemy follower on the field. Deal 3 damage to it and its leader."
+ },
+ "One-Tailed Fox TOKEN": {
+  "effect": "Rush. Ward."
+ },
+ "Paper Shikigami TOKEN": {
+  "effect": "[lastwords] Draw a card. Discard a card."
+ },
+ "Passion Pendant TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Passion Tiara TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Quadra Magic TOKEN": {
+  "effect": "Spellchain (5) - This costs 1 less to play. ---------- Select up to 2 enemy followers on the field and deal them 2 damage. Put an Elements of Creation token into your EX area."
+ },
+ "Ranko Kanzaki [Nation Blue] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Ranko Kanzaki [Princess in White]": {
+  "effect": "Ward. [fanfare] Select an enemy follower on the field and destroy it. Necrocharge (5) - Give your leader [defense]+3. NC (10) - Deal 3 damage to each enemy leader. [act] Lesson (1): Draw a card. Activate only once per turn."
+ },
+ "Ranpha & Misora": {
+  "effect": "[Union Burst][fanfare] Select an enemy follower on the field. Deal it 5 damage and, if this wasn't put onto the field from hand, recover 2 play points. ---------- Whenever a [Union Burst] ability of another follower on your field is executed, choose 1 that you haven't chosen this turn. (1) Deal 2 damage to each enemy leader. (2) Give your leader [defense]+2."
+ },
+ "Resentful Blaze TOKEN": {
+  "effect": "Choose one. (1) Select an enemy follower on the field and deal it 4 damage. (2) Select 2 enemy followers on the field and, if there are at least 15 Academic cards in your cemetery, deal them 4 damage."
+ },
+ "Riamu Yumemi [Shout It to the World]": {
+  "effect": "[fanfare] Deal 7 damage to each enemy follower on the field. If there are at least 3 Cute cards, at least 3 Cool cards, and at least 3 Passion cards in your cemetery, give this Storm and recover 1 play point. [q][act] [cost01], Lesson (1), discard this: Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Rin & Mio": {
+  "effect": "Storm. [fanfare] Lesson (2): Select an enemy follower on the field and deal it damage equal to the number of Cool followers on your field."
+ },
+ "Rulenye, Echoing Scream TOKEN": {
+  "effect": "Rush. Assail."
+ },
+ "Sachiko Koshimizu [Lunatic Show] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Seeds of Salvation TOKEN": {
+  "effect": "Draw a card. You may turn any number of faceup evolved followers in your evolve deck facedown. Gain 1 Evolution Point."
+ },
+ "Shin Sato [Gutsy☆Reporter] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Silent Rider TOKEN": {
+  "effect": "Storm."
+ },
+ "Sootspawn TOKEN": {
+  "effect": "Ward. [lastwords] Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Storm Arrow TOKEN": {
+  "effect": "Combo (5) - Deal 2 damage to each enemy leader."
+ },
+ "SugarSugar☆Mi〜n Evolved": {
+  "effect": "On Evolve - Select a follower that costs 8 or less in your cemetery and summon it."
+ },
+ "Tidal Tyranny TOKEN": {
+  "effect": "Select an enemy follower on the field and deal it 4 damage. If Overflow is active for you, deal 6 damage instead."
+ },
+ "Twilight Blade TOKEN": {
+  "effect": "As an additional cost to play this card, engage a Lecia, Sky Saber and Nano, the Dawnblade on your field. ---------- Deal 10 damage to each enemy leader and enemy follower on the field."
+ },
+ "Uzuki Shimamura [Magical New Me]": {
+  "effect": "[fanfare] Search your deck for an iM@S CG card not named Uzuki Shimamura [Cinderella Girl], put it into your EX area, then shuffle. If there are at least 5 Cute cards in your cemetery, search for up to 2 instead. [act] Lesson (1): Select an iM@S CG card in your EX area and give it \"This costs 5 less to play.\" Activate only once per turn."
+ },
+ "Val, Trusty Getaway Car TOKEN": {
+  "effect": "[act] [engage] a Bunny & Baron, Specter Duo on your field: Maneuver this card. (For the rest of this turn, it becomes a follower with [attack]3/[defense]3.) [act] [cost01], [engage] 2 followers on your field: Maneuver this card. Storm. Strike - If there's another Wasteland follower on your field, draw a card."
+ },
+ "Verdant Prayer TOKEN": {
+  "effect": "Look at the top 7 cards of your deck. You may summon up to 3 Academic and/or Beast followers that cost a total of 5 or less from among them. Put the rest on the bottom of your deck in any order. Give each follower on your field [attack]+1/[defense]+1."
+ },
+ "Wolfling's Struggle TOKEN": {
+  "effect": "Select an enemy follower on the field. Deal it 1 damage, and you may discard a card. If you do, bury the top card of your deck."
+ },
+ "Youthful Strike TOKEN": {
+  "effect": "Select an enemy follower on the field and a Togh Keyoh follower on your field. Destroy the first follower and give the second Storm."
+ },
+ "Yuki Himekawa [Challengers' Cheer]": {
+  "effect": "Storm. [fanfare] Deal 4 damage to each enemy follower on the field. If the total cost of Passion cards on your field is 10 or more, deal 8 damage instead. If 20 or more, deal 4 damage to each enemy leader."
+ },
+ "Yuni, Chloe & Chieru": {
+  "effect": "[Union Burst][fanfare] Search your deck for up to 2 Friendship Club cards with different names that cost 2 or less, put them into your EX area, then shuffle. They cost 2 less to play this turn. ---------- Whenever a [Union Burst] ability of another follower on your field is executed, the next PriConne spell you play this turn costs 2 less."
+ },
+ "Yuuki Otokura [Ripples of My Heart]": {
+  "effect": "[fanfare] Select an enemy follower on the field and give it [attack]-3/[defense]-3. If there's another Cute follower on your field, give [attack]-5/[defense]-5 instead. [act] [cost00]: Give this Storm. Put a Magical Item token into your EX area. Activate only if there are at least 10 Cute cards in your cemetery, and only once per turn."
+ },
+ "miroir": {
+  "effect": "[fanfare] Banish two 1-cost cards from your cemetery: Choose up to 2 of the following. (1) Select an enemy follower on the field and destroy it. (2) Deal 2 damage to each enemy leader. (3) Draw a card. Discard a card. [act] [cost01], Lesson (1): Give this follower Rush."
+ },
+ "Affection Oath": {
+  "effect": "[quick]. Select an enemy follower on the field. Deal it 2 damage, put a Light Quartz token into your EX area, and, you may discard a 5-cost Granblue follower. If you do, search your deck for a Vira, Knight Fanatic, reveal it, add it to your hand, then shuffle."
+ },
+ "Aglovale, Lord of Frost": {
+  "effect": "[fanfare] Deal each enemy follower on the field damage equal to the number of followers in your cemetery with Quick-Activate. Quick-[act] [cost03], discard this: Select an enemy follower on the field and destroy it."
+ },
+ "Airi Totoki [Anniversary Princess]": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] [cost01], Lesson (1), discard a Passion card: Select an enemy follower on the field and deal it 3 damage."
+ },
+ "Albacore": {
+  "effect": "[fanfare] Select an enemy card on the field and destroy it. [act] [engage], bury this: Put a Dark Quartz token into your EX area. Draw a card. Activate only if you've discarded a Dark card this turn."
+ },
+ "Alchemic Flare": {
+  "effect": "When this is revealed from your hand, put a Fire Quartz token into your EX area. Select an enemy follower on the field. Deal it 4 damage and put a Fire Quartz token into your EX area."
+ },
+ "Aliza, Pugilist Princess": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Look at the top card of your deck. If it's a Fire card, you may reveal it and add it to your hand."
+ },
+ "Aliza, Pugilist Princess Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and engage it. Strike - Put a Fire Quartz token into your EX area."
+ },
+ "Amaterasu": {
+  "effect": "Ward. Whenever this card becomes engaged, give your leader [defense]+1. If there's a Tsukuyomi on your field, give [defense]+2 instead."
+ },
+ "Anastasia [All-Out Vacation]": {
+  "effect": "[fanfare] Recover 2 play points. Whenever you play a card during your turn, if it's the 3rd you've played this turn, recover 2 play points. If it's the 5th, give each follower on your field [attack]+1/[defense]+1."
+ },
+ "Anre, the Enlightened One": {
+  "effect": "Ward. Full Uncap Unlocked. When this becomes uncapped, draw a card, then discard a card. When this becomes fully uncapped, select an enemy follower on the field and deal it 4 damage. Quick-[act] [cost01], [engage]: Give your leader [defense]+1."
+ },
+ "Anthuria, Toe-Tapping Torch": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Reveal 3 Fire cards from your hand: Put a Fire Quartz token into your EX area. Give your leader [defense]+2."
+ },
+ "Anthuria, Toe-Tapping Torch Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field. Deal it 3 damage and put a Fire Quartz token into your EX area."
+ },
+ "Arcane Personnel Carrier": {
+  "effect": ""
+ },
+ "Ars Gloria": {
+  "effect": "Look at the top 4 cards of your deck. You may reveal an Earth, Light, or Dark card from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Ars Magna TOKEN": {
+  "effect": "Select an enemy follower on your field. Deal 2 damage to it and its leader and give your leader [defense]+2."
+ },
+ "Arthur, Slumbering Dragon": {
+  "effect": "While followers you control have become uncapped and/or fully uncapped at least 3 times this turn, this has Rush, Assail, and, Bane. [fanfare] If there are no cards named Mordred, Slumbering Lion on your field, search your deck for a Mordred, Slumbering Lion, summon it, then shuffle."
+ },
+ "Arulumaya, Mystic Seer": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Put an Earth Quartz token into your EX area. Give your leader [defense]+2. You may turn a facedown evolved Earth follower in your evolve deck faceup."
+ },
+ "Arulumaya, Mystic Seer Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field. Deal it damage equal to the number of faceup evolved Earth followers in your evolve deck and put an Earth Quartz token into your EX area."
+ },
+ "Asuka Ninomiya [Saite Jewel] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Ayer, Ashen Brawler": {
+  "effect": "Rush. [fanfare] You may turn a facedown evolved Earth follower in your evolve deck faceup. Then, if there are at least 4 faceup evolved Earth followers in your evolve deck, give this [attack]+2 and Assail. Strike - Draw a card."
+ },
+ "Ayumi": {
+  "effect": "[Union Burst] Strike - Select an enemy follower on the field. It doesn't refresh during its controller's next start phase."
+ },
+ "Bai Ze TOKEN": {
+  "effect": "Rush. Assail. Ward. Quick-[act] [cost01]: Give your leader [defense]+2. Activate only once per turn."
+ },
+ "Beachside Memories": {
+  "effect": "[quick] Select an enemy follower on the field. Deal it 5 damage and, if there's a Passion follower on your field, draw a card."
+ },
+ "Beatrix, Undying Blue": {
+  "effect": "Storm. When this becomes uncapped, choose 1. (1) Search your deck for a Zeta, Crimson Lancer, summon it, then shuffle. (2) Recover 4 play points."
+ },
+ "Bullet Bike": {
+  "effect": ""
+ },
+ "Cagliostro, Adorable Genius": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] If you have at least 7 max play points, put an Ars Magna and Gold Brick token into your EX area. [act] [engage], discard a Granblue card: Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Cagliostro, Adorable Genius Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 2 damage. [act] [engage], discard a Granblue card: Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Call of the Guild": {
+  "effect": "Look at the top 4 cards of your deck. You may put a PriConne follower from among them into your EX area. Put the rest on the bottom of your deck in any order."
+ },
+ "Camieux, Gunpowder Gal TOKEN": {
+  "effect": "Rush. Assail. [lastwords] Deal 2 damage to each enemy leader."
+ },
+ "Cassius, Sky-Yearning Arrival": {
+  "effect": "[fanfare] Draw a card. If there are at least 7 followers in your cemetery with Quick-Activate, recover 3 play points. Quick-[act] [cost01], discard this: Look at the top 3 cards of your deck. You may reveal a follower with Quick-[act] from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Celeste Omega": {
+  "effect": "Once per turn, when you discard a Dark card, select an enemy follower on the field and deal it 1 damage. [act] [engage], discard a Dark card: Look at the top card of your deck. You may put it on the bottom of your deck."
+ },
+ "Chie Sasaki [Step to Mirai] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Chloe, What a Gal": {
+  "effect": "[fanfare] Discard a Dark card: Draw a card. [act] [engage]: Select a Dark card in your cemetery and put it on the bottom of your deck."
+ },
+ "Coco, Left Paw Hellhound": {
+  "effect": ""
+ },
+ "Colossus Omega": {
+  "effect": "[fanfare] Reveal 3 Fire cards from your hand: Select an enemy follower on the field and deal it 2 damage. [act] [cost01], [engage], reveal a Fire card from your hand: Select an enemy follower on the field and deal it 1 damage."
+ },
+ "Comet Drive": {
+  "effect": "This costs X less to play. X equals the number of times followers you control have become uncapped and/or fully uncapped this turn. ---------- Select an enemy follower on the field. Deal it 4 damage and put a Wind Quartz token into your EX area."
+ },
+ "Corruption": {
+  "effect": "As an additional cost to play this, discard a Dark card. ---------- Deal 5 damage to each enemy follower on the field and 2 damage to each enemy leader."
+ },
+ "Cucouroux, Green Gunsmith": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] If there are at least 7 followers in your cemetery with Quick-Activate, summon a Camieux, Gunpowder Gal token. Quick-[act] [cost01], discard this: Deal 2 damage to each enemy leader."
+ },
+ "Cucouroux, Green Gunsmith Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Cupitan, Iridescent Archer": {
+  "effect": "[fanfare] Put a Water Quartz token into your EX area. Quick-[act] [engage]: Select an enemy follower on the field and deal it 1 damage. If there are at least 7 followers in your cemetery with Quick-Activate, deal 7 damage instead and deal 2 damage to its leader."
+ },
+ "Danua, Grim Puppetmaster": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Danua, Grim Puppetmaster Evolved": {
+  "effect": "On Evolve - Search your deck for a 5-cost Granblue follower, reveal it, add it to your hand, then shuffle."
+ },
+ "Dark Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Dark follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "De La Fille, Gem Princess": {
+  "effect": "Ward. [fanfare] Select an enemy follower on the field. Banish it and put a Light Quartz token into your EX area. At the start of your end phase, give your leader [defense]+1. If there are at least three 5-cost Granblue followers on your field, give [defense]+3 instead."
+ },
+ "Deathscythe Nun": {
+  "effect": "Bane. [fanfare] Select another [havencraft] follower on your field and give it Bane."
+ },
+ "Divine Retribution": {
+  "effect": "[quick] Select an enemy follower on the field. Destroy it and, if there's an evolved follower on your field, put this card into its owner's EX area."
+ }
+}

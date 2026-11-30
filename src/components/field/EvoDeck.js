@@ -317,13 +317,13 @@ export default function EvoDeck({
         >
           <ModalHideUiRow />
           <div style={deckModalToolbar}>
-            <span style={deckModalTitle}>EVOLVE DECK</span>
+            <span style={deckModalTitle}>进化卡组</span>
             <span style={deckModalCount}>
-              {evoTypeCounts.Follower} FOLLOWERS
+              {evoTypeCounts.Follower} 从者
             </span>
-            <span style={deckModalCount}>{evoTypeCounts.Spell} SPELLS</span>
+            <span style={deckModalCount}>{evoTypeCounts.Spell} 法术</span>
             <span style={deckModalCount}>
-              {evoTypeCounts.Amulet} AMULETS
+              {evoTypeCounts.Amulet} 护符
             </span>
           </div>
           <CardMUI sx={deckModalCards} variant="outlined">
@@ -380,20 +380,20 @@ export default function EvoDeck({
           }}
         >
           {showFeed && !evoStatus && (
-            <MenuItem onClick={handleFeed}>Feed</MenuItem>
+            <MenuItem onClick={handleFeed}>喂食</MenuItem>
           )}
           {showRide && !evoStatus && (
-            <MenuItem onClick={handleRide}>Ride</MenuItem>
+            <MenuItem onClick={handleRide}>骑乘</MenuItem>
           )}
           {showEvo && !evoStatus && !advanced && (
-            <MenuItem onClick={handleEvolve}>Evolve</MenuItem>
+            <MenuItem onClick={handleEvolve}>进化</MenuItem>
           )}
           {advanced && !evoStatus && primaryType(name) !== "Spell" && (
-            <MenuItem onClick={handleAdvanced}>Field</MenuItem>
+            <MenuItem onClick={handleAdvanced}>场上</MenuItem>
           )}
-          {<MenuItem onClick={handleFlipEvo}>Flip</MenuItem>}
+          {<MenuItem onClick={handleFlipEvo}>翻转</MenuItem>}
           {doubleSided && !evoStatus && (
-            <MenuItem onClick={handleSwitchSide}>Switch Side</MenuItem>
+            <MenuItem onClick={handleSwitchSide}>交换朝向</MenuItem>
           )}
         </Menu>
       )}

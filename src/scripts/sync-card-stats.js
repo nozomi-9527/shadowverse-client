@@ -54,6 +54,25 @@ function main() {
     }
   }
 
+  // 其余 card-defs 分片（如 bp18-plus-stubs.json：为引擎未实现的卡补基础类型/费用/攻防）
+  const defsDir = path.join(ROOT, "packages", "sve-engine", "data", "card-defs");
+  if (fs.existsSync(defsDir)) {
+    for (const entry of fs.readdirSync(defsDir, { withFileTypes: true })) {
+      if (entry.isDirectory() || !entry.name.endsWith(".json")) continue;
+      if (entry.name === "parsed-stubs.json" || entry.name === "deck-cards.json") continue;
+      let chunk;
+      try {
+        chunk = JSON.parse(fs.readFileSync(path.join(defsDir, entry.name), "utf8"));
+      } catch {
+        continue;
+      }
+      for (const [cardNo, def] of Object.entries(chunk)) {
+        if (!def || typeof def !== "object") continue;
+        stats[cardNo] = mergeOverlay(stats[cardNo] || {}, def);
+      }
+    }
+  }
+
   if (fs.existsSync(SCRAPED)) {
     const scraped = JSON.parse(fs.readFileSync(SCRAPED, "utf8"));
     for (const card of scraped) {

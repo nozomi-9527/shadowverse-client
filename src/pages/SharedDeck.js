@@ -65,7 +65,7 @@ const uniqueName = (base, existing) => {
     const candidate = `${base} (${i})`;
     if (!taken.has(candidate)) return candidate;
   }
-  return `${base} (copy)`;
+  return `${base}（副本）`;
 };
 
 export default function SharedDeck() {
@@ -143,7 +143,7 @@ export default function SharedDeck() {
   };
 
   const handleSave = () => {
-    const saveName = uniqueName(deck.name || "Shared deck", decks);
+    const saveName = uniqueName(deck.name || "分享的卡组", decks);
     dispatch(
       createDeck({
         name: saveName,
@@ -157,8 +157,8 @@ export default function SharedDeck() {
     );
     setSnack(
       user
-        ? `Saved as “${saveName}” in your cloud decks.`
-        : `Saved as “${saveName}” on this device.`,
+        ? `已保存为“${saveName}”，存入你的云端卡组。`
+        : `已在本机保存为“${saveName}”。`,
     );
   };
 
@@ -177,7 +177,7 @@ export default function SharedDeck() {
   if (loading) {
     return (
       <div style={{ ...page, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <div style={{ color: COLORS.textDim }}>Loading deck…</div>
+        <div style={{ color: COLORS.textDim }}>卡组加载中…</div>
       </div>
     );
   }
@@ -187,15 +187,15 @@ export default function SharedDeck() {
       <div style={{ ...page, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <div style={{ ...panel, maxWidth: 460, textAlign: "center" }}>
           <h1 style={{ fontSize: 22, margin: "4px 0 10px" }}>
-            {failed ? "Couldn’t load this deck" : "This deck isn’t available"}
+            {failed ? "无法加载该卡组" : "该卡组不可用"}
           </h1>
           <p style={{ color: COLORS.textDim, fontSize: 14, lineHeight: 1.6 }}>
             {failed
-              ? "Something went wrong fetching it. Try again in a moment."
-              : "The link may be wrong, or its owner has set it back to private."}
+              ? "获取卡组时出现错误，请稍后再试。"
+              : "链接可能有误，或其所有者已将其重新设为私密。"}
           </p>
           <Button variant="outlined" sx={{ ...actionSx, mt: 1 }} onClick={() => navigate("/")}>
-            Go to Shadowverse Evolve Simulator
+            返回 Shadowverse Evolve 模拟器
           </Button>
         </div>
       </div>
@@ -210,7 +210,7 @@ export default function SharedDeck() {
       {isMine ? (
         <>
           <Button variant="contained" sx={primarySx} onClick={() => setShareOpen(true)}>
-            Share
+            分享
           </Button>
           {liveDeck && (
             <Button
@@ -218,18 +218,18 @@ export default function SharedDeck() {
               sx={actionSx}
               onClick={() => navigate("/deck", { state: { deckName: liveDeck.name } })}
             >
-              Edit
+              编辑
             </Button>
           )}
         </>
       ) : (
         <>
           <Button variant="contained" sx={primarySx} onClick={handleSave}>
-            Save to my decks
+            保存到我的卡组
           </Button>
           {builderLink && (
             <Button variant="outlined" sx={actionSx} onClick={() => navigate(builderLink)}>
-              Open in builder
+              在卡组构筑器中打开
             </Button>
           )}
         </>
@@ -241,15 +241,15 @@ export default function SharedDeck() {
           onClick={() => {
             navigator.clipboard
               ?.writeText(shareUrl(share.id))
-              .then(() => setSnack("Link copied."))
-              .catch(() => setSnack("Couldn’t copy the link."));
+              .then(() => setSnack("链接已复制。"))
+              .catch(() => setSnack("无法复制链接。"));
           }}
         >
-          Copy link
+          复制链接
         </Button>
       )}
       <Button variant="outlined" sx={actionSx} onClick={() => navigate("/")}>
-        Home
+        主页
       </Button>
     </div>
   );
@@ -272,7 +272,7 @@ export default function SharedDeck() {
               lineHeight: 1.6,
             }}
           >
-            This link is private — only you can open it. Use Share to turn it on.
+            此链接为私密链接——只有你自己能打开它。点击“分享”即可将其公开。
           </div>
         )}
         <DeckShowcase

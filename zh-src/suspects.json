@@ -1,0 +1,3216 @@
+[
+ {
+  "name": "Absolute Zeroblade",
+  "no": "BP09-045",
+  "zhName": "召唤之环",
+  "helperName": "召唤之环",
+  "mismatch": [
+   "cost 2/1",
+   "type Amulet/Spell"
+  ]
+ },
+ {
+  "name": "Adelle, Jealous Dragon TOKEN",
+  "no": "BP18-P55",
+  "zhName": "善行的确信",
+  "helperName": "善行的确信",
+  "mismatch": [
+   "cost 1/4",
+   "atk -1/4",
+   "life -1/4",
+   "type SpellToken/Follower / Token"
+  ]
+ },
+ {
+  "name": "Aftershock TOKEN",
+  "no": "BP09-T04",
+  "zhName": "妖精",
+  "helperName": "妖精",
+  "mismatch": [
+   "cost 1/3",
+   "type FollowerToken/Amulet / Token"
+  ]
+ },
+ {
+  "name": "Amerro, Spear Knight",
+  "no": "BP03-022",
+  "zhName": "小红帽·梅西",
+  "helperName": "小红帽·梅西",
+  "mismatch": [
+   "atk 1/2",
+   "life 1/2"
+  ]
+ },
+ {
+  "name": "Amerro, Spear Knight Evolved",
+  "no": "BP03-023",
+  "zhName": "锐枪骑士·埃米罗斯",
+  "helperName": "锐枪骑士·埃米罗斯",
+  "mismatch": [
+   "atk 2/3",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Angelic Prism Priestess",
+  "no": "BP16-103",
+  "zhName": "煌羽翼族·莉诺",
+  "helperName": "煌羽翼族·莉诺",
+  "mismatch": [
+   "atk 3/1",
+   "life 2/1"
+  ]
+ },
+ {
+  "name": "Angelic Prism Priestess Evolved",
+  "no": "BP16-104",
+  "zhName": "平静的教会",
+  "helperName": "平静的教会",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/2",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Anne's Sorcery",
+  "no": "BP09-046",
+  "zhName": "预知魔女",
+  "helperName": "预知魔女",
+  "mismatch": [
+   "cost 2/5",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Anne, Mysterian Prodigy",
+  "no": "BP09-038",
+  "zhName": "马纳历亚龙术师",
+  "helperName": "马纳历亚龙术师",
+  "mismatch": [
+   "cost 2/6",
+   "atk 2/5",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Antelope Pelt Warrior",
+  "no": "BP06-082",
+  "zhName": "狮爪少女",
+  "helperName": "狮爪少女",
+  "mismatch": [
+   "cost -1/2",
+   "atk 4/3"
+  ]
+ },
+ {
+  "name": "Apollo, Heaven's Envoy",
+  "no": "BP16-120",
+  "zhName": "神之雷霆",
+  "helperName": "神之雷霆",
+  "mismatch": [
+   "cost 5/3",
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Apollo, Heaven's Envoy Evolved",
+  "no": "BP16-121",
+  "zhName": "改境的重启",
+  "helperName": "改境的重启",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/4",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Aquascale Stalwart",
+  "no": "BP06-062",
+  "zhName": "开始打扫了哦♡",
+  "helperName": "开始打扫了哦♡",
+  "mismatch": [
+   "atk -1/1",
+   "life -1/4",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Aragavy the Berserker",
+  "no": "BP06-071",
+  "zhName": "龙族大厨",
+  "helperName": "龙族大厨",
+  "mismatch": [
+   "atk 3/4",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Aragavy, Eternal Hunter",
+  "no": "BP16-078",
+  "zhName": "淘金潮的怨灵",
+  "helperName": "淘金潮的怨灵",
+  "mismatch": [
+   "cost 2/5",
+   "atk 2/4",
+   "life 2/4"
+  ]
+ },
+ {
+  "name": "Aragavy, Eternal Hunter Evolved",
+  "no": "BP16-079",
+  "zhName": "瞑地天宫·穆坎",
+  "helperName": "瞑地天宫·穆坎",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Archangel Reina",
+  "no": "BP02-107",
+  "zhName": "巴哈姆特",
+  "helperName": "巴哈姆特",
+  "mismatch": [
+   "cost 9/4",
+   "atk 9/4",
+   "life 9/5"
+  ]
+ },
+ {
+  "name": "Archangel Reina Evolved",
+  "no": "BP02-108",
+  "zhName": "巴哈姆特",
+  "helperName": "巴哈姆特",
+  "mismatch": [
+   "atk 11/5",
+   "life 11/6"
+  ]
+ },
+ {
+  "name": "Arcus, Spirited Manager",
+  "no": "BP09-091",
+  "zhName": "天曜战骑",
+  "helperName": "天曜战骑",
+  "mismatch": [
+   "cost 5/2",
+   "atk 3/5",
+   "life 7/5"
+  ]
+ },
+ {
+  "name": "Aryll, Moonstruck Vampire",
+  "no": "BP16-091",
+  "zhName": "梦魔·维莉",
+  "helperName": "梦魔·维莉",
+  "mismatch": [
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Azazel",
+  "no": "BP02-073",
+  "zhName": "冥守战士·卡穆拉",
+  "helperName": "冥守战士·卡穆拉",
+  "mismatch": [
+   "cost 5/7",
+   "atk 5/6",
+   "life 5/6"
+  ]
+ },
+ {
+  "name": "Azazel Evolved",
+  "no": "BP02-074",
+  "zhName": "阿撒塞勒",
+  "helperName": "阿撒塞勒",
+  "mismatch": [
+   "atk 6/7",
+   "life 6/7"
+  ]
+ },
+ {
+  "name": "Badb Catha",
+  "no": "BP06-104",
+  "zhName": "连珠拳破坏者",
+  "helperName": "连珠拳破坏者",
+  "mismatch": [
+   "cost -1/3",
+   "atk 1/2",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Badb Catha Evolved",
+  "no": "BP06-105",
+  "zhName": "崇高的反击",
+  "helperName": "崇高的反击",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/5",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Bahamut",
+  "no": "BP02-104",
+  "zhName": "狂热驱魔师",
+  "helperName": "狂热驱魔师",
+  "mismatch": [
+   "cost 3/9",
+   "atk 4/9",
+   "life 3/9"
+  ]
+ },
+ {
+  "name": "Bahamut Evolved",
+  "no": "BP02-105",
+  "zhName": "绿宝石圣女",
+  "helperName": "绿宝石圣女",
+  "mismatch": [
+   "atk 3/11",
+   "life 4/11"
+  ]
+ },
+ {
+  "name": "Barrage Brawler",
+  "no": "BP06-099",
+  "zhName": "迅疾踢击手",
+  "helperName": "迅疾踢击手",
+  "mismatch": [
+   "cost 2/1",
+   "atk 2/0",
+   "life 2/1"
+  ]
+ },
+ {
+  "name": "Barrage Brawler Evolved",
+  "no": "BP06-100",
+  "zhName": "翼之圣域",
+  "helperName": "翼之圣域",
+  "mismatch": [
+   "atk -1/1",
+   "life -1/2",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Bazooka Goblins",
+  "no": "BP06-115",
+  "zhName": "斗技场主持人·恰特",
+  "helperName": "斗技场主持人·恰特",
+  "mismatch": [
+   "cost -1/4",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Bazooka Goblins Evolved",
+  "no": "BP06-116",
+  "zhName": "双雄激斗",
+  "helperName": "双雄激斗",
+  "mismatch": [
+   "atk -1/5",
+   "life -1/5",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Bear Pelt Warrior",
+  "no": "BP06-074",
+  "zhName": "巨大妖狐·吟雪",
+  "helperName": "巨大妖狐·吟雪",
+  "mismatch": [
+   "cost -1/4",
+   "atk 1/5",
+   "life 9/4"
+  ]
+ },
+ {
+  "name": "Beastcall Aria",
+  "no": "BP02-096",
+  "zhName": "光辉天使",
+  "helperName": "光辉天使",
+  "mismatch": [
+   "cost 4/3",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Beastfaced Mage",
+  "no": "BP09-057",
+  "zhName": "龙铠战士",
+  "helperName": "龙铠战士",
+  "mismatch": [
+   "cost 5/1",
+   "atk 3/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Bergent, Onion Patchmaster",
+  "no": "BP09-048",
+  "zhName": "兽面魔法师",
+  "helperName": "兽面魔法师",
+  "mismatch": [
+   "cost 1/3",
+   "atk 2/3",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Bergent, Onion Patchmaster Evolved",
+  "no": "BP09-049",
+  "zhName": "洋葱军团兵",
+  "helperName": "洋葱军团兵",
+  "mismatch": [
+   "atk 1/4",
+   "life 1/4"
+  ]
+ },
+ {
+  "name": "Berserker's Pelt",
+  "no": "BP06-085",
+  "zhName": "座敷童子",
+  "helperName": "座敷童子",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Beryl, Nightmare Incarnate",
+  "no": "BP16-093",
+  "zhName": "崇高的炽天使·勒碧丝",
+  "helperName": "崇高的炽天使·勒碧丝",
+  "mismatch": [
+   "cost 3/4",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Big Soul Hunter",
+  "no": "BP09-096",
+  "zhName": "相克的双翼像",
+  "helperName": "相克的双翼像",
+  "mismatch": [
+   "atk -1/3",
+   "life -1/4",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Biofabrication",
+  "no": "BP06-113",
+  "zhName": "巅峰斗技场",
+  "helperName": "巅峰斗技场",
+  "mismatch": [
+   "cost 6/1",
+   "type Amulet/Spell"
+  ]
+ },
+ {
+  "name": "Bladed Hedgehog",
+  "no": "BP03-031",
+  "zhName": "公主之吻",
+  "helperName": "公主之吻",
+  "mismatch": [
+   "cost 1/2",
+   "atk -1/1",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Blitz",
+  "no": "BP03-052",
+  "zhName": "奇幻主教",
+  "helperName": "奇幻主教",
+  "mismatch": [
+   "cost 2/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Blood Moon",
+  "no": "BP09-099",
+  "zhName": "纯白圣鸟",
+  "helperName": "纯白圣鸟",
+  "mismatch": [
+   "cost 3/2",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Bone Chimera",
+  "no": "BP02-084",
+  "zhName": "宝光恶魔·摩里亚娜",
+  "helperName": "宝光恶魔·摩里亚娜",
+  "mismatch": [
+   "atk 3/1",
+   "life 4/1"
+  ]
+ },
+ {
+  "name": "Boost Kicker",
+  "no": "BP06-095",
+  "zhName": "钢刃暗器师",
+  "helperName": "钢刃暗器师",
+  "mismatch": [
+   "cost -1/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Burnite, Anathema of Flame",
+  "no": "BP16-058",
+  "zhName": "灼热的安纳提玛·班德奈特",
+  "helperName": "灼热的安纳提玛·班德奈特",
+  "mismatch": [
+   "cost -1/7",
+   "atk 6/5",
+   "life 6/5"
+  ]
+ },
+ {
+  "name": "Burnite, Anathema of Flame Evolved",
+  "no": "BP16-059",
+  "zhName": "龙才的宠儿·妮露露",
+  "helperName": "龙才的宠儿·妮露露",
+  "mismatch": [
+   "atk 1/6",
+   "life 1/6"
+  ]
+ },
+ {
+  "name": "Call of Cocytus",
+  "no": "BP02-113",
+  "zhName": "独角兽舞者·独角子",
+  "helperName": "独角兽舞者·独角子",
+  "mismatch": [
+   "cost 2/6",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Castle in the Sky",
+  "no": "BP03-024",
+  "zhName": "锐枪骑士·埃米罗斯",
+  "helperName": "锐枪骑士·埃米罗斯",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Cerberus, Hellfire Unleashed",
+  "no": "BP16-077",
+  "zhName": "无尽猎人·阿拉加维",
+  "helperName": "无尽猎人·阿拉加维",
+  "mismatch": [
+   "cost -1/4",
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Ceres, Blue Rose Maiden",
+  "no": "BP16-084",
+  "zhName": "盛燃的魔剑·欧特鲁斯",
+  "helperName": "盛燃的魔剑·欧特鲁斯",
+  "mismatch": [
+   "cost -1/2",
+   "atk 3/1"
+  ]
+ },
+ {
+  "name": "Ceryneian Hind",
+  "no": "BP09-109",
+  "zhName": "月读",
+  "helperName": "月读",
+  "mismatch": [
+   "cost 2/4",
+   "atk 3/4",
+   "life 2/4"
+  ]
+ },
+ {
+  "name": "Ceryneian Lighthind Evolved",
+  "no": "BP09-110",
+  "zhName": "苏图恩",
+  "helperName": "苏图恩",
+  "mismatch": [
+   "atk 4/5",
+   "life 4/5"
+  ]
+ },
+ {
+  "name": "Chaht, Ringside Announcer",
+  "no": "BP06-110",
+  "zhName": "晨曦女神·宓特菈",
+  "helperName": "晨曦女神·宓特菈",
+  "mismatch": [
+   "cost 6/3",
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Chaht, Ringside Announcer Evolved",
+  "no": "BP06-111",
+  "zhName": "晨曦女神·宓特菈",
+  "helperName": "晨曦女神·宓特菈",
+  "mismatch": [
+   "atk 6/4",
+   "life 6/4"
+  ]
+ },
+ {
+  "name": "Charming Gentlemouse",
+  "no": "BP06-047",
+  "zhName": "大红莲之术",
+  "helperName": "大红莲之术",
+  "mismatch": [
+   "cost 7/2",
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Charming Gentlemouse Evolved",
+  "no": "BP06-048",
+  "zhName": "符术的门生",
+  "helperName": "符术的门生",
+  "mismatch": [
+   "atk 1/3",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Check",
+  "no": "BP03-042",
+  "zhName": "神秘皇后·梅迪",
+  "helperName": "神秘皇后·梅迪",
+  "mismatch": [
+   "cost 4/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Coda, Twilight Dragoon",
+  "no": "BP09-086",
+  "zhName": "希望引导者·圣女贞德",
+  "helperName": "希望引导者·圣女贞德",
+  "mismatch": [
+   "cost 3/4",
+   "atk 2/1",
+   "life 3/1"
+  ]
+ },
+ {
+  "name": "Colosseum on High",
+  "no": "BP06-109",
+  "zhName": "芭依波卡赫",
+  "helperName": "芭依波卡赫",
+  "mismatch": [
+   "cost -1/6",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Cougar Pelt Warrior",
+  "no": "BP06-077",
+  "zhName": "酒吞童子",
+  "helperName": "酒吞童子",
+  "mismatch": [
+   "cost -1/3",
+   "atk 2/3",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Cougar Pelt Warrior Evolved",
+  "no": "BP06-078",
+  "zhName": "豪熊狂战士",
+  "helperName": "豪熊狂战士",
+  "mismatch": [
+   "atk 5/4",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Crimson Meteor Storm",
+  "no": "BP06-045",
+  "zhName": "唤鬼僧侣",
+  "helperName": "唤鬼僧侣",
+  "mismatch": [
+   "cost -1/7",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Croce",
+  "no": "CP04-117",
+  "zhName": "香澄",
+  "helperName": "香澄",
+  "mismatch": [
+   "cost -1/1",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Curse Crafter",
+  "no": "BP06-038",
+  "zhName": "魔法始祖·马纳历亚",
+  "helperName": "魔法始祖·马纳历亚",
+  "mismatch": [
+   "cost -1/4",
+   "atk 3/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Curse Crafter Evolved",
+  "no": "BP06-039",
+  "zhName": "祸殃咒术师",
+  "helperName": "祸殃咒术师",
+  "mismatch": [
+   "atk 2/3",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Dance of Death",
+  "no": "BP02-117",
+  "zhName": "汉萨",
+  "helperName": "汉萨",
+  "mismatch": [
+   "cost 3/4",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Darkfeast Bat",
+  "no": "BP09-094",
+  "zhName": "宝石巫女",
+  "helperName": "宝石巫女",
+  "mismatch": [
+   "cost -1/6",
+   "atk 3/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Darkhaven Grace",
+  "no": "BP16-112",
+  "zhName": "毅勇的堕天使·奥莉薇",
+  "helperName": "毅勇的堕天使·奥莉薇",
+  "mismatch": [
+   "cost -1/4",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Death the Nyctophile",
+  "no": "BP09-104",
+  "zhName": "马尔杜克",
+  "helperName": "马尔杜克",
+  "mismatch": [
+   "cost -1/6",
+   "atk 6/5"
+  ]
+ },
+ {
+  "name": "Demoncaller",
+  "no": "BP06-042",
+  "zhName": "式神役使之术",
+  "helperName": "式神役使之术",
+  "mismatch": [
+   "cost 2/3",
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Demoncaller Evolved",
+  "no": "BP06-043",
+  "zhName": "小夜的大发明",
+  "helperName": "小夜的大发明",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/4",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Demonic Hedonist",
+  "no": "BP02-082",
+  "zhName": "Yes My Dark",
+  "helperName": "Yes My Dark",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Demonic Procession",
+  "no": "BP06-084",
+  "zhName": "座敷童子",
+  "helperName": "座敷童子",
+  "mismatch": [
+   "cost 2/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Demonic Simulacrum",
+  "no": "BP02-106",
+  "zhName": "黑暗天使·奥莉薇",
+  "helperName": "黑暗天使·奥莉薇",
+  "mismatch": [
+   "cost 5/3",
+   "atk 5/6"
+  ]
+ },
+ {
+  "name": "Diurnal Slumber TOKEN",
+  "no": "BP18-P56",
+  "zhName": "分身之术·煤木万裁",
+  "helperName": "分身之术·煤木万裁",
+  "mismatch": [
+   "cost 6/1",
+   "type FollowerToken/Spell / Token"
+  ]
+ },
+ {
+  "name": "Dragon Chef",
+  "no": "BP06-067",
+  "zhName": "蛇腹剑龙骑士",
+  "helperName": "蛇腹剑龙骑士",
+  "mismatch": [
+   "cost 2/3",
+   "atk 1/3",
+   "life 1/4"
+  ]
+ },
+ {
+  "name": "Dragon's Handspur",
+  "no": "BP09-088",
+  "zhName": "图坦卡门",
+  "helperName": "图坦卡门",
+  "mismatch": [
+   "cost 4/2",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Dragonblader",
+  "no": "BP06-064",
+  "zhName": "履冰龙战士",
+  "helperName": "履冰龙战士",
+  "mismatch": [
+   "cost -1/4",
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Dragonblader Evolved",
+  "no": "BP06-065",
+  "zhName": "松绿龙军师",
+  "helperName": "松绿龙军师",
+  "mismatch": [
+   "atk 3/6",
+   "life 5/6"
+  ]
+ },
+ {
+  "name": "Dragonclad Blademaster",
+  "no": "BP09-084",
+  "zhName": "厄夜死神",
+  "helperName": "厄夜死神",
+  "mismatch": [
+   "cost 6/2",
+   "atk 5/3",
+   "life 6/2"
+  ]
+ },
+ {
+  "name": "Dragonplate Warrior",
+  "no": "BP09-070",
+  "zhName": "仁慈女王·班比",
+  "helperName": "仁慈女王·班比",
+  "mismatch": [
+   "cost -1/5",
+   "atk 4/3",
+   "life 4/5"
+  ]
+ },
+ {
+  "name": "Dragoon Scyther",
+  "no": "BP09-079",
+  "zhName": "血红之月",
+  "helperName": "血红之月",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/2",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Drakewing Assassin",
+  "no": "BP09-085",
+  "zhName": "骚灵现象",
+  "helperName": "骚灵现象",
+  "mismatch": [
+   "cost 1/3",
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Edelweiss, Sagelight Ward",
+  "no": "BP16-043",
+  "zhName": "理光天宫·爱蒂伦瓦思",
+  "helperName": "理光天宫·爱蒂伦瓦思",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Edelweiss, Sagelight Ward Evolved",
+  "no": "BP16-044",
+  "zhName": "黎明炼金术师·诺诺",
+  "helperName": "黎明炼金术师·诺诺",
+  "mismatch": [
+   "atk 3/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Elana's Prayer",
+  "no": "BP02-092",
+  "zhName": "辉夜姬",
+  "helperName": "辉夜姬",
+  "mismatch": [
+   "cost 5/3",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Emerald Maiden",
+  "no": "BP02-102",
+  "zhName": "集魂师",
+  "helperName": "集魂师",
+  "mismatch": [
+   "cost 6/3",
+   "atk 4/3"
+  ]
+ },
+ {
+  "name": "Emmylou, Witch of Wonder",
+  "no": "BP16-053",
+  "zhName": "马纳历亚学子·威廉",
+  "helperName": "马纳历亚学子·威廉",
+  "mismatch": [
+   "cost 4/2",
+   "atk 3/2",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Enstatued Seraph",
+  "no": "BP02-088",
+  "zhName": "死灵嘉年华",
+  "helperName": "死灵嘉年华",
+  "mismatch": [
+   "cost 3/6",
+   "type Spell/Amulet"
+  ]
+ },
+ {
+  "name": "Eyfa, Windrider",
+  "no": "BP16-066",
+  "zhName": "追风者·叶花",
+  "helperName": "追风者·叶花",
+  "mismatch": [
+   "cost -1/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Falise, Leonardian Mage",
+  "no": "BP03-039",
+  "zhName": "神秘国王",
+  "helperName": "神秘国王",
+  "mismatch": [
+   "cost 6/4",
+   "atk 5/4"
+  ]
+ },
+ {
+  "name": "Fan of Otohime",
+  "no": "BP16-065",
+  "zhName": "追风者·叶花",
+  "helperName": "追风者·叶花",
+  "mismatch": [
+   "cost 2/1",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Filene, Whitefrost Dragonewt",
+  "no": "BP06-054",
+  "zhName": "霸业龙人·卧龙",
+  "helperName": "霸业龙人·卧龙",
+  "mismatch": [
+   "cost 5/1",
+   "atk 3/1",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Flamewinged Might",
+  "no": "BP06-068",
+  "zhName": "龙战剑士",
+  "helperName": "龙战剑士",
+  "mismatch": [
+   "cost 4/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Flashstep Quickblader",
+  "no": "BP16-032",
+  "zhName": "瞬息的迅捷剑士",
+  "helperName": "瞬息的迅捷剑士",
+  "mismatch": [
+   "cost -1/1",
+   "atk 2/1",
+   "life 2/1"
+  ]
+ },
+ {
+  "name": "Flashstep Quickblader Evolved",
+  "no": "BP16-033",
+  "zhName": "勇猛的鲁米那斯枪士",
+  "helperName": "勇猛的鲁米那斯枪士",
+  "mismatch": [
+   "atk 1/2",
+   "life 1/2"
+  ]
+ },
+ {
+  "name": "Focus",
+  "no": "BP06-102",
+  "zhName": "重力柔术士",
+  "helperName": "重力柔术士",
+  "mismatch": [
+   "cost 3/0",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Force of the Dragonewt",
+  "no": "BP09-073",
+  "zhName": "血脉之王",
+  "helperName": "血脉之王",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Forte, Blackwing Dragoon",
+  "no": "BP16-057",
+  "zhName": "灼热的安纳提玛·班德奈特",
+  "helperName": "灼热的安纳提玛·班德奈特",
+  "mismatch": [
+   "cost 7/5",
+   "atk 5/6"
+  ]
+ },
+ {
+  "name": "Frog Cleric",
+  "no": "BP02-097",
+  "zhName": "光辉天使",
+  "helperName": "光辉天使",
+  "mismatch": [
+   "cost -1/2",
+   "atk 4/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Galua of Two Breaths",
+  "no": "BP09-076",
+  "zhName": "巨魂猎手",
+  "helperName": "巨魂猎手",
+  "mismatch": [
+   "atk 3/5",
+   "life 4/5"
+  ]
+ },
+ {
+  "name": "Gargantuan Ghost TOKEN",
+  "no": "BP03-T01",
+  "zhName": "妖精",
+  "helperName": "妖精",
+  "mismatch": [
+   "atk 1/3",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Gargouille",
+  "no": "BP09-080",
+  "zhName": "骸骨的代言者",
+  "helperName": "骸骨的代言者",
+  "mismatch": [
+   "cost 1/4",
+   "atk 1/4",
+   "life 1/5"
+  ]
+ },
+ {
+  "name": "Garyu, Supreme Dragonkin",
+  "no": "BP06-052",
+  "zhName": "巨像的暴走",
+  "helperName": "巨像的暴走",
+  "mismatch": [
+   "cost 2/5",
+   "atk -1/3",
+   "life -1/4",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Garyu, Supreme Dragonkin Evolved",
+  "no": "BP06-053",
+  "zhName": "真理的魔镜",
+  "helperName": "真理的魔镜",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/5",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Genesis Dragon Reborn",
+  "no": "BP16-064",
+  "zhName": "乙姬的宝扇",
+  "helperName": "乙姬的宝扇",
+  "mismatch": [
+   "cost 1/7",
+   "atk -1/7",
+   "life -1/9",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Gift for Bloodkin",
+  "no": "BP09-095",
+  "zhName": "白牙神殿",
+  "helperName": "白牙神殿",
+  "mismatch": [
+   "cost 3/2",
+   "type Amulet/Spell"
+  ]
+ },
+ {
+  "name": "Gingerbread House",
+  "no": "BP03-046",
+  "zhName": "奇幻骑士",
+  "helperName": "奇幻骑士",
+  "mismatch": [
+   "cost 3/1",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Ginsetsu, Great Fox",
+  "no": "BP06-069",
+  "zhName": "龙战剑士",
+  "helperName": "龙战剑士",
+  "mismatch": [
+   "cost -1/6",
+   "atk 6/1",
+   "life 6/5"
+  ]
+ },
+ {
+  "name": "Ginsetsu, Great Fox Evolved",
+  "no": "BP06-070",
+  "zhName": "三戟鱼人",
+  "helperName": "三戟鱼人",
+  "mismatch": [
+   "atk 4/1",
+   "life 4/9"
+  ]
+ },
+ {
+  "name": "Gold Rush Ghost",
+  "no": "BP16-080",
+  "zhName": "瞑地天宫·穆坎",
+  "helperName": "瞑地天宫·穆坎",
+  "mismatch": [
+   "cost -1/2",
+   "atk 4/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Goldennote Melody",
+  "no": "BP16-076",
+  "zhName": "无尽猎人·阿拉加维",
+  "helperName": "无尽猎人·阿拉加维",
+  "mismatch": [
+   "cost 5/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Golem's Rampage",
+  "no": "BP06-050",
+  "zhName": "奇幻魔鼠",
+  "helperName": "奇幻魔鼠",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Gourmet Emperor Khaiza",
+  "no": "BP02-112",
+  "zhName": "烈焰魔弹",
+  "helperName": "烈焰魔弹",
+  "mismatch": [
+   "cost 2/3",
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Gravity Grappler",
+  "no": "BP06-098",
+  "zhName": "神圣长枪手",
+  "helperName": "神圣长枪手",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Grea's Ember",
+  "no": "BP09-047",
+  "zhName": "预知魔女",
+  "helperName": "预知魔女",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Grea, Mysterian Dragoness",
+  "no": "BP09-039",
+  "zhName": "马纳历亚白龙",
+  "helperName": "马纳历亚白龙",
+  "mismatch": [
+   "cost -1/3",
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Hamsa",
+  "no": "BP02-114",
+  "zhName": "独角兽舞者·独角子",
+  "helperName": "独角兽舞者·独角子",
+  "mismatch": [
+   "cost -1/3",
+   "atk 3/0"
+  ]
+ },
+ {
+  "name": "Heavenly Aegis",
+  "no": "BP02-086",
+  "zhName": "享乐的恶魔",
+  "helperName": "享乐的恶魔",
+  "mismatch": [
+   "cost -1/8",
+   "atk 3/8",
+   "life 3/8"
+  ]
+ },
+ {
+  "name": "Heavenly Aegis Evolved",
+  "no": "BP02-087",
+  "zhName": "白骨奇美拉",
+  "helperName": "白骨奇美拉",
+  "mismatch": [
+   "atk 1/10",
+   "life 1/10"
+  ]
+ },
+ {
+  "name": "Heavenly Knight",
+  "no": "BP09-111",
+  "zhName": "苏图恩",
+  "helperName": "苏图恩",
+  "mismatch": [
+   "cost -1/5",
+   "atk 5/3",
+   "life 5/7"
+  ]
+ },
+ {
+  "name": "Heroic Entry",
+  "no": "BP03-034",
+  "zhName": "尖刃刺鼠",
+  "helperName": "尖刃刺鼠",
+  "mismatch": [
+   "cost 2/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Holy Counterattack",
+  "no": "BP06-101",
+  "zhName": "圣杖司祭",
+  "helperName": "圣杖司祭",
+  "mismatch": [
+   "cost 2/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Holy Lancer",
+  "no": "BP06-093",
+  "zhName": "圣艳之先导者",
+  "helperName": "圣艳之先导者",
+  "mismatch": [
+   "cost 3/5",
+   "atk 2/3"
+  ]
+ },
+ {
+  "name": "Holy Lancer Evolved",
+  "no": "BP06-094",
+  "zhName": "钢刃暗器师",
+  "helperName": "钢刃暗器师",
+  "mismatch": [
+   "atk 2/4",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Holy Shieldmaiden",
+  "no": "BP16-110",
+  "zhName": "禁密的圣地",
+  "helperName": "禁密的圣地",
+  "mismatch": [
+   "cost 4/5",
+   "atk -1/4",
+   "life -1/6",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Homework Time!",
+  "no": "BP16-046",
+  "zhName": "魔法药剂师·蓓妮露佩",
+  "helperName": "魔法药剂师·蓓妮露佩",
+  "mismatch": [
+   "cost 2/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Hulking Giant",
+  "no": "BP06-040",
+  "zhName": "祸殃咒术师",
+  "helperName": "祸殃咒术师",
+  "mismatch": [
+   "cost -1/5",
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Hypersonic Dragonewt",
+  "no": "BP09-087",
+  "zhName": "希望引导者·圣女贞德",
+  "helperName": "希望引导者·圣女贞德",
+  "mismatch": [
+   "cost -1/1",
+   "atk 3/2",
+   "life 4/1"
+  ]
+ },
+ {
+  "name": "Ice Dancing Dragonewt",
+  "no": "BP06-059",
+  "zhName": "天穹龙神",
+  "helperName": "天穹龙神",
+  "mismatch": [
+   "cost 4/2",
+   "atk 4/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Ice Dancing Dragonewt Evolved",
+  "no": "BP06-060",
+  "zhName": "天穹龙神",
+  "helperName": "天穹龙神",
+  "mismatch": [
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Ignominious Samurai",
+  "no": "BP16-036",
+  "zhName": "王断的威光",
+  "helperName": "王断的威光",
+  "mismatch": [
+   "cost 3/4",
+   "atk -1/4",
+   "life -1/4",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Ironcrown Majesty",
+  "no": "BP16-037",
+  "zhName": "马纳历亚的亲爱挚友·安＆古蕾娅",
+  "helperName": "马纳历亚的亲爱挚友·安＆古蕾娅",
+  "mismatch": [
+   "cost 5/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Ironfist Priest",
+  "no": "BP16-107",
+  "zhName": "大地守护神·宓唯",
+  "helperName": "大地守护神·宓唯",
+  "mismatch": [
+   "cost 3/4",
+   "atk 3/4"
+  ]
+ },
+ {
+  "name": "Ironfist Priest Evolved",
+  "no": "BP16-108",
+  "zhName": "圣盾神官",
+  "helperName": "圣盾神官",
+  "mismatch": [
+   "atk 4/5",
+   "life 6/5"
+  ]
+ },
+ {
+  "name": "It's a Sweets Buffet!",
+  "no": "BP03-047",
+  "zhName": "奇幻骑士",
+  "helperName": "奇幻骑士",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Jadelong Tactician",
+  "no": "BP06-061",
+  "zhName": "银冰吐息",
+  "helperName": "银冰吐息",
+  "mismatch": [
+   "cost 2/5",
+   "atk -1/3",
+   "life -1/5",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Jeno, Levin Axeraider",
+  "no": "BP16-031",
+  "zhName": "瞬息的迅捷剑士",
+  "helperName": "瞬息的迅捷剑士",
+  "mismatch": [
+   "cost 1/2",
+   "atk 1/3",
+   "life 1/2"
+  ]
+ },
+ {
+  "name": "Jerva of Draconic Mail",
+  "no": "BP09-062",
+  "zhName": "虎鲸巨涡",
+  "helperName": "虎鲸巨涡",
+  "mismatch": [
+   "cost 1/5",
+   "atk -1/5",
+   "life -1/5",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Jerva of Draconic Mail Evolved",
+  "no": "BP09-063",
+  "zhName": "屠龙勇士",
+  "helperName": "屠龙勇士",
+  "mismatch": [
+   "atk 1/5",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Jeweled Priestess",
+  "no": "BP09-113",
+  "zhName": "天罚",
+  "helperName": "天罚",
+  "mismatch": [
+   "cost 4/2",
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Juno, Visionary Alchemist",
+  "no": "BP16-045",
+  "zhName": "做作业啦！",
+  "helperName": "做作业啦！",
+  "mismatch": [
+   "cost 1/6",
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Kaguya",
+  "no": "BP02-089",
+  "zhName": "天曜盾甲",
+  "helperName": "天曜盾甲",
+  "mismatch": [
+   "cost 8/5",
+   "atk 8/4",
+   "life 8/4"
+  ]
+ },
+ {
+  "name": "Kaguya Evolved",
+  "no": "BP02-090",
+  "zhName": "天曜盾甲",
+  "helperName": "天曜盾甲",
+  "mismatch": [
+   "atk 10/5",
+   "life 10/5"
+  ]
+ },
+ {
+  "name": "Karula, Arts Master",
+  "no": "BP06-087",
+  "zhName": "新手梦魔",
+  "helperName": "新手梦魔",
+  "mismatch": [
+   "cost 2/3",
+   "atk 1/3",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Karula, Arts Master Evolved",
+  "no": "BP06-088",
+  "zhName": "百鬼夜行",
+  "helperName": "百鬼夜行",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/4",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Kasha",
+  "no": "BP06-076",
+  "zhName": "酒吞童子",
+  "helperName": "酒吞童子",
+  "mismatch": [
+   "cost 3/2",
+   "atk 1/3",
+   "life 4/1"
+  ]
+ },
+ {
+  "name": "Kasumi",
+  "no": "CP04-118",
+  "zhName": "公会召唤",
+  "helperName": "公会召唤",
+  "mismatch": [
+   "cost 1/2",
+   "atk -1/1",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Katakura Kojuro",
+  "no": "BP09-077",
+  "zhName": "巨魂猎手",
+  "helperName": "巨魂猎手",
+  "mismatch": [
+   "cost -1/2",
+   "atk 4/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Katakura Kojuro Evolved",
+  "no": "BP09-078",
+  "zhName": "宵之吸血鬼·瓦妮亚",
+  "helperName": "宵之吸血鬼·瓦妮亚",
+  "mismatch": [
+   "atk 1/3",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Kiss of the Princess",
+  "no": "BP03-028",
+  "zhName": "音速骑士",
+  "helperName": "音速骑士",
+  "mismatch": [
+   "cost 3/1",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Kit, Luxfang Champion",
+  "no": "BP16-069",
+  "zhName": "育龙少女",
+  "helperName": "育龙少女",
+  "mismatch": [
+   "cost 2/1",
+   "life 2/1"
+  ]
+ },
+ {
+  "name": "Lapis, Shining Seraph",
+  "no": "BP16-095",
+  "zhName": "裁决的安纳提玛·罗德欧",
+  "helperName": "裁决的安纳提玛·罗德欧",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/5",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Leah, Bellringer Angel",
+  "no": "BP16-119",
+  "zhName": "飞驰的光明·阿波罗",
+  "helperName": "飞驰的光明·阿波罗",
+  "mismatch": [
+   "cost -1/1",
+   "atk 4/0",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Lilanthim, Anathema of Edacity",
+  "no": "BP16-039",
+  "zhName": "暴食的安纳提玛·菈菈安瑟姆",
+  "helperName": "暴食的安纳提玛·菈菈安瑟姆",
+  "mismatch": [
+   "cost -1/4",
+   "atk 5/4",
+   "life 5/4"
+  ]
+ },
+ {
+  "name": "Lilanthim, Anathema of Edacity Evolved",
+  "no": "BP16-040",
+  "zhName": "天命的编纂者·吉兹德温德",
+  "helperName": "天命的编纂者·吉兹德温德",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Lindworm",
+  "no": "BP09-068",
+  "zhName": "龙之爪击",
+  "helperName": "龙之爪击",
+  "mismatch": [
+   "cost 2/10",
+   "atk -1/10",
+   "life -1/10",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Little Dragon Nanny",
+  "no": "BP16-071",
+  "zhName": "咏风者·杰鲁",
+  "helperName": "咏风者·杰鲁",
+  "mismatch": [
+   "cost 3/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Little Dragon Nanny Evolved",
+  "no": "BP16-072",
+  "zhName": "云海龙骑兵",
+  "helperName": "云海龙骑兵",
+  "mismatch": [
+   "atk 5/3",
+   "life 6/3"
+  ]
+ },
+ {
+  "name": "Liu Feng, Goldennote Ward",
+  "no": "BP16-062",
+  "zhName": "荣弦天宫·琉芙",
+  "helperName": "荣弦天宫·琉芙",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Liu Feng, Goldennote Ward Evolved",
+  "no": "BP16-063",
+  "zhName": "再临之创世龙",
+  "helperName": "再临之创世龙",
+  "mismatch": [
+   "atk 7/4",
+   "life 9/4"
+  ]
+ },
+ {
+  "name": "Lycaon",
+  "no": "BP09-117",
+  "zhName": "天使之泉",
+  "helperName": "天使之泉",
+  "mismatch": [
+   "cost 1/6",
+   "atk -1/5",
+   "life -1/5",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Lyrala, Luminous Potionwright",
+  "no": "BP16-035",
+  "zhName": "异端武士",
+  "helperName": "异端武士",
+  "mismatch": [
+   "cost 4/1",
+   "atk 4/1",
+   "life 4/1"
+  ]
+ },
+ {
+  "name": "Mach Knight",
+  "no": "BP03-026",
+  "zhName": "天空城",
+  "helperName": "天空城",
+  "mismatch": [
+   "cost 2/3",
+   "atk -1/3",
+   "life -1/3",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Mach Knight Evolved",
+  "no": "BP03-027",
+  "zhName": "狩鬼少女·小桃",
+  "helperName": "狩鬼少女·小桃",
+  "mismatch": [
+   "atk 5/4",
+   "life 5/4"
+  ]
+ },
+ {
+  "name": "Maeve, Guardian of Earth",
+  "no": "BP16-109",
+  "zhName": "潜伏的曼纽",
+  "helperName": "潜伏的曼纽",
+  "mismatch": [
+   "cost 2/3",
+   "atk 2/3",
+   "life 2/4"
+  ]
+ },
+ {
+  "name": "Magical Bishop",
+  "no": "BP03-051",
+  "zhName": "奇幻城堡",
+  "helperName": "奇幻城堡",
+  "mismatch": [
+   "cost 1/2",
+   "atk 2/1"
+  ]
+ },
+ {
+  "name": "Magical Knight",
+  "no": "BP03-044",
+  "zhName": "将军",
+  "helperName": "将军",
+  "mismatch": [
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Mainyu, Darkdweller",
+  "no": "BP16-111",
+  "zhName": "毅勇的堕天使·奥莉薇",
+  "helperName": "毅勇的堕天使·奥莉薇",
+  "mismatch": [
+   "cost 5/2",
+   "atk 4/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Maisy, Red Riding Hood",
+  "no": "BP03-021",
+  "zhName": "骁勇剑士",
+  "helperName": "骁勇剑士",
+  "mismatch": [
+   "cost -1/2",
+   "atk 5/1",
+   "life 5/1"
+  ]
+ },
+ {
+  "name": "Mammoth God's Colosseum",
+  "no": "BP06-103",
+  "zhName": "连珠拳破坏者",
+  "helperName": "连珠拳破坏者",
+  "mismatch": [
+   "cost 1/7",
+   "atk 0/7",
+   "life 1/8"
+  ]
+ },
+ {
+  "name": "Manifest Devotion",
+  "no": "BP06-092",
+  "zhName": "武艺至尊·迦尔拉",
+  "helperName": "武艺至尊·迦尔拉",
+  "mismatch": [
+   "cost -1/5",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Marion, Ravishing Dragonewt",
+  "no": "BP16-068",
+  "zhName": "煌牙义勇·基德",
+  "helperName": "煌牙义勇·基德",
+  "mismatch": [
+   "cost 1/2",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Masamune, Raging Dragon",
+  "no": "BP09-067",
+  "zhName": "暗影龙骑士·克妲",
+  "helperName": "暗影龙骑士·克妲",
+  "mismatch": [
+   "cost 4/2",
+   "atk 1/2",
+   "life 1/2"
+  ]
+ },
+ {
+  "name": "Milady, Mystic Queen",
+  "no": "BP03-040",
+  "zhName": "神秘国王",
+  "helperName": "神秘国王",
+  "mismatch": [
+   "cost -1/4",
+   "atk 6/2",
+   "life 6/2"
+  ]
+ },
+ {
+  "name": "Milady, Mystic Queen Evolved",
+  "no": "BP03-041",
+  "zhName": "鲁纳尔的魔法师·普丽丝",
+  "helperName": "鲁纳尔的魔法师·普丽丝",
+  "mismatch": [
+   "atk 4/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Mino, Shrewd Reaper",
+  "no": "BP16-092",
+  "zhName": "瞑地的灵园",
+  "helperName": "瞑地的灵园",
+  "mismatch": [
+   "atk -1/1",
+   "life -1/1",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Mirror of Truth",
+  "no": "BP06-051",
+  "zhName": "激欲的炼金术师",
+  "helperName": "激欲的炼金术师",
+  "mismatch": [
+   "cost 2/3",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Mithra, Daybreak Deity",
+  "no": "BP06-106",
+  "zhName": "全神贯注",
+  "helperName": "全神贯注",
+  "mismatch": [
+   "cost 0/6",
+   "atk -1/5",
+   "life -1/5",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Mithra, Daybreak Deity Evolved",
+  "no": "BP06-107",
+  "zhName": "斗技神域猛玛象",
+  "helperName": "斗技神域猛玛象",
+  "mismatch": [
+   "atk 7/6",
+   "life 8/6"
+  ]
+ },
+ {
+  "name": "Moriana the Bejeweled",
+  "no": "BP02-081",
+  "zhName": "高贵的血牙",
+  "helperName": "高贵的血牙",
+  "mismatch": [
+   "cost 2/3",
+   "atk -1/3",
+   "life -1/4",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Mr. Bertrand, Magic Mentor",
+  "no": "BP09-060",
+  "zhName": "斩龙剑士·罗伊",
+  "helperName": "斩龙剑士·罗伊",
+  "mismatch": [
+   "cost -1/1",
+   "atk 3/1",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Mr. Heinlein, Shadow Mage",
+  "no": "BP03-043",
+  "zhName": "神秘皇后·梅迪",
+  "helperName": "神秘皇后·梅迪",
+  "mismatch": [
+   "cost -1/5",
+   "atk 3/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Ms. Miranda, Adored Academic",
+  "no": "BP16-049",
+  "zhName": "冰雪觉醒",
+  "helperName": "冰雪觉醒",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Mukan, Shadowcrypt Ward",
+  "no": "BP16-081",
+  "zhName": "法外的赏金猎人·巴尔特",
+  "helperName": "法外的赏金猎人·巴尔特",
+  "mismatch": [
+   "cost 2/3",
+   "atk 2/3",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Mukan, Shadowcrypt Ward Evolved",
+  "no": "BP16-082",
+  "zhName": "蓝蔷薇千金·赛蕾丝",
+  "helperName": "蓝蔷薇千金·赛蕾丝",
+  "mismatch": [
+   "atk 1/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Mysteria, Magic Founder",
+  "no": "BP06-036",
+  "zhName": "聪明的头脑·博衣小夜璃",
+  "helperName": "聪明的头脑·博衣小夜璃",
+  "mismatch": [
+   "cost 15/3",
+   "atk 5/2",
+   "life 5/4"
+  ]
+ },
+ {
+  "name": "Mysteria, Magic Founder Evolved",
+  "no": "BP06-037",
+  "zhName": "魔法始祖·马纳历亚",
+  "helperName": "魔法始祖·马纳历亚",
+  "mismatch": [
+   "atk 2/3",
+   "life 4/5"
+  ]
+ },
+ {
+  "name": "Mysterian Knowledge",
+  "no": "BP09-053",
+  "zhName": "龙魂战将·吉尔沃",
+  "helperName": "龙魂战将·吉尔沃",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Mysterian Missile TOKEN",
+  "no": "BP09-T03",
+  "zhName": "妖精萤火",
+  "helperName": "妖精萤火",
+  "mismatch": [
+   "cost 0/2",
+   "type FollowerToken/Spell / Token"
+  ]
+ },
+ {
+  "name": "Mysterian Whitewyrm Evolved",
+  "no": "BP09-042",
+  "zhName": "洋葱军团长·芭赛特",
+  "helperName": "洋葱军团长·芭赛特",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Mysterian Wyrmist",
+  "no": "BP09-041",
+  "zhName": "冰刺枪击",
+  "helperName": "冰刺枪击",
+  "mismatch": [
+   "cost 1/2",
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Mystic King",
+  "no": "BP03-037",
+  "zhName": "英勇出击！",
+  "helperName": "英勇出击！",
+  "mismatch": [
+   "cost 3/6",
+   "atk -1/5",
+   "life -1/5",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Necrocarnival",
+  "no": "BP02-085",
+  "zhName": "享乐的恶魔",
+  "helperName": "享乐的恶魔",
+  "mismatch": [
+   "cost 2/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Nirle, Draconic Prodigy",
+  "no": "BP16-060",
+  "zhName": "龙才的宠儿·妮露露",
+  "helperName": "龙才的宠儿·妮露露",
+  "mismatch": [
+   "cost -1/2",
+   "atk 5/1",
+   "life 5/1"
+  ]
+ },
+ {
+  "name": "Nirle, Draconic Prodigy Evolved",
+  "no": "BP16-061",
+  "zhName": "荣弦天宫·琉芙",
+  "helperName": "荣弦天宫·琉芙",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Old Man and Old Woman",
+  "no": "BP03-030",
+  "zhName": "公主之吻",
+  "helperName": "公主之吻",
+  "mismatch": [
+   "atk -1/1",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Oldblood King",
+  "no": "BP09-092",
+  "zhName": "天狐之社",
+  "helperName": "天狐之社",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/4",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Oldblood King Evolved",
+  "no": "BP09-093",
+  "zhName": "宝石巫女",
+  "helperName": "宝石巫女",
+  "mismatch": [
+   "atk 2/3",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Olivia, Heroic Dark Angel",
+  "no": "BP16-113",
+  "zhName": "终末之罪·撒旦",
+  "helperName": "终末之罪·撒旦",
+  "mismatch": [
+   "cost 6/5",
+   "atk 6/4",
+   "life 6/4"
+  ]
+ },
+ {
+  "name": "Olivia, Heroic Dark Angel Evolved",
+  "no": "BP16-114",
+  "zhName": "乐朗天宫·斐尔特亚",
+  "helperName": "乐朗天宫·斐尔特亚",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Onion Patch",
+  "no": "BP09-058",
+  "zhName": "龙人的威慑",
+  "helperName": "龙人的威慑",
+  "mismatch": [
+   "cost 2/1",
+   "atk -1/1",
+   "life -1/1",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Opposing Statues",
+  "no": "BP09-116",
+  "zhName": "秩序的女武神",
+  "helperName": "秩序的女武神",
+  "mismatch": [
+   "cost 1/4",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Orator of the Bones",
+  "no": "BP09-100",
+  "zhName": "漆黑魔鸟",
+  "helperName": "漆黑魔鸟",
+  "mismatch": [
+   "cost 3/1",
+   "atk 4/1",
+   "life 3/1"
+  ]
+ },
+ {
+  "name": "Orthrus, Hellhound Blader Evolved",
+  "no": "BP16-086",
+  "zhName": "捕食灵魂",
+  "helperName": "捕食灵魂",
+  "mismatch": [
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Owen, Knight of Mysteria",
+  "no": "BP09-044",
+  "zhName": "马纳历亚见习教师·帕丝卡尔",
+  "helperName": "马纳历亚见习教师·帕丝卡尔",
+  "mismatch": [
+   "cost 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Pact of the Beast Princess",
+  "no": "BP16-102",
+  "zhName": "圣心之光棱牧师",
+  "helperName": "圣心之光棱牧师",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Palla, Student Teacher",
+  "no": "BP09-050",
+  "zhName": "马纳历亚创作家·琪可",
+  "helperName": "马纳历亚创作家·琪可",
+  "mismatch": [
+   "cost 2/3",
+   "atk 2/3"
+  ]
+ },
+ {
+  "name": "Penelope, Potions Prodigy",
+  "no": "BP16-047",
+  "zhName": "魔法药剂师·蓓妮露佩",
+  "helperName": "魔法药剂师·蓓妮露佩",
+  "mismatch": [
+   "cost -1/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Penelope, Potions Prodigy Evolved",
+  "no": "BP16-048",
+  "zhName": "娇美教师·米兰",
+  "helperName": "娇美教师·米兰",
+  "mismatch": [
+   "atk 2/3",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Phantom Blade Wielder",
+  "no": "BP06-090",
+  "zhName": "尊荣骑士·维尔伯特",
+  "helperName": "尊荣骑士·维尔伯特",
+  "mismatch": [
+   "cost 5/2",
+   "atk 4/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Phildau, Lionheart Ward Evolved",
+  "no": "BP16-117",
+  "zhName": "叮当天使·莉亚",
+  "helperName": "叮当天使·莉亚",
+  "mismatch": [
+   "atk 0/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Phoenix Empress",
+  "no": "BP06-055",
+  "zhName": "霸业龙人·卧龙",
+  "helperName": "霸业龙人·卧龙",
+  "mismatch": [
+   "cost -1/5",
+   "atk 4/5",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Poseidon",
+  "no": "BP09-071",
+  "zhName": "幽灵支配者·阿卡斯",
+  "helperName": "幽灵支配者·阿卡斯",
+  "mismatch": [
+   "cost 2/8",
+   "atk 5/4",
+   "life 5/7"
+  ]
+ },
+ {
+  "name": "Precious Bloodfangs",
+  "no": "BP02-079",
+  "zhName": "吸血贵公子·拜特",
+  "helperName": "吸血贵公子·拜特",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Pure-Voiced Dragoon",
+  "no": "BP09-072",
+  "zhName": "血脉之王",
+  "helperName": "血脉之王",
+  "mismatch": [
+   "cost 4/5",
+   "atk 2/3"
+  ]
+ },
+ {
+  "name": "Rabbit Ear Attendant",
+  "no": "BP03-029",
+  "zhName": "音速骑士",
+  "helperName": "音速骑士",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/3"
+  ]
+ },
+ {
+  "name": "Radiance Angel",
+  "no": "BP02-093",
+  "zhName": "辉夜姬",
+  "helperName": "辉夜姬",
+  "mismatch": [
+   "cost -1/4",
+   "atk 5/3",
+   "life 5/4"
+  ]
+ },
+ {
+  "name": "Radiance Angel Evolved",
+  "no": "BP02-094",
+  "zhName": "神魔审判所",
+  "helperName": "神魔审判所",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/5",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Rana, Dual Cannon Abbess",
+  "no": "BP16-098",
+  "zhName": "禁密天宫·罗纳威洛",
+  "helperName": "禁密天宫·罗纳威洛",
+  "mismatch": [
+   "cost -1/6",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Raven, Eventide Vampire",
+  "no": "BP09-098",
+  "zhName": "莱卡翁",
+  "helperName": "莱卡翁",
+  "mismatch": [
+   "cost -1/2",
+   "atk 6/1",
+   "life 6/1"
+  ]
+ },
+ {
+  "name": "Raven, Midnight Vampire",
+  "no": "BP09-103",
+  "zhName": "马尔杜克",
+  "helperName": "马尔杜克",
+  "mismatch": [
+   "cost 6/1",
+   "atk 5/2",
+   "life 5/1"
+  ]
+ },
+ {
+  "name": "Raven, Noontide Vampire",
+  "no": "BP09-102",
+  "zhName": "愚神礼赞",
+  "helperName": "愚神礼赞",
+  "mismatch": [
+   "cost 2/1",
+   "atk -1/1",
+   "life -1/2",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Reno, Luxwing Featherfolk",
+  "no": "BP16-105",
+  "zhName": "铁拳神父",
+  "helperName": "铁拳神父",
+  "mismatch": [
+   "cost 4/2",
+   "atk 4/3",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Rodeo, Anathema of Judgment",
+  "no": "BP16-096",
+  "zhName": "双加农教母·拉娜",
+  "helperName": "双加农教母·拉娜",
+  "mismatch": [
+   "cost 6/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Rodeo, Anathema of Judgment Evolved",
+  "no": "BP16-097",
+  "zhName": "禁密天宫·罗纳威洛",
+  "helperName": "禁密天宫·罗纳威洛",
+  "mismatch": [
+   "atk 3/4",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Romelia, Lightning Striker",
+  "no": "BP09-065",
+  "zhName": "龙甲大剑师",
+  "helperName": "龙甲大剑师",
+  "mismatch": [
+   "cost 2/3",
+   "atk 3/1",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Romelia, Lightning Striker Evolved",
+  "no": "BP09-066",
+  "zhName": "龙翼暗杀者",
+  "helperName": "龙翼暗杀者",
+  "mismatch": [
+   "atk 3/2",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Ronavero, Darkhaven Ward",
+  "no": "BP16-099",
+  "zhName": "水之守护神·莎蕾桦",
+  "helperName": "水之守护神·莎蕾桦",
+  "mismatch": [
+   "cost 2/3",
+   "atk 2/3"
+  ]
+ },
+ {
+  "name": "Ronavero, Darkhaven Ward Evolved",
+  "no": "BP16-100",
+  "zhName": "野兽公主的誓约",
+  "helperName": "野兽公主的誓约",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/4",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Rookie Succubus",
+  "no": "BP06-083",
+  "zhName": "恶梦之始",
+  "helperName": "恶梦之始",
+  "mismatch": [
+   "cost 4/2",
+   "atk -1/1",
+   "life -1/1",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Roy, Dragoncleaver",
+  "no": "BP09-074",
+  "zhName": "噬暗巨蝠",
+  "helperName": "噬暗巨蝠",
+  "mismatch": [
+   "cost 6/3",
+   "atk 4/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Roy, Dragoncleaver Evolved",
+  "no": "BP09-075",
+  "zhName": "给仆从的礼物",
+  "helperName": "给仆从的礼物",
+  "mismatch": [
+   "atk -1/3",
+   "life -1/3",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Ruler of Cocytus",
+  "no": "BP16-115",
+  "zhName": "乐朗天宫·斐尔特亚",
+  "helperName": "乐朗天宫·斐尔特亚",
+  "mismatch": [
+   "cost -1/6",
+   "atk 4/6",
+   "life 4/6"
+  ]
+ },
+ {
+  "name": "Saintly Leader",
+  "no": "BP06-089",
+  "zhName": "疾奔的兽皮",
+  "helperName": "疾奔的兽皮",
+  "mismatch": [
+   "cost 2/3",
+   "atk -1/2",
+   "life -1/4",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Salefa, Guardian of Water",
+  "no": "BP16-101",
+  "zhName": "圣心之光棱牧师",
+  "helperName": "圣心之光棱牧师",
+  "mismatch": [
+   "atk 1/2",
+   "life 1/3"
+  ]
+ },
+ {
+  "name": "Sapphire Priestess",
+  "no": "BP02-095",
+  "zhName": "耶菈的祈祷",
+  "helperName": "耶菈的祈祷",
+  "mismatch": [
+   "cost 3/4",
+   "atk -1/4",
+   "life -1/5",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Sektor",
+  "no": "BP02-115",
+  "zhName": "霸食帝·凯加",
+  "helperName": "霸食帝·凯加",
+  "mismatch": [
+   "cost 3/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Sektor Evolved",
+  "no": "BP02-116",
+  "zhName": "冰狱的呼唤",
+  "helperName": "冰狱的呼唤",
+  "mismatch": [
+   "atk -1/4",
+   "life -1/4",
+   "type Spell/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Sentry Gate",
+  "no": "BP06-117",
+  "zhName": "生命量产",
+  "helperName": "生命量产",
+  "mismatch": [
+   "cost 1/2",
+   "type Spell/Amulet"
+  ]
+ },
+ {
+  "name": "Serene Sanctuary",
+  "no": "BP16-106",
+  "zhName": "铁拳神父",
+  "helperName": "铁拳神父",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Shadowcrypt Memorial",
+  "no": "BP16-094",
+  "zhName": "裁决的安纳提玛·罗德欧",
+  "helperName": "裁决的安纳提玛·罗德欧",
+  "mismatch": [
+   "cost 4/1",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Shikigami Summons",
+  "no": "BP06-041",
+  "zhName": "魔导巨兵",
+  "helperName": "魔导巨兵",
+  "mismatch": [
+   "cost 5/2",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Shuten-Doji",
+  "no": "BP06-072",
+  "zhName": "武力炎翔",
+  "helperName": "武力炎翔",
+  "mismatch": [
+   "cost 1/3",
+   "atk -1/1",
+   "life -1/4",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Silvercloud Dragonrider",
+  "no": "BP16-074",
+  "zhName": "荣弦的奏乐",
+  "helperName": "荣弦的奏乐",
+  "mismatch": [
+   "cost 3/7",
+   "atk -1/5",
+   "life -1/6",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Sky Sprite",
+  "no": "BP02-098",
+  "zhName": "蓝宝石祭司",
+  "helperName": "蓝宝石祭司",
+  "mismatch": [
+   "cost 4/3",
+   "atk 4/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Snowman King",
+  "no": "BP09-043",
+  "zhName": "洋葱军团长·芭赛特",
+  "helperName": "洋葱军团长·芭赛特",
+  "mismatch": [
+   "cost -1/6",
+   "life 4/6"
+  ]
+ },
+ {
+  "name": "Soul Collector",
+  "no": "BP02-099",
+  "zhName": "野兽公主的呼唤",
+  "helperName": "野兽公主的呼唤",
+  "mismatch": [
+   "cost 3/6",
+   "atk -1/4",
+   "life -1/4",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Soul Collector Evolved",
+  "no": "BP02-100",
+  "zhName": "圣人蛙",
+  "helperName": "圣人蛙",
+  "mismatch": [
+   "atk 2/5",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Soul Dealer",
+  "no": "BP02-070",
+  "zhName": "拉普拉斯之魔 拉普拉斯・达克尼斯",
+  "helperName": "拉普拉斯之魔 拉普拉斯・达克尼斯",
+  "mismatch": [
+   "cost 2/4",
+   "atk 2/6",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Soul Dealer Evolved",
+  "no": "BP02-071",
+  "zhName": "灵魂商人",
+  "helperName": "灵魂商人",
+  "mismatch": [
+   "atk 6/7",
+   "life 5/6"
+  ]
+ },
+ {
+  "name": "Soul Predation",
+  "no": "BP16-088",
+  "zhName": "穿刺公·弗拉德",
+  "helperName": "穿刺公·弗拉德",
+  "mismatch": [
+   "cost -1/2",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Starry-Eyed Penguin Wizard",
+  "no": "BP16-051",
+  "zhName": "追梦的企鹅魔法师",
+  "helperName": "追梦的企鹅魔法师",
+  "mismatch": [
+   "cost -1/2",
+   "atk 3/2",
+   "life 3/2"
+  ]
+ },
+ {
+  "name": "Summoning Drills",
+  "no": "BP09-054",
+  "zhName": "龙之炎·吉尔尼特拉",
+  "helperName": "龙之炎·吉尔尼特拉",
+  "mismatch": [
+   "cost 6/2",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Surefire Bullet",
+  "no": "BP02-109",
+  "zhName": "禁忌魔像",
+  "helperName": "禁忌魔像",
+  "mismatch": [
+   "cost 3/2",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Swordsnout Trencher",
+  "no": "BP16-075",
+  "zhName": "奔放的狱炎·凯尔贝洛斯",
+  "helperName": "奔放的狱炎·凯尔贝洛斯",
+  "mismatch": [
+   "atk 3/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Swordwhip Dragoon",
+  "no": "BP06-063",
+  "zhName": "履冰龙战士",
+  "helperName": "履冰龙战士",
+  "mismatch": [
+   "atk 2/1",
+   "life 2/1"
+  ]
+ },
+ {
+  "name": "Talisman Disciple",
+  "no": "BP06-046",
+  "zhName": "古雅的术师",
+  "helperName": "古雅的术师",
+  "mismatch": [
+   "cost 2/1",
+   "life 4/1"
+  ]
+ },
+ {
+  "name": "Tenko's Shrine",
+  "no": "BP09-112",
+  "zhName": "俄刻阿诺斯",
+  "helperName": "俄刻阿诺斯",
+  "mismatch": [
+   "cost 1/4",
+   "type Follower/Amulet"
+  ]
+ },
+ {
+  "name": "Tico, Mysterian Spellnerd",
+  "no": "BP09-059",
+  "zhName": "斩龙剑士·罗伊",
+  "helperName": "斩龙剑士·罗伊",
+  "mismatch": [
+   "cost 3/2",
+   "life 2/3"
+  ]
+ },
+ {
+  "name": "Traditional Sorcerer",
+  "no": "BP06-044",
+  "zhName": "唤鬼僧侣",
+  "helperName": "唤鬼僧侣",
+  "mismatch": [
+   "cost 3/2",
+   "atk 3/1",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Trident Merman",
+  "no": "BP06-066",
+  "zhName": "水鳞猛将",
+  "helperName": "水鳞猛将",
+  "mismatch": [
+   "cost 2/5",
+   "atk 1/4"
+  ]
+ },
+ {
+  "name": "Truth Summons",
+  "no": "BP16-056",
+  "zhName": "霸道龙翼·法露特",
+  "helperName": "霸道龙翼·法露特",
+  "mismatch": [
+   "cost 5/3",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Tutankhamun",
+  "no": "BP09-108",
+  "zhName": "天照",
+  "helperName": "天照",
+  "mismatch": [
+   "cost 2/4",
+   "atk 2/5",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Underworld Watchman Khawy",
+  "no": "BP02-072",
+  "zhName": "灵魂商人",
+  "helperName": "灵魂商人",
+  "mismatch": [
+   "cost -1/5",
+   "atk 7/5",
+   "life 6/5"
+  ]
+ },
+ {
+  "name": "Unicorn Dancer Unica",
+  "no": "BP02-110",
+  "zhName": "大天使·蕾娜",
+  "helperName": "大天使·蕾娜",
+  "mismatch": [
+   "cost 4/2",
+   "atk 4/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Unicorn Dancer Unica Evolved",
+  "no": "BP02-111",
+  "zhName": "大天使·蕾娜",
+  "helperName": "大天使·蕾娜",
+  "mismatch": [
+   "atk 5/3",
+   "life 6/3"
+  ]
+ },
+ {
+  "name": "Unleash the Nightmare",
+  "no": "BP06-079",
+  "zhName": "仁义恶魔·夕月",
+  "helperName": "仁义恶魔·夕月",
+  "mismatch": [
+   "cost 6/4",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Valiant Fencer",
+  "no": "BP03-019",
+  "zhName": "目标大小姐·莎乐美",
+  "helperName": "目标大小姐·莎乐美",
+  "mismatch": [
+   "cost 7/3",
+   "atk 5/2",
+   "life 5/2"
+  ]
+ },
+ {
+  "name": "Valiant Fencer Evolved",
+  "no": "BP03-020",
+  "zhName": "骁勇剑士",
+  "helperName": "骁勇剑士",
+  "mismatch": [
+   "atk 2/5",
+   "life 2/5"
+  ]
+ },
+ {
+  "name": "Vampiric Fortress",
+  "no": "BP02-075",
+  "zhName": "阿撒塞勒",
+  "helperName": "阿撒塞勒",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Vania, Kind Queen Evolved",
+  "no": "BP09-090",
+  "zhName": "黎明神鹿·刻律涅",
+  "helperName": "黎明神鹿·刻律涅",
+  "mismatch": [
+   "atk 5/4",
+   "life 5/4"
+  ]
+ },
+ {
+  "name": "Vania, Nightshade Vampire",
+  "no": "BP09-089",
+  "zhName": "刻律涅",
+  "helperName": "刻律涅",
+  "mismatch": [
+   "cost 4/3",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Vayle, Mysterian Summoner",
+  "no": "BP09-051",
+  "zhName": "风怒之术",
+  "helperName": "风怒之术",
+  "mismatch": [
+   "atk -1/2",
+   "life -1/2",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Vayle, Mysterian Summoner Evolved",
+  "no": "BP09-052",
+  "zhName": "龙魂战将·吉尔沃",
+  "helperName": "龙魂战将·吉尔沃",
+  "mismatch": [
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Veight, Vampire Noble",
+  "no": "BP02-076",
+  "zhName": "吸血鬼的古城",
+  "helperName": "吸血鬼的古城",
+  "mismatch": [
+   "cost 1/2",
+   "atk -1/2",
+   "life -1/2",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Veight, Vampire Noble Evolved",
+  "no": "BP02-077",
+  "zhName": "拉普拉顿星",
+  "helperName": "拉普拉顿星",
+  "mismatch": [
+   "atk -1/3",
+   "life -1/3",
+   "type Amulet/Follower / Evolved"
+  ]
+ },
+ {
+  "name": "Virtuous Lindworm Evolved",
+  "no": "BP09-069",
+  "zhName": "暗夜公主·班比",
+  "helperName": "暗夜公主·班比",
+  "mismatch": [
+   "atk 3/10",
+   "life 3/10"
+  ]
+ },
+ {
+  "name": "Vlad, Impaler",
+  "no": "BP16-089",
+  "zhName": "午夜的吸血鬼·艾菈露",
+  "helperName": "午夜的吸血鬼·艾菈露",
+  "mismatch": [
+   "cost 4/7",
+   "atk 3/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Vlad, Impaler Evolved",
+  "no": "BP16-090",
+  "zhName": "干练死神·蜜诺",
+  "helperName": "干练死神·蜜诺",
+  "mismatch": [
+   "atk 1/5",
+   "life 1/5"
+  ]
+ },
+ {
+  "name": "Waters of the Megalorca",
+  "no": "BP09-081",
+  "zhName": "骸骨的代言者",
+  "helperName": "骸骨的代言者",
+  "mismatch": [
+   "cost -1/1",
+   "type FollowerEvo/Spell"
+  ]
+ },
+ {
+  "name": "Whitefang Temple",
+  "no": "BP09-115",
+  "zhName": "混沌的女武神",
+  "helperName": "混沌的女武神",
+  "mismatch": [
+   "cost -1/3",
+   "type FollowerEvo/Amulet"
+  ]
+ },
+ {
+  "name": "Whitefrost Whisper",
+  "no": "BP06-058",
+  "zhName": "不死鸟女帝",
+  "helperName": "不死鸟女帝",
+  "mismatch": [
+   "cost 5/2",
+   "type Follower/Spell"
+  ]
+ },
+ {
+  "name": "Wilbert, Grand Knight",
+  "no": "BP06-086",
+  "zhName": "角羚战士",
+  "helperName": "角羚战士",
+  "mismatch": [
+   "cost 2/5",
+   "atk 3/4",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "William, Mysterian Student",
+  "no": "BP16-054",
+  "zhName": "理光的证明",
+  "helperName": "理光的证明",
+  "mismatch": [
+   "cost 1/4",
+   "atk -1/3",
+   "life -1/5",
+   "type Spell/Follower"
+  ]
+ },
+ {
+  "name": "Winged Staff Priestess",
+  "no": "BP06-097",
+  "zhName": "神圣长枪手",
+  "helperName": "神圣长枪手",
+  "mismatch": [
+   "cost 5/2",
+   "atk 3/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Witch of Calamity, Millie Parfait",
+  "no": "BP03-036",
+  "zhName": "铁壁守卫者",
+  "helperName": "铁壁守卫者",
+  "mismatch": [
+   "cost 1/6",
+   "atk 2/4",
+   "life 2/6"
+  ]
+ },
+ {
+  "name": "Witch of Foresight",
+  "no": "BP09-055",
+  "zhName": "林德沃姆",
+  "helperName": "林德沃姆",
+  "mismatch": [
+   "cost 10/2",
+   "atk 10/1",
+   "life 10/3"
+  ]
+ },
+ {
+  "name": "Witch of Foresight Evolved",
+  "no": "BP09-056",
+  "zhName": "圣龙·林德沃姆",
+  "helperName": "圣龙·林德沃姆",
+  "mismatch": [
+   "atk 10/2",
+   "life 10/4"
+  ]
+ },
+ {
+  "name": "Witch of Sweets",
+  "no": "BP03-048",
+  "zhName": "糖果屋",
+  "helperName": "糖果屋",
+  "mismatch": [
+   "cost 1/2",
+   "atk -1/2",
+   "life -1/2",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Wizardess of Oz",
+  "no": "BP03-035",
+  "zhName": "尖刃刺鼠",
+  "helperName": "尖刃刺鼠",
+  "mismatch": [
+   "cost -1/6",
+   "atk 2/4",
+   "life 4/6"
+  ]
+ },
+ {
+  "name": "Wyrm God of the Skies",
+  "no": "BP06-056",
+  "zhName": "银冰龙人·菲琳",
+  "helperName": "银冰龙人·菲琳",
+  "mismatch": [
+   "cost 1/4",
+   "atk 1/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Wyrm God of the Skies Evolved",
+  "no": "BP06-057",
+  "zhName": "沧海的捕食者·沙花叉库洛艾",
+  "helperName": "沧海的捕食者·沙花叉库洛艾",
+  "mismatch": [
+   "atk 1/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Young Ogrehunter Momo",
+  "no": "BP03-025",
+  "zhName": "天空城",
+  "helperName": "天空城",
+  "mismatch": [
+   "cost 2/4",
+   "atk -1/5",
+   "life -1/5",
+   "type Amulet/Follower"
+  ]
+ },
+ {
+  "name": "Yuna, Occult Hunter",
+  "no": "BP16-087",
+  "zhName": "穿刺公·弗拉德",
+  "helperName": "穿刺公·弗拉德",
+  "mismatch": [
+   "cost 7/1",
+   "atk 4/2",
+   "life 4/2"
+  ]
+ },
+ {
+  "name": "Yuzuki, Righteous Demon",
+  "no": "BP06-075",
+  "zhName": "狂狼战士·阿拉加维",
+  "helperName": "狂狼战士·阿拉加维",
+  "mismatch": [
+   "cost 3/6",
+   "atk 4/5",
+   "life 3/5"
+  ]
+ },
+ {
+  "name": "Zahar, Stormwave Dragoon",
+  "no": "BP16-070",
+  "zhName": "育龙少女",
+  "helperName": "育龙少女",
+  "mismatch": [
+   "cost -1/8",
+   "atk 3/4",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Zashiki-Warashi",
+  "no": "BP06-080",
+  "zhName": "火之车",
+  "helperName": "火之车",
+  "mismatch": [
+   "atk 3/2",
+   "life 1/2"
+  ]
+ },
+ {
+  "name": "Zell, Windreader",
+  "no": "BP16-073",
+  "zhName": "海沟大剑龙",
+  "helperName": "海沟大剑龙",
+  "mismatch": [
+   "cost 4/3",
+   "atk 5/3",
+   "life 5/3"
+  ]
+ },
+ {
+  "name": "Zirnitra, Dragon's Flame",
+  "no": "BP09-064",
+  "zhName": "屠龙勇士",
+  "helperName": "屠龙勇士",
+  "mismatch": [
+   "cost -1/6",
+   "atk 2/3",
+   "life 3/4"
+  ]
+ },
+ {
+  "name": "Zizdvend, Fate's Arbiter",
+  "no": "BP16-041",
+  "zhName": "天命的编纂者·吉兹德温德",
+  "helperName": "天命的编纂者·吉兹德温德",
+  "mismatch": [
+   "cost -1/3",
+   "atk 4/3",
+   "life 4/3"
+  ]
+ },
+ {
+  "name": "Zizdvend, Fate's Arbiter Evolved",
+  "no": "BP16-042",
+  "zhName": "理光天宫·爱蒂伦瓦思",
+  "helperName": "理光天宫·爱蒂伦瓦思",
+  "mismatch": [
+   "atk 3/4",
+   "life 3/4"
+  ]
+ }
+]

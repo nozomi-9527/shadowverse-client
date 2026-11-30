@@ -114,7 +114,7 @@ export default function ShareDeckDialog({
         if (!cancelled) setShare(row);
       })
       .catch((e) => {
-        if (!cancelled) setError(e.message || "Couldn’t check for an existing link.");
+        if (!cancelled) setError(e.message || "检查现有链接时出错。");
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -144,14 +144,14 @@ export default function ShareDeckDialog({
     try {
       await fn();
     } catch (e) {
-      setError(e.message || "Something went wrong.");
+      setError(e.message || "出错了。");
     } finally {
       setBusy(null);
     }
   };
 
   const handleCreate = () =>
-    run("Creating link and rendering preview…", async () => {
+    run("正在创建链接并生成预览…", async () => {
       // Mint the row, then immediately publish it: pressing this button is the
       // act of sharing, so it should not leave a private link behind.
       const row = await createShare({
@@ -170,7 +170,7 @@ export default function ShareDeckDialog({
     });
 
   const handleTogglePublic = (next) =>
-    run(next ? "Turning the link back on…" : "Making it private…", async () => {
+    run(next ? "正在重新开启链接…" : "正在设为私密…", async () => {
       const row = await setSharePublic({
         share,
         isPublic: next,
@@ -181,7 +181,7 @@ export default function ShareDeckDialog({
     });
 
   const handleDelete = () =>
-    run("Deleting link…", async () => {
+    run("正在删除链接…", async () => {
       await deleteShare(share);
       setShare(null);
     });
@@ -190,7 +190,7 @@ export default function ShareDeckDialog({
     navigator.clipboard
       ?.writeText(shareUrl(share.id))
       .then(() => setCopied(true))
-      .catch(() => setError("Couldn’t copy to the clipboard."));
+      .catch(() => setError("复制到剪贴板失败。"));
   };
 
   const url = share ? shareUrl(share.id) : "";
@@ -207,26 +207,24 @@ export default function ShareDeckDialog({
       PaperProps={{ sx: dialogPaper }}
     >
       <DialogTitle sx={{ fontFamily: FONT }}>
-        Share “{deckName || "deck"}”
+        分享“{deckName || "卡组"}”
       </DialogTitle>
 
       <DialogContent>
         {!user ? (
           <DialogContentText sx={{ color: COLORS.textDim, fontFamily: FONT, fontSize: 14 }}>
-            Sign in with Discord to create a share link. Your decks stay private
-            until you share one.
+            使用 Discord 登录以创建分享链接。在分享之前，你的卡组会一直保持私密。
           </DialogContentText>
         ) : loading ? (
           <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 0" }}>
             <CircularProgress size={18} />
-            <span style={{ color: COLORS.textDim, fontSize: 14 }}>Checking…</span>
+            <span style={{ color: COLORS.textDim, fontSize: 14 }}>检查中…</span>
           </div>
         ) : !share ? (
           <DialogContentText sx={{ color: COLORS.textDim, fontFamily: FONT, fontSize: 14, lineHeight: 1.7 }}>
-            This creates a public link to this deck. Anyone with the link can
-            view it and copy it into their own decks; the link keeps up with
-            your edits automatically each time you save. You can switch the link
-            off at any time.
+            这会创建一个指向此卡组的公开链接。任何拥有链接的人都可以查看它，
+            并将其复制到自己的卡组中；每次保存时，链接会自动同步你的编辑。
+            你可以随时关闭链接。
           </DialogContentText>
         ) : (
           <>
@@ -249,18 +247,18 @@ export default function ShareDeckDialog({
               }
               label={
                 share.is_public
-                  ? "Public — anyone with the link can view this deck"
-                  : "Private — the link shows nothing to anyone but you"
+                  ? "公开——任何拥有链接的人都可以查看此卡组"
+                  : "私密——除你之外，任何人都无法通过链接查看"
               }
             />
             {image && share.is_public && (
               <div style={{ marginTop: 8 }}>
                 <div style={{ color: COLORS.textDim, fontSize: 12, marginBottom: 6 }}>
-                  Link preview (what Discord shows):
+                  链接预览（Discord 显示的效果）：
                 </div>
                 <img
                   src={image}
-                  alt="Deck preview"
+                  alt="卡组预览"
                   style={{
                     width: "100%",
                     borderRadius: 8,
@@ -280,27 +278,26 @@ export default function ShareDeckDialog({
           </div>
         )}
         {copied && !busy && (
-          <div style={{ color: COLORS.glow, fontSize: 13, marginTop: 10 }}>Link copied.</div>
+          <div style={{ color: COLORS.glow, fontSize: 13, marginTop: 10 }}>链接已复制。</div>
         )}
         {error && (
           <div style={{ color: COLORS.danger, fontSize: 13, marginTop: 10 }}>{error}</div>
         )}
         {previewError && !busy && (
           <div style={{ color: COLORS.gold, fontSize: 13, marginTop: 10, lineHeight: 1.6 }}>
-            The link works, but its preview image couldn’t be generated, so it
-            will unfurl without one: {previewError}
+            链接有效，但其预览图未能生成，展开链接时将没有预览图：{previewError}
           </div>
         )}
       </DialogContent>
 
       <DialogActions sx={{ px: 3, pb: 2, flexWrap: "wrap", gap: 1 }}>
         <Button onClick={onClose} disabled={working} sx={actionSx}>
-          Close
+          关闭
         </Button>
         {user && share && (
           <>
             <Button onClick={handleDelete} disabled={working} sx={{ ...actionSx, color: COLORS.danger }}>
-              Delete link
+              删除链接
             </Button>
             <Button
               onClick={handleCopy}
@@ -308,7 +305,7 @@ export default function ShareDeckDialog({
               variant="contained"
               sx={{ ...actionSx, background: COLORS.glow, fontWeight: 700 }}
             >
-              Copy link
+              复制链接
             </Button>
           </>
         )}
@@ -319,7 +316,7 @@ export default function ShareDeckDialog({
             variant="contained"
             sx={{ ...actionSx, background: COLORS.glow, fontWeight: 700 }}
           >
-            Create share link
+            创建分享链接
           </Button>
         )}
       </DialogActions>

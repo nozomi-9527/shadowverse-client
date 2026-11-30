@@ -64,7 +64,7 @@ export default function CardGrid({
       })}
       {items.length === 0 && (
         <div style={{ color: COLORS.textDim, fontFamily: FONT, padding: 40 }}>
-          No cards match these filters.
+          没有符合筛选条件的卡牌。
         </div>
       )}
     </InfiniteScroll>
@@ -182,7 +182,7 @@ function CardTile({ name, cardNo, cardKey, count, copyMax, maxed, selected, onIn
           <div style={mobileBar}>
             <button
               onClick={(e) => { e.stopPropagation(); onInspect(name, cardKey, cardNo); }}
-              title="Inspect card"
+              title="查看卡牌"
               style={mobileBarBtn}
             >
               <SearchIcon sx={{ fontSize: 32 }} />
@@ -193,7 +193,7 @@ function CardTile({ name, cardNo, cardKey, count, copyMax, maxed, selected, onIn
             <button
               onClick={(e) => { e.stopPropagation(); if (count > 0 && onRemove) onRemove(name); }}
               disabled={count === 0}
-              title="Remove from deck"
+              title="从卡组移除"
               style={{ ...mobileBarBtn, ...(count === 0 ? mobileBarBtnDisabled : null) }}
             >
               <DeleteOutlineIcon sx={{ fontSize: 32 }} />
@@ -205,7 +205,7 @@ function CardTile({ name, cardNo, cardKey, count, copyMax, maxed, selected, onIn
           <button
             onClick={(e) => { e.stopPropagation(); if (count > 0 && onRemove) onRemove(name); }}
             disabled={count === 0}
-            title="Remove from deck"
+            title="从卡组移除"
             style={{
               ...btnBase, left: 6,
               background: count === 0 ? "rgba(255,255,255,0.15)" : COLORS.danger,
@@ -219,7 +219,7 @@ function CardTile({ name, cardNo, cardKey, count, copyMax, maxed, selected, onIn
           <button
             onClick={(e) => { e.stopPropagation(); if (!maxed) onAdd(name, cardNo); }}
             disabled={maxed}
-            title={maxed ? "At copy limit" : "Add to deck"}
+            title={maxed ? "已达张数上限" : "添加到卡组"}
             style={{
               ...btnBase, right: 6,
               background: maxed ? "rgba(255,255,255,0.15)" : COLORS.glow,

@@ -2,7 +2,7 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 import CardInspector from "../deckbuilder/CardInspector";
 import { compareCardsByCost, computeDeckClass } from "../../decks/cardDetails";
 import { artThumb, cardImageSrc, cardNoImage } from "../../decks/getCards";
-import { displayName } from "../deckbuilder/theme";
+import { cardDisplayName } from "../../decks/zh";
 
 // In-game hover preview. Fills the left region from the viewport's left edge up
 // to (but not touching) the centerCanvas, styled exactly like the CreateDeck
@@ -115,7 +115,7 @@ function DeckPreview({ deck, art }) {
       {entries.map(([name, count]) => (
         <div
           key={name}
-          title={displayName(name)}
+          title={cardDisplayName(name)}
           style={{
             position: "relative",
             width: "100%",
@@ -194,7 +194,7 @@ function DeckPreview({ deck, art }) {
             whiteSpace: "nowrap",
           }}
         >
-          {deck.name || "Unnamed deck"}
+          {deck.name || "未命名卡组"}
         </div>
         <div
           style={{
@@ -205,16 +205,16 @@ function DeckPreview({ deck, art }) {
             color: "rgba(218, 246, 255, 0.7)",
           }}
         >
-          {deckClass.toUpperCase() || "—"} · {(deck.deck || []).length} MAIN ·{" "}
-          {(deck.evoDeck || []).length} EVO
+          {deckClass.toUpperCase() || "—"} ·           {(deck.deck || []).length} 张主卡 ·{" "}
+          {(deck.evoDeck || []).length} 张进化卡
         </div>
       </div>
       <div ref={areaRef} style={{ flex: 1, minHeight: 0, overflow: "hidden" }}>
-        {sectionLabel("MAIN DECK", main.length)}
+        {sectionLabel("主卡组", main.length)}
         {cardGrid(main)}
         {evo.length > 0 && (
           <div style={{ marginTop: SECTION_GAP }}>
-            {sectionLabel("EVOLVE DECK", evo.length)}
+            {sectionLabel("进化卡组", evo.length)}
             {cardGrid(evo)}
           </div>
         )}

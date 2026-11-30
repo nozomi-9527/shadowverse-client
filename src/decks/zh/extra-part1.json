@@ -1,0 +1,562 @@
+{
+ "#UNICUS": {
+  "name": "#UNICUS",
+  "effect": "使用这张卡之际，将自己墓场中的3张Cute卡、3张Cool卡和3张Passion卡消失：这张卡的消费-9。\n----------\n【疾驰】【破魔】【守卫】"
+ },
+ "* (Asterisk)": {
+  "name": "*(Asterisk)",
+  "effect": "攻击时-选择敌方场上的1个从者，给予其2点伤害。[act] [cost01]，课程(1)：使这个从者获得【疾驰】。"
+ },
+ "A Horrible Night TOKEN": {
+  "name": "惊骇之夜",
+  "effect": "如果这个回合中自己已使用过其他的「惊骇之夜」，这张卡不可使用。\n----------\n直到这个回合结束为止，每当自己的主战者失去生命值时，给予敌方的全体主战者各1点伤害，并使自己的主战者[defense]+1。"
+ },
+ "Adelle, Jealous Dragon TOKEN": {
+  "name": "嫉妒之龙·阿黛尔",
+  "effect": "每当1张屠龙者·伊安从自己的场上被置于墓场时，给予敌方的全体主战者各5点伤害。"
+ },
+ "Adorn with Jewels TOKEN": {
+  "name": "宝石盛装",
+  "effect": "直到这个回合结束为止，自己可以使用消失区中的卡片。"
+ },
+ "Aftershock TOKEN": {
+  "name": "余震",
+  "effect": "每当龙之决斗者从者被召唤到自己的场上时，在这张卡上放置1个闪电指示物。\n[act] [engage]：选择自己场上的1个[dragoncraft]从者，使其[attack]+2。仅在这张卡拥有5个及以上的闪电指示物时才可发动。\n[act] [engage]：选择敌方场上的1个从者。将其破坏，并给予其主战者3点伤害。仅在这张卡拥有10个及以上的闪电指示物时才可发动。"
+ },
+ "Akari & Akira": {
+  "name": "朱里&明",
+  "effect": "【突进】\n[fanfare]将自己牌堆顶的3张卡埋葬。如果埋葬了Cute卡，使自己的主战者[defense]+2。如果埋葬了Cool卡，使这张卡获得【强袭】。如果埋葬了Passion卡，使这张卡[attack]+2。"
+ },
+ "Akari Tsujino [Brand New!] TOKEN": {
+  "name": "[Brand New！]辻野朱里",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "All-Access Search TOKEN": {
+  "name": "无限搜索",
+  "effect": "在自己场上的每个千兆之刃上放置3个千兆指示物。抽取2张卡。"
+ },
+ "Anne's Summoning TOKEN": {
+  "name": "安的召唤",
+  "effect": "【突进】【守卫】\n[fanfare]使自己的主战者[defense]+2。在自己的主阶段开始时，将这张卡消失。"
+ },
+ "Arcane Personnel Carrier TOKEN": {
+  "name": "魔导装甲车",
+  "effect": "[act]将这张卡埋葬：选择自己场上的1个从者。使其获得【守卫】，如果其为荒野类型·从者，则使其[defense]+1。"
+ },
+ "Arisu Tachibana [Ikenai GO AHEAD] TOKEN": {
+  "name": "[无法前行的GO AHEAD]橘爱丽丝",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Armored Tentacle TOKEN": {
+  "name": "阻断的触手",
+  "effect": "【守卫】\n[lastwords]使自己的主战者[defense]+4。"
+ },
+ "Assault Tentacle TOKEN": {
+  "name": "蹂躏的触手",
+  "effect": "【疾驰】\n[lastwords]选择敌方场上的1个从者，给予其4点伤害。"
+ },
+ "Astaroth's Reckoning TOKEN": {
+  "name": "亚斯她录的宣判",
+  "effect": "将敌方的全体主战者的[defense]变为1。"
+ },
+ "Asuka Ninomiya [Gentle Evening]": {
+  "name": "[璧月可待]二宫飞鸟",
+  "effect": "如果自己场上有3个及以上的Cool类型·从者，这张卡拥有【疾驰】。\n[fanfare] [cost02]，课程(1)：从自己的牌堆中搜寻1张卡名中包含「神崎兰子」的从者卡，将其置于EX区域，之后洗牌。这个回合将其消费-4。"
+ },
+ "BRIGHT:LIGHTS": {
+  "name": "BRIGHT:LIGHTS",
+  "effect": "[fanfare]从自己的牌堆中搜寻1张消费3的从者卡和1张消费1的从者卡，将其召唤，之后洗牌。每当其他的偶像大师灰姑娘女孩从者被召唤到自己的场上时，选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Blood Arts TOKEN": {
+  "name": "血之术式",
+  "effect": "给予自己的主战者与敌方场上的全体从者各1点伤害。使自己场上的每个古老吸血鬼·阿鲁扎德获得[attack]+1和【吸血】，如果自己的进化牌堆中有3张名为「古老吸血鬼·阿鲁扎德」的正面朝上的进化后从者卡，则再使其获得[attack]+3/[defense]+3。"
+ },
+ "Bullet Bike TOKEN": {
+  "name": "机动二轮车",
+  "effect": "[act]将这张卡埋葬：选择自己场上的1个从者。使其获得【突进】，如果其为荒野类型·从者，则使其[attack]+1。"
+ },
+ "Carbuncle's Sparkle TOKEN": {
+  "name": "宝石兽的辉煌",
+  "effect": "抉择1项。(1)选择场上的1个从者，将其放回持有者的手牌。(2)使自己的主战者[defense]+4。(3)抽取2张卡。"
+ },
+ "Celestial Shikigami TOKEN": {
+  "name": "天上式神",
+  "effect": "光环。"
+ },
+ "Coco, Left Paw Hellhound TOKEN": {
+  "name": "守卫犬的左腕·可可",
+  "effect": "[lastwords]使自己的主战者[defense]+2。将自己牌堆顶的1张卡埋葬。"
+ },
+ "Cool Pendant TOKEN": {
+  "name": "Cool项链",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Cool Tiara TOKEN": {
+  "name": "Cool头冠",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Crest: Wilbert, Desolate Paladin TOKEN": {
+  "name": "纹章：荒野圣骑士·威尔伯特",
+  "effect": "[act] [cost00]：选择自己场上的1个拥有【守卫】的从者，如果自己场上有3个及以上拥有【守卫】的从者，使其获得[attack]+1/[defense]+1。如果有5个及以上，改为使其获得[attack]+2/[defense]+2。每回合限1次"
+ },
+ "Curse of Suffering TOKEN": {
+  "name": "苦难之咒",
+  "effect": "给予敌方的全体主战者、敌方场上的全体从者与自己场上的每个公主·阿玛丽利斯各2点伤害。"
+ },
+ "Curse of the Black Dragon TOKEN": {
+  "name": "黑龙的诅咒",
+  "effect": "如果自己未处于溢能状态，这张卡不可使用。在自己的结束阶段开始时，如果这张卡在自己的EX区域中且自己未处于溢能状态，给予自己的主战者1点伤害。\n----------\n选择自己场上的1个龙枪·罗温。直到这个回合结束为止，使其获得「这张卡造成伤害时，改为造成该数值+1的伤害」能力。"
+ },
+ "Cute Pendant TOKEN": {
+  "name": "Cute项链",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Cute Tiara TOKEN": {
+  "name": "Cute头冠",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Cyclical Guidance TOKEN": {
+  "name": "轮转的指引",
+  "effect": "至多选择X个敌方场上的从者。给予其各5点伤害，并使自己场上的全体学者类型·从者获得[attack]+1[defense]+1。X为「这个回合中自己的主战者获得生命值的次数」。"
+ },
+ "Darkest Desire TOKEN": {
+  "name": "悖德的欲望",
+  "effect": "作为使用这张卡的额外消费，埋葬2张从者卡。\n----------\n给予敌方的全体主战者各2点伤害。使自己的主战者[defense]+2。"
+ },
+ "Demon of Purgatory TOKEN": {
+  "name": "边狱的恶鬼",
+  "effect": "【守卫】\n[fanfare]选择敌方场上的1个从者，给予其6点伤害。"
+ },
+ "Diurnal Slumber TOKEN": {
+  "name": "白昼的酣眠",
+  "effect": "从自己的墓场中选择至多3张卡名互不相同、消费2及以下的Togh Keyoh卡，将其加入手牌。"
+ },
+ "Dutiful Steed TOKEN": {
+  "name": "顺从的骏马",
+  "effect": "[act]将这张卡埋葬：选择自己场上的1个从者，如果其为荒野类型·从者，使其获得[attack]+1/[defense]+1。"
+ },
+ "Elements of Creation TOKEN": {
+  "name": "究极魔法",
+  "effect": "咒链(10)-给予敌方的全体主战者各7点伤害。使自己的主战者[defense]+7。"
+ },
+ "Eve Santaclaus [Holy Night Miracle]": {
+  "name": "[Miracle Holy Night]伊芙·珊德克罗丝",
+  "effect": "[fanfare]查看自己的牌堆顶2张卡。可以将其中任意数量的卡以任意顺序置于牌堆顶，将剩余的卡以任意顺序置于牌堆底。\n[act]课程(2)：查看自己的牌堆顶1张卡。如果其为偶像大师灰姑娘女孩卡，可以将该卡公开并加入手牌。每回合限1次。"
+ },
+ "Flame General's Regalia TOKEN": {
+  "name": "炎将的双枪",
+  "effect": "每当自己场上的从者进化时，选择敌方场上的1个从者，给予其2点伤害。\n[act] [cost01]，[engage]，将这张卡埋葬：选择自己场上的1个指挥官类型·从者，使其获得「攻击时-给予敌方的全体主战者各2点伤害」能力。"
+ },
+ "Fortuna Regina Evolved": {
+  "name": "Fortuna Regina",
+  "effect": "进化时-查看自己的牌堆顶4张卡。可以将其中1张置于EX区域。将剩余的卡埋葬。\n[act] [cost01]，课程(2)：至多选择敌方场上的2个从者，给予其各2点伤害。"
+ },
+ "Gale Arrow TOKEN": {
+  "name": "疾风箭击",
+  "effect": "选择敌方场上的1个从者。连击(3)-给予其2点伤害。"
+ },
+ "Gargantuan Ghost TOKEN": {
+  "name": "巨大幽灵",
+  "effect": "【守卫】\n在自己的主阶段开始时，将这张卡消失。"
+ },
+ "Gilded Blade TOKEN": {
+  "name": "黄金短剑",
+  "effect": "选择敌方场上的1个从者。给予其2点伤害，如果敌方的墓场中有10张及以上的卡，给予其主战者2点伤害。"
+ },
+ "Gilded Boots TOKEN": {
+  "name": "黄金之靴",
+  "effect": "选择自己场上的1个盗贼类型·从者，使其获得【突进】。如果敌方的墓场中有10张及以上的卡，改为使其获得【疾驰】。"
+ },
+ "Gilded Goblet TOKEN": {
+  "name": "黄金之杯",
+  "effect": "使自己的主战者[defense]+1。如果敌方的墓场中有10张及以上的卡，改为使其[defense]+2。"
+ },
+ "Ginger's Curse TOKEN": {
+  "name": "金杰的诅咒",
+  "effect": "选择敌方场上的1个从者。其失去所有能力。将其攻击力和生命值变为1。"
+ },
+ "Hagoromo Komachi": {
+  "name": "羽衣小町",
+  "effect": "使用这张卡之际，舍弃3张偶像大师灰姑娘女孩卡：这张卡的消费-6。\n----------\n[fanfare]选择敌方场上的1个从者。给予其4点伤害，并抽取2张卡。"
+ },
+ "Holy Cavalier TOKEN": {
+  "name": "圣光骑兵",
+  "effect": "【守卫】\n每当这张卡获得🗡️时，使其获得【突进】。"
+ },
+ "Holy Kitty Evolved": {
+  "name": "神圣翼猫",
+  "effect": "（无效果。）"
+ },
+ "Kaede Takagaki [Nation Blue] TOKEN": {
+  "name": "[Nation Blue]高垣枫",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Kyoko Igarashi [Love Letter] TOKEN": {
+  "name": "[Love Letter]五十岚响子",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Lelouch, Righteous Emperor": {
+  "name": "正义的皇帝·鲁路修",
+  "effect": "[fanfare]死灵充能(10)：从自己的墓场中至多选择2张消费2消费点及以下的[abysscraft]从者卡，将其召唤到自己的场上。使自己场上的其他全体从者获得[attack]+1/[defense]+1。死灵充能(20)：改为使其获得[attack]+3/[defense]+3。\n只要这张卡在自己的场上，自己场上的全体[abysscraft]从者都拥有【突进】。"
+ },
+ "Lilium's Dragon TOKEN": {
+  "name": "莉莉姆之龙",
+  "effect": "【突进】【强袭】\n从者攻击时-将敌方从者的攻击力和生命值变为1。"
+ },
+ "Lilium's Hatchling TOKEN": {
+  "name": "莉莉姆的幼龙",
+  "effect": "【守卫】\n[lastwords]使自己的主战者[defense]+1。"
+ },
+ "Looking Smart! TOKEN": {
+  "name": "有所成长了！",
+  "effect": "选择敌方场上的1个从者。给予其2点伤害，抽取1张卡，之后舍弃1张手牌。"
+ },
+ "Luna's Doll TOKEN": {
+  "name": "露娜的玩偶",
+  "effect": "[fanfare]将自己牌堆顶的2张卡埋葬。\n[act] [engage]，将这张卡埋葬：抽取1张卡。仅在自己的墓场中有10张及以上的卡时才可发动。"
+ },
+ "Lyelth's Marionette TOKEN": {
+  "name": "莱耶尔的傀儡",
+  "effect": "只要这张卡在场上，其卡名同时也被视为「傀儡」。【疾驰】【破魔】【守卫】"
+ },
+ "Magitrain TOKEN": {
+  "name": "魔导列车",
+  "effect": "[act] [cost01]，[engage]自己场上合计消费5及以上的任意数量的从者：将这张卡机动。（直到这个回合结束为止，其变为[attack]4/[defense]5的从者。）\n【疾驰】\n攻击时-选择处于交战状态的敌方场上的1个从者。将其破坏，并使自己的主战者[defense]+2。"
+ },
+ "Medusiana TOKEN": {
+  "name": "梅杜希亚娜",
+  "effect": "【突进】【强袭】【破魔】\n[fanfare]使自己的主战者[defense]+X，X为自己场上的恶魔类型·从者的数量。\n[lastwords]每位对手埋葬1张从者卡。"
+ },
+ "Mercurial Might TOKEN": {
+  "name": "水银的断绝",
+  "effect": "[quick]如果自己的主战者在这个回合将要受到伤害，改为使其受到该数值-1的伤害。抽取1张卡。"
+ },
+ "Mika & Rika": {
+  "name": "美嘉&莉嘉",
+  "effect": "[fanfare]从自己的牌堆中搜寻1张偶像大师灰姑娘女孩法术卡，将其置于EX区域，之后洗牌。这个回合将其消费-3。\n[act]课程(1)：选择自己墓场中的1张偶像大师灰姑娘女孩法术卡，将其置于EX区域。这个回合将其消费-3。仅在自己的墓场中有10张及以上的Passion卡时才可发动，且每回合限1次。"
+ },
+ "Mimi, Right Paw Hellhound TOKEN": {
+  "name": "守卫犬的右腕·米米",
+  "effect": "[lastwords]选择敌方场上的1个从者。给予其2点伤害，并将自己牌堆顶的1张卡埋葬。"
+ },
+ "Minami Nitta [Goddess by the Sunlit Sea]": {
+  "name": "[女神于朝霞之海上]新田美波",
+  "effect": "[fanfare]从自己的牌堆中搜寻1张卡名中包含「阿纳斯塔西娅」的从者卡，将其置于EX区域，之后洗牌。这个回合将其消费-3。\n[act]课程(1)，[engage]：选择敌方场上的1个从者，使其交战。其在操控者的下个开始阶段中不会重置。"
+ },
+ "Miyu Mifune [Parfum Géranium]": {
+  "name": "[Parfum Geranium]三船美优",
+  "effect": "[fanfare]从自己的牌堆中搜寻1张消费1的偶像大师灰姑娘女孩从者卡，将其召唤，之后洗牌。\n[act] [cost01]，课程(1)，[engage]：从自己的牌堆中搜寻1张消费1的偶像大师灰姑娘女孩从者卡，将其召唤，之后洗牌。"
+ },
+ "Mysterian Missile TOKEN": {
+  "name": "神秘飞弹",
+  "effect": "选择敌方场上的1个从者，给予其3点伤害。如果自己的墓场中有10张及以上的学者类型·卡，给予其主战者2点伤害。"
+ },
+ "Nozomi, Chika & Tsumugi": {
+  "name": "望&千歌&纺希",
+  "effect": "[Union Burst][fanfare]从自己的牌堆中搜寻1张护符卡，将其公开并加入手牌，之后洗牌。\n----------\n[act] [engage]自己场上的1张护符卡：选择敌方场上的1个从者，给予其1点伤害。\n[act] [engage]，将3张护符卡埋葬：选择敌方场上的1个从者。给予其与其主战者各3点伤害。"
+ },
+ "One-Tailed Fox TOKEN": {
+  "name": "一尾狐",
+  "effect": "【突进】【守卫】"
+ },
+ "Paper Shikigami TOKEN": {
+  "name": "小纸人",
+  "effect": "[lastwords]抽取1张卡。舍弃1张手牌。"
+ },
+ "Passion Pendant TOKEN": {
+  "name": "Passion项链",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Passion Tiara TOKEN": {
+  "name": "Passion头冠",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。\n----------\n（在游戏开始时，如果你的牌组基于THE IDOLM@STER CINDERELLA GIRLS世界观构筑，将5张魔法道具衍生物置于EX区域。）"
+ },
+ "Quadra Magic TOKEN": {
+  "name": "联合魔法",
+  "effect": "咒链(5)-这张卡的消费-1。\n----------\n至多选择敌方场上的2个从者，给予其各2点伤害。将1张究极魔法衍生物置于EX区域。"
+ },
+ "Ranko Kanzaki [Nation Blue] TOKEN": {
+  "name": "[Nation Blue]神崎兰子",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Ranko Kanzaki [Princess in White]": {
+  "name": "[祝宴之白姬]神崎兰子",
+  "effect": "【守卫】\n[fanfare]选择敌方场上的1个从者，将其破坏。\n死灵充能(5)-使自己的主战者[defense]+3。死灵充能(10)-给予敌方的全体主战者各3点伤害。\n[act]课程(1)：抽取1张卡。每回合限1次。"
+ },
+ "Ranpha & Misora": {
+  "name": "兰法&美空",
+  "effect": "[Union Burst][fanfare]选择敌方场上的1个从者。给予其5点伤害，如果这张卡不是从手牌被召唤到场上，则回复2点消费点。\n----------\n每当自己场上的其他从者的[Union Burst]能力发动时，从这个回合中尚未选择的项目中抉择1项。(1)给予敌方的全体主战者各2点伤害。(2)使自己的主战者[defense]+2。"
+ },
+ "Resentful Blaze TOKEN": {
+  "name": "致命炽燃",
+  "effect": "抉择1项。(1)选择敌方场上的1个从者，给予其4点伤害。(2)至多选择敌方场上的2个从者，如果自己的墓场中有15张及以上的学者类型·卡，给予其各4点伤害。"
+ },
+ "Riamu Yumemi [Shout It to the World]": {
+  "name": "[绝对情绪宣言]梦见璃亚梦",
+  "effect": "[fanfare]给予敌方场上的全体从者各7点伤害。如果自己的墓场中有至少3张Cute卡、至少3张Cool卡和至少3张Passion卡，使这张卡获得【疾驰】，并回复1点消费点。\n[q][act] [cost01]，课程(1)，将这张卡舍弃：选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Rin & Mio": {
+  "name": "凛&未央",
+  "effect": "【疾驰】\n[fanfare]课程(2)：选择敌方场上的1个从者，给予其与自己场上的Cool类型·从者数量等量的伤害。"
+ },
+ "Rulenye, Echoing Scream TOKEN": {
+  "name": "绝叫残响·鲁鲁纳伊",
+  "effect": "【突进】【强袭】"
+ },
+ "Sachiko Koshimizu [Lunatic Show] TOKEN": {
+  "name": "[Lunatic Show]舆水幸子",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Seeds of Salvation TOKEN": {
+  "name": "济度播种",
+  "effect": "抽取1张卡。可以将自己进化牌堆中任意数量的正面朝上的进化后从者卡翻回背面朝上。获得1点进化点。"
+ },
+ "Shin Sato [Gutsy☆Reporter] TOKEN": {
+  "name": "[毅力满满记者]佐藤心",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Silent Rider TOKEN": {
+  "name": "沉默的魔将",
+  "effect": "【疾驰】"
+ },
+ "Sootspawn TOKEN": {
+  "name": "旅笼煤",
+  "effect": "【守卫】\n[lastwords]选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Storm Arrow TOKEN": {
+  "name": "暴风箭击",
+  "effect": "连击(5)-给予敌方的全体主战者各2点伤害。"
+ },
+ "SugarSugar☆Mi〜n Evolved": {
+  "name": "Sugar Sugar☆兔",
+  "effect": "进化时-从自己的墓场中选择1张消费8及以下的从者卡，将其召唤。"
+ },
+ "Tidal Tyranny TOKEN": {
+  "name": "波涛的镇压",
+  "effect": "选择敌方场上的1个从者，给予其4点伤害。如果自己处于溢能状态，改为给予其6点伤害。"
+ },
+ "Twilight Blade TOKEN": {
+  "name": "暮光之刃",
+  "effect": "作为使用这张卡的额外消费，将自己场上的1张天空之刃·蕾夏与1张黎明之刃·娜娜[engage]。\n----------\n给予敌方的全体主战者与敌方场上的全体从者各10点伤害。"
+ },
+ "Uzuki Shimamura [Magical New Me]": {
+  "name": "[为普通的我施加的特殊魔法]岛村卯月",
+  "effect": "[fanfare]从自己的牌堆中搜寻1张卡名不为「[Cinderella Girl]岛村卯月」的偶像大师灰姑娘女孩卡，将其置于EX区域，之后洗牌。如果自己的墓场中有5张及以上的Cute卡，改为搜寻至多2张。\n[act]课程(1)：选择自己EX区域中的1张偶像大师灰姑娘女孩卡，使其获得「这张卡的消费-5」能力。每回合限1次。"
+ },
+ "Val, Trusty Getaway Car TOKEN": {
+  "name": "魔导四轮车·V",
+  "effect": "[act] [engage]自己场上的1张邦妮&巴伦·幽灵二重奏：将这张卡机动。（直到这个回合结束为止，其变为[attack]3/[defense]3的从者。）\n[act] [cost01]，[engage]自己场上的2个从者：将这张卡机动。【疾驰】\n攻击时-如果自己场上有其他的荒野类型·从者，抽取1张卡。"
+ },
+ "Verdant Prayer TOKEN": {
+  "name": "翠绿的祈愿",
+  "effect": "查看自己的牌堆顶7张卡。可以从其中至多召唤3张合计消费5及以下的学者类型和/或野兽类型·从者卡。将剩余的卡以任意顺序置于牌堆底。使自己场上的全体从者获得[attack]+1/[defense]+1。"
+ },
+ "Wolfling's Struggle TOKEN": {
+  "name": "幼狼的奋战",
+  "effect": "选择敌方场上的1个从者。给予其1点伤害，可以舍弃1张手牌。如果这么做，将自己牌堆顶的1张卡埋葬。"
+ },
+ "Youthful Strike TOKEN": {
+  "name": "青春一击",
+  "effect": "选择敌方场上的1个从者与自己场上的1个Togh Keyoh从者。将前者破坏，并使后者获得【疾驰】。"
+ },
+ "Yuki Himekawa [Challengers' Cheer]": {
+  "name": "[挑战者们的应援]姬川友纪",
+  "effect": "【疾驰】\n[fanfare]给予敌方场上的全体从者各4点伤害。如果自己场上的Passion卡的合计消费为10及以上，改为给予其各8点伤害。如果为20及以上，给予敌方的全体主战者各4点伤害。"
+ },
+ "Yuni, Chloe & Chieru": {
+  "name": "优妮&克罗依&千爱瑠",
+  "effect": "[Union Burst][fanfare]从自己的牌堆中至多搜寻2张卡名互不相同、消费2及以下的友好俱乐部卡，将其置于EX区域，之后洗牌。这个回合将其消费-2。\n----------\n每当自己场上的其他从者的[Union Burst]能力发动时，这个回合中自己使用的下1张公主连结法术卡消费-2。"
+ },
+ "Yuuki Otokura [Ripples of My Heart]": {
+  "name": "[Ripple My Heart]乙仓悠贵",
+  "effect": "[fanfare]选择敌方场上的1个从者，使其获得[attack]-3/[defense]-3。如果自己场上有其他的Cute类型·从者，改为使其获得[attack]-5/[defense]-5。\n[act] [cost00]：使这张卡获得【疾驰】。将1张魔法道具衍生物置于EX区域。仅在自己的墓场中有10张及以上的Cute卡时才可发动，且每回合限1次。"
+ },
+ "miroir": {
+  "name": "miroir",
+  "effect": "[fanfare]将自己墓场中的2张消费1的卡消失：从下述之中至多抉择2项。(1)选择敌方场上的1个从者，将其破坏。(2)给予敌方的全体主战者各2点伤害。(3)抽取1张卡。舍弃1张手牌。\n[act] [cost01]，课程(1)：使这个从者获得【突进】。"
+ },
+ "Affection Oath": {
+  "name": "爱之誓约",
+  "effect": "[quick]。\n选择敌方场上的1个从者。给予其2点伤害，将1张光之石英衍生物置于EX区域，可以舍弃1张消费5的碧蓝幻想从者卡。如果这么做，从自己的牌堆中搜寻1张狂热骑士·薇拉卡，将其公开并加入手牌，之后洗牌。"
+ },
+ "Aglovale, Lord of Frost": {
+  "name": "霜之领主·阿格洛瓦勒",
+  "effect": "[fanfare]给予敌方场上的全体从者各X点伤害。X为自己墓场中拥有快速发动的从者的数量。\n快速-[act] [cost03]，将这张卡舍弃：选择敌方场上的1个从者，将其破坏。"
+ },
+ "Airi Totoki [Anniversary Princess]": {
+  "name": "[Anniversary Princess]十时爱梨",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare] [cost01]，课程(1)，舍弃1张Passion卡：选择敌方场上的1个从者，给予其3点伤害。"
+ },
+ "Albacore": {
+  "name": "阿尔巴科尔",
+  "effect": "[fanfare]选择敌方场上的1张卡，将其破坏。\n[act] [engage]，将这张卡埋葬：将1张暗之石英衍生物置于EX区域。抽取1张卡。仅在这个回合中自己已舍弃过暗属性卡时才可发动。"
+ },
+ "Alchemic Flare": {
+  "name": "炼金爆闪",
+  "effect": "当这张卡从自己的手牌中被公开时，将1张火之石英衍生物置于EX区域。选择敌方场上的1个从者。给予其4点伤害，并将1张火之石英衍生物置于EX区域。"
+ },
+ "Aliza, Pugilist Princess": {
+  "name": "拳斗公主·阿莉莎",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare]查看自己的牌堆顶1张卡。如果其为火属性卡，可以将该卡公开并加入手牌。"
+ },
+ "Aliza, Pugilist Princess Evolved": {
+  "name": "拳斗公主·阿莉莎",
+  "effect": "进化时-选择敌方场上的1个从者，使其交战。\n攻击时-将1张火之石英衍生物置于EX区域。"
+ },
+ "Amaterasu": {
+  "name": "天照",
+  "effect": "【守卫】每当这张卡变为交战状态时，使自己的主战者[defense]+1。如果自己场上有月读，改为使其[defense]+2。"
+ },
+ "Anastasia [All-Out Vacation]": {
+  "name": "[All-Out Vacation]阿纳斯塔西娅",
+  "effect": "[fanfare]回复2点消费点。每当自己在自己的回合中使用卡片时，如果这是这个回合中自己使用的第3张卡，回复2点消费点。如果是第5张，使自己场上的全体从者获得[attack]+1/[defense]+1。"
+ },
+ "Anre, the Enlightened One": {
+  "name": "觉悟者·安",
+  "effect": "【守卫】已解锁完全突破上限。当这张卡突破上限时，抽取1张卡，之后舍弃1张手牌。当这张卡完全突破上限时，选择敌方场上的1个从者，给予其4点伤害。\n快速-[act] [cost01]，[engage]：使自己的主战者[defense]+1。"
+ },
+ "Anthuria, Toe-Tapping Torch": {
+  "name": "踏火起舞·安瑟莉亚",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare]从自己的手牌中公开3张火属性卡：将1张火之石英衍生物置于EX区域。使自己的主战者[defense]+2。"
+ },
+ "Anthuria, Toe-Tapping Torch Evolved": {
+  "name": "踏火起舞·安瑟莉亚",
+  "effect": "进化时-选择敌方场上的1个从者。给予其3点伤害，并将1张火之石英衍生物置于EX区域。"
+ },
+ "Arcane Personnel Carrier": {
+  "name": "魔导装甲车",
+  "effect": ""
+ },
+ "Ars Gloria": {
+  "name": "荣耀之术",
+  "effect": "查看自己的牌堆顶4张卡。可以将其中1张土属性、光属性或暗属性卡公开并加入手牌。将剩余的卡以任意顺序置于牌堆底。"
+ },
+ "Ars Magna TOKEN": {
+  "name": "至高之术",
+  "effect": "选择敌方场上的1个从者。给予其与其主战者各2点伤害，并使自己的主战者[defense]+2。"
+ },
+ "Arthur, Slumbering Dragon": {
+  "name": "沉眠之龙·亚瑟",
+  "effect": "如果这个回合中自己操控的从者已突破上限和/或完全突破上限累计3次及以上，这张卡拥有【疾驰】【强袭】和【破魔】。\n[fanfare]如果自己的场上没有名为「沉眠之狮·莫德雷德」的卡，从自己的牌堆中搜寻1张沉眠之狮·莫德雷德卡，将其召唤，之后洗牌。"
+ },
+ "Arulumaya, Mystic Seer": {
+  "name": "神秘占卜师·阿露玛雅",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare]将1张土之石英衍生物置于EX区域。使自己的主战者[defense]+2。可以将自己进化牌堆中的1张背面朝上的进化后土属性从者卡翻为正面朝上。"
+ },
+ "Arulumaya, Mystic Seer Evolved": {
+  "name": "神秘占卜师·阿露玛雅",
+  "effect": "进化时-选择敌方场上的1个从者。给予其与自己进化牌堆中正面朝上的进化后土属性从者卡数量等量的伤害，并将1张土之石英衍生物置于EX区域。"
+ },
+ "Asuka Ninomiya [Saite Jewel] TOKEN": {
+  "name": "[Saite Jewel]二宫飞鸟",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Ayer, Ashen Brawler": {
+  "name": "灰烬拳斗士·艾尔",
+  "effect": "【突进】\n[fanfare]可以将自己进化牌堆中的1张背面朝上的进化后土属性从者卡翻为正面朝上。之后，如果自己的进化牌堆中有4张及以上正面朝上的进化后土属性从者卡，使这张卡[attack]+2并获得【强袭】。\n攻击时-抽取1张卡。"
+ },
+ "Ayumi": {
+  "name": "亚由美",
+  "effect": "[Union Burst]攻击时-选择敌方场上的1个从者。其在操控者的下个开始阶段中不会重置。"
+ },
+ "Bai Ze TOKEN": {
+  "name": "白泽",
+  "effect": "【突进】【强袭】【守卫】\n快速-[act] [cost01]：使自己的主战者[defense]+2。每回合限1次。"
+ },
+ "Beachside Memories": {
+  "name": "海滨的回忆",
+  "effect": "[quick]选择敌方场上的1个从者。给予其5点伤害，如果自己场上有Passion类型·从者，抽取1张卡。"
+ },
+ "Beatrix, Undying Blue": {
+  "name": "不灭之蓝·贝雅特丽丝",
+  "effect": "【疾驰】当这张卡突破上限时，抉择1项。(1)从自己的牌堆中搜寻1张绯红枪士·杰塔卡，将其召唤，之后洗牌。(2)回复4点消费点。"
+ },
+ "Bullet Bike": {
+  "name": "机动二轮车",
+  "effect": ""
+ },
+ "Cagliostro, Adorable Genius": {
+  "name": "可爱天才·卡莉奥斯特罗",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare]如果自己的消费点上限为7及以上，将1张至高之术与黄金砖衍生物置于EX区域。\n[act] [engage]，舍弃1张碧蓝幻想卡：选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Cagliostro, Adorable Genius Evolved": {
+  "name": "可爱天才·卡莉奥斯特罗",
+  "effect": "进化时-选择敌方场上的1个从者，给予其2点伤害。\n[act] [engage]，舍弃1张碧蓝幻想卡：选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Call of the Guild": {
+  "name": "公会的召唤",
+  "effect": "查看自己的牌堆顶4张卡。可以将其中1张公主连结从者卡置于EX区域。将剩余的卡以任意顺序置于牌堆底。"
+ },
+ "Camieux, Gunpowder Gal TOKEN": {
+  "name": "火药少女·卡米优",
+  "effect": "【突进】【强袭】\n[lastwords]给予敌方的全体主战者各2点伤害。"
+ },
+ "Cassius, Sky-Yearning Arrival": {
+  "name": "憧憬天空者·卡西乌斯",
+  "effect": "[fanfare]抽取1张卡。如果自己的墓场中有7个及以上拥有快速发动的从者，回复3点消费点。\n快速-[act] [cost01]，将这张卡舍弃：查看自己的牌堆顶3张卡。可以将其中1张拥有快速-[act]的从者卡公开并加入手牌。将剩余的卡以任意顺序置于牌堆底。"
+ },
+ "Celeste Omega": {
+  "name": "塞莱斯特·欧米伽",
+  "effect": "每回合限1次，当自己舍弃暗属性卡时，选择敌方场上的1个从者，给予其1点伤害。\n[act] [engage]，舍弃1张暗属性卡：查看自己的牌堆顶1张卡。可以将该卡置于牌堆底。"
+ },
+ "Chie Sasaki [Step to Mirai] TOKEN": {
+  "name": "[Step to Mirai]佐佐木千枝",
+  "effect": "使自己的主战者[defense]+1。抽取1张卡。"
+ },
+ "Chloe, What a Gal": {
+  "name": "真是个好家伙·克罗依",
+  "effect": "[fanfare]舍弃1张暗属性卡：抽取1张卡。\n[act] [engage]：选择自己墓场中的1张暗属性卡，将其置于牌堆底。"
+ },
+ "Coco, Left Paw Hellhound": {
+  "name": "守卫犬的左腕·可可",
+  "effect": ""
+ },
+ "Colossus Omega": {
+  "name": "巨像·欧米伽",
+  "effect": "[fanfare]从自己的手牌中公开3张火属性卡：选择敌方场上的1个从者，给予其2点伤害。\n[act] [cost01]，[engage]，从自己的手牌中公开1张火属性卡：选择敌方场上的1个从者，给予其1点伤害。"
+ },
+ "Comet Drive": {
+  "name": "彗星驱动",
+  "effect": "这张卡的消费-X。X为「这个回合中自己操控的从者突破上限和/或完全突破上限的次数」。\n----------\n选择敌方场上的1个从者。给予其4点伤害，并将1张风之石英衍生物置于EX区域。"
+ },
+ "Corruption": {
+  "name": "腐化",
+  "effect": "作为使用这张卡的额外消费，舍弃1张暗属性卡。\n----------\n给予敌方场上的全体从者各5点伤害，并给予敌方的全体主战者各2点伤害。"
+ },
+ "Cucouroux, Green Gunsmith": {
+  "name": "绿之枪匠·库库露",
+  "effect": "[evolve] [cost01]：使这张卡进化。\n[fanfare]如果自己的墓场中有7个及以上拥有快速发动的从者，召唤1张火药少女·卡米优衍生物。\n快速-[act] [cost01]，将这张卡舍弃：给予敌方的全体主战者各2点伤害。"
+ },
+ "Cucouroux, Green Gunsmith Evolved": {
+  "name": "绿之枪匠·库库露",
+  "effect": "进化时-选择敌方场上的1个从者，给予其2点伤害。"
+ },
+ "Cupitan, Iridescent Archer": {
+  "name": "虹彩弓手·丘比特",
+  "effect": "[fanfare]将1张水之石英衍生物置于EX区域。\n快速-[act] [engage]：选择敌方场上的1个从者，给予其1点伤害。如果自己的墓场中有7个及以上拥有快速发动的从者，改为给予其7点伤害，并给予其主战者2点伤害。"
+ },
+ "Danua, Grim Puppetmaster": {
+  "name": "阴郁操偶师·达努亚",
+  "effect": "[evolve] [cost01]：使这张卡进化。"
+ },
+ "Danua, Grim Puppetmaster Evolved": {
+  "name": "阴郁操偶师·达努亚",
+  "effect": "进化时-从自己的牌堆中搜寻1张消费5的碧蓝幻想从者卡，将其公开并加入手牌，之后洗牌。"
+ },
+ "Dark Quartz TOKEN": {
+  "name": "暗之石英",
+  "effect": "[act] [cost00]：选择自己场上的1个暗属性从者，使其突破上限。如果其拥有已解锁完全突破上限且已突破上限，改为使其完全突破上限。\n（将这张卡从自己的EX区域置于所选从者的下方。突破上限的从者获得[attack]+1。完全突破上限的从者获得[attack]+1/[defense]+1）"
+ },
+ "De La Fille, Gem Princess": {
+  "name": "宝石公主·德拉菲尔",
+  "effect": "【守卫】\n[fanfare]选择敌方场上的1个从者。将其消失，并将1张光之石英衍生物置于EX区域。\n在自己的结束阶段开始时，使自己的主战者[defense]+1。如果自己场上有3张及以上消费5的碧蓝幻想从者卡，改为使其[defense]+3。"
+ },
+ "Deathscythe Nun": {
+  "name": "死镰修女",
+  "effect": "【破魔】\n[fanfare]选择自己场上的另一个[havencraft]从者，使其获得【破魔】。"
+ },
+ "Divine Retribution": {
+  "name": "天罚",
+  "effect": "[quick]选择敌方场上的1个从者。将其破坏，如果自己场上有进化后从者，将这张卡置于其持有者的EX区域。"
+ }
+}

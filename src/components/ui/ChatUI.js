@@ -191,7 +191,7 @@ export default function ChatUI({
   const reduxEnemyName = useSelector((state) => state.card.enemyName);
   const reduxEnemyAvatar = useSelector((state) => state.card.enemyAvatar);
   const { user: authUser } = useAuth();
-  const myChatName = (authUser && discordName(authUser)) || "You";
+  const myChatName = (authUser && discordName(authUser)) || "你";
   const myChatAvatar =
     (authUser && discordAvatar(authUser)) || classLogo(reduxLeader);
   const theirChatAvatar = classLogo(reduxEnemyLeader);
@@ -359,7 +359,7 @@ export default function ChatUI({
         {!inline && (
           <IconButton
             size="small"
-            aria-label="minimize chat"
+            aria-label="最小化聊天"
             onClick={() => setMinimized(true)}
             sx={{ color: META, "&:hover": { color: "#fff" } }}
           >
@@ -369,8 +369,8 @@ export default function ChatUI({
 
         {/* Chat / Game Log tabs */}
         {[
-          { key: "log", label: "Game Log" },
-          { key: "chat", label: "Chat" },
+          { key: "log", label: "对局日志" },
+          { key: "chat", label: "聊天" },
         ].map(({ key, label }) => {
           const selected = activeTab === key;
           return (
@@ -417,7 +417,7 @@ export default function ChatUI({
           {activeTab === "log" && !expanded && (
             <IconButton
               size="small"
-              aria-label="expand log"
+              aria-label="展开日志"
               onClick={() => dispatch(setChatExpanded(true))}
               sx={{
                 color: META,
@@ -432,7 +432,7 @@ export default function ChatUI({
           {activeTab === "log" && expanded && (
             <IconButton
               size="small"
-              aria-label="collapse log"
+              aria-label="收起日志"
               onClick={() => dispatch(setChatExpanded(false))}
               sx={{
                 color: META,
@@ -532,7 +532,7 @@ export default function ChatUI({
                     }}
                   >
                     <span style={{ color: side.accent }}>
-                      {mine ? myChatName : reduxEnemyName || "Opponent"}
+                      {mine ? myChatName : reduxEnemyName || "对手"}
                     </span>
                     {time && <span style={{ color: META }}>{` · ${time}`}</span>}
                   </span>
@@ -627,7 +627,7 @@ export default function ChatUI({
                     <span style={{ color: side.accent, fontWeight: 600 }}>
                       {group.mine
                         ? myChatName
-                        : group.msgs[0].name || reduxEnemyName || "Opponent"}
+                        : group.msgs[0].name || reduxEnemyName || "对手"}
                     </span>
                     {group.msgs[0].time && (
                       <span
@@ -677,8 +677,8 @@ export default function ChatUI({
         >
           <InputBase
             value={chatMessage}
-            placeholder="Message @Opponent"
-            inputProps={{ maxLength: 50, "aria-label": "chat message" }}
+            placeholder="发给对手的消息"
+            inputProps={{ maxLength: 50, "aria-label": "聊天消息" }}
             onChange={(e) => setChatMessage(e.target.value)}
             onKeyPress={(e) => {
               if (e.key === "Enter") {
@@ -705,7 +705,7 @@ export default function ChatUI({
             }}
           />
           <IconButton
-            aria-label="send message"
+            aria-label="发送消息"
             onClick={sendMessage}
             disabled={chatMessage.trim() === ""}
             sx={{
@@ -806,7 +806,7 @@ export default function ChatUI({
             <div style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>
               <Button
                 variant="outlined"
-                aria-label="open chat"
+                aria-label="打开聊天"
                 onClick={restoreChat}
                 sx={{
                   minWidth: 0,
@@ -831,7 +831,7 @@ export default function ChatUI({
               {openSnack && (
                 <div
                   role="button"
-                  aria-label="new chat message, open chat"
+                  aria-label="有新聊天消息，打开聊天"
                   onClick={() => {
                     // A chat notification should land on the Chat tab, even
                     // though the panel defaults to the Game Log tab.
@@ -867,7 +867,7 @@ export default function ChatUI({
                         textTransform: "uppercase",
                       }}
                     >
-                      New message
+                      新消息
                     </span>
                     <span style={{ fontSize: 14, wordBreak: "break-word" }}>
                       {reduxLastChatMessage}
@@ -875,7 +875,7 @@ export default function ChatUI({
                   </span>
                   <IconButton
                     size="small"
-                    aria-label="dismiss notification"
+                    aria-label="关闭通知"
                     sx={{ color: META, "&:hover": { color: "#fff" } }}
                     onClick={(e) => {
                       e.stopPropagation();

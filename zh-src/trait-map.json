@@ -1,0 +1,307 @@
+{
+ "Pixie": {
+  "cn": "妖精",
+  "votes": 60,
+  "total": 62
+ },
+ "Verdant": {
+  "cn": "植物族",
+  "votes": 17,
+  "total": 17
+ },
+ "Fae-Touched": {
+  "cn": "精霊",
+  "votes": 24,
+  "total": 24
+ },
+ "Commander": {
+  "cn": "指揮官",
+  "votes": 80,
+  "total": 80
+ },
+ "Officer": {
+  "cn": "兵士",
+  "votes": 102,
+  "total": 102
+ },
+ "Thief": {
+  "cn": "盗賊",
+  "votes": 18,
+  "total": 18
+ },
+ "Supreme": {
+  "cn": "超克",
+  "votes": 67,
+  "total": 68
+ },
+ "Wyrmkin": {
+  "cn": "竜族",
+  "votes": 121,
+  "total": 124
+ },
+ "Marine": {
+  "cn": "海洋",
+  "votes": 64,
+  "total": 66
+ },
+ "Departed": {
+  "cn": "死者",
+  "votes": 81,
+  "total": 90
+ },
+ "Demon": {
+  "cn": "魔界",
+  "votes": 126,
+  "total": 131
+ },
+ "Vampire": {
+  "cn": "吸血鬼",
+  "votes": 45,
+  "total": 48
+ },
+ "Zealot": {
+  "cn": "狂信",
+  "votes": 29,
+  "total": 32
+ },
+ "Luminary": {
+  "cn": "先導",
+  "votes": 27,
+  "total": 29
+ },
+ "Lightborne": {
+  "cn": "光輝",
+  "votes": 27,
+  "total": 30
+ },
+ "Faith": {
+  "cn": "信仰",
+  "votes": 118,
+  "total": 120
+ },
+ "Beast": {
+  "cn": "獣",
+  "votes": 51,
+  "total": 53
+ },
+ "Mercenary": {
+  "cn": "傭兵",
+  "votes": 19,
+  "total": 22
+ },
+ "Academic": {
+  "cn": "学院",
+  "votes": 6,
+  "total": 6
+ },
+ "Hunter": {
+  "cn": "狩人",
+  "votes": 34,
+  "total": 34
+ },
+ "Onmyoji": {
+  "cn": "陰陽師",
+  "votes": 10,
+  "total": 10
+ },
+ "Necromancer": {
+  "cn": "死霊術師",
+  "votes": 25,
+  "total": 27
+ },
+ "Avian": {
+  "cn": "鳥族",
+  "votes": 12,
+  "total": 12
+ },
+ "Omen": {
+  "cn": "絶傑",
+  "votes": 39,
+  "total": 39
+ },
+ "Puppetry": {
+  "cn": "人形",
+  "votes": 35,
+  "total": 35
+ },
+ "Ninja": {
+  "cn": "忍者",
+  "votes": 1,
+  "total": 1
+ },
+ "Arcanaform": {
+  "cn": "魔法生物",
+  "votes": 8,
+  "total": 10
+ },
+ "Condemned": {
+  "cn": "八獄",
+  "votes": 1,
+  "total": 1
+ },
+ "Togh Keyoh": {
+  "cn": "透京",
+  "votes": 6,
+  "total": 6
+ },
+ "Assassin": {
+  "cn": "暗殺者",
+  "votes": 14,
+  "total": 14
+ },
+ "Merchant": {
+  "cn": "商人",
+  "votes": 6,
+  "total": 6
+ },
+ "Alchemist": {
+  "cn": "錬金術師",
+  "votes": 17,
+  "total": 18
+ },
+ "Natura": {
+  "cn": "自然",
+  "votes": 12,
+  "total": 12
+ },
+ "Machina": {
+  "cn": "機械",
+  "votes": 14,
+  "total": 14
+ },
+ "Festive": {
+  "cn": "宴楽",
+  "votes": 5,
+  "total": 5
+ },
+ "Fallen Angel": {
+  "cn": "堕天使",
+  "votes": 26,
+  "total": 28
+ },
+ "Angel": {
+  "cn": "天使",
+  "votes": 54,
+  "total": 55
+ },
+ "Deity": {
+  "cn": "大神",
+  "votes": 14,
+  "total": 14
+ },
+ "Archfiend": {
+  "cn": "魔王",
+  "votes": 14,
+  "total": 15
+ },
+ "Shikigami": {
+  "cn": "式神",
+  "votes": 6,
+  "total": 6
+ },
+ "Gigant": {
+  "cn": "巨人",
+  "votes": 9,
+  "total": 9
+ },
+ "Loot": {
+  "cn": "財宝",
+  "votes": 6,
+  "total": 6
+ },
+ "Yokai": {
+  "cn": "妖怪",
+  "votes": 9,
+  "total": 11
+ },
+ "Phoenix": {
+  "cn": "不死鳥",
+  "votes": 7,
+  "total": 7
+ },
+ "Detective": {
+  "cn": "探偵",
+  "votes": 2,
+  "total": 3
+ },
+ "Fable": {
+  "cn": "童話",
+  "votes": 22,
+  "total": 22
+ },
+ "Insect": {
+  "cn": "虫族",
+  "votes": 4,
+  "total": 4
+ },
+ "Forbidden": {
+  "cn": "禁忌",
+  "votes": 1,
+  "total": 1
+ },
+ "Armed": {
+  "cn": "武装",
+  "votes": 3,
+  "total": 4
+ },
+ "Draconic Duelist": {
+  "cn": "武闘竜人",
+  "votes": 4,
+  "total": 5
+ },
+ "Mage": {
+  "cn": "竜族",
+  "votes": 2,
+  "total": 3
+ },
+ "Dragonheart": {
+  "cn": "海洋",
+  "votes": 1,
+  "total": 1
+ },
+ "Dragonewt": {
+  "cn": "吸血鬼",
+  "votes": 1,
+  "total": 2
+ },
+ "Golem": {
+  "cn": "竜族",
+  "votes": 1,
+  "total": 1
+ },
+ "Earth Sigil": {
+  "cn": "海洋",
+  "votes": 1,
+  "total": 1
+ },
+ "Arena": {
+  "cn": "光輝",
+  "votes": 2,
+  "total": 5
+ },
+ "Goblinoid": {
+  "cn": "挑戦者",
+  "votes": 2,
+  "total": 2
+ },
+ "Celestial": {
+  "cn": "星神",
+  "votes": 1,
+  "total": 1
+ },
+ "Chess": {
+  "cn": "武装",
+  "votes": 1,
+  "total": 1
+ },
+ "Fiend": {
+  "cn": "悪魔",
+  "votes": 7,
+  "total": 8
+ },
+ "Dancer": {
+  "cn": "光輝",
+  "votes": 1,
+  "total": 1
+ }
+}

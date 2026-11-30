@@ -165,9 +165,10 @@ export default function DeckShareCard({ deck, ownerName, url }) {
     const t = primaryType(name);
     if (types[t] != null) types[t] += count;
   }
+  const TYPE_LABELS = { Follower: "从者", Spell: "法术", Amulet: "护符" };
   const breakdown = ["Follower", "Spell", "Amulet"]
     .filter((t) => types[t] > 0)
-    .map((t) => `${types[t]} ${t}${types[t] === 1 ? "" : "s"}`)
+    .map((t) => `${types[t]} ${TYPE_LABELS[t]}`)
     .join("  •  ");
 
   // The deck's own hero art: the chosen cover card when set (main or evolve),
@@ -220,7 +221,7 @@ export default function DeckShareCard({ deck, ownerName, url }) {
               wordBreak: "break-word",
             }}
           >
-            {deck?.name || "Untitled deck"}
+            {deck?.name || "未命名卡组"}
           </div>
           <div
             style={{
@@ -235,10 +236,10 @@ export default function DeckShareCard({ deck, ownerName, url }) {
             {clsIcon && (
               <img src={clsIcon} alt="" style={{ height: 30, display: "block" }} />
             )}
-            <span>{CLASS_LABELS[cls] || "Deck"}</span>
+            <span>{CLASS_LABELS[cls] || "卡组"}</span>
             <span style={{ color: "rgba(255,255,255,0.35)" }}>•</span>
             <span style={{ color: "rgba(255,255,255,0.82)" }}>
-              {mainLen} cards + {evoLen} evo
+              {mainLen} 张卡 + {evoLen} 张进化
             </span>
           </div>
           {breakdown && (
@@ -260,7 +261,7 @@ export default function DeckShareCard({ deck, ownerName, url }) {
                 font: "400 21px/1 Arial, Helvetica, sans-serif",
               }}
             >
-              shared by {ownerName}
+              由 {ownerName} 分享
             </div>
           )}
         </div>
@@ -268,14 +269,14 @@ export default function DeckShareCard({ deck, ownerName, url }) {
 
       {main.length > 0 && (
         <>
-          <SectionTitle>Main Deck ({mainLen})</SectionTitle>
+          <SectionTitle>主卡组（{mainLen}）</SectionTitle>
           <Grid entries={main} art={art} />
         </>
       )}
 
       {evo.length > 0 && (
         <>
-          <SectionTitle>Evo Deck ({evoLen})</SectionTitle>
+          <SectionTitle>进化卡组（{evoLen}）</SectionTitle>
           <Grid entries={evo} art={art} />
         </>
       )}

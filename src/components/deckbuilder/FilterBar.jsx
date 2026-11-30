@@ -9,6 +9,7 @@ import ExpandLessIcon from "@mui/icons-material/ExpandLess";
 import {
   CARD_TYPES, TRAITS, RARITIES, COST_BUCKETS, STAT_BUCKETS, hasActiveFilters,
 } from "../../decks/cardDetails";
+import { rarityLabel, traitLabel, cardTypeLabel } from "../../decks/zh/labels";
 import {
   COLORS, FONT, CLASS_ORDER, CLASS_LABELS, CLASS_COLORS,
 } from "./theme";
@@ -104,12 +105,12 @@ export default function FilterBar({
             "& .MuiToggleButton-root.Mui-selected:hover": { background: COLORS.glow },
           }}
         >
-          <ToggleButton value="main">Main</ToggleButton>
-          <ToggleButton value="evo">Evolve</ToggleButton>
-          <ToggleButton value="tokens">Tokens</ToggleButton>
+          <ToggleButton value="main">主卡组</ToggleButton>
+          <ToggleButton value="evo">进化</ToggleButton>
+          <ToggleButton value="tokens">衍生物</ToggleButton>
         </ToggleButtonGroup>
 
-        <TextField size="small" placeholder="Search name or text…" value={search}
+        <TextField size="small" placeholder="搜索卡名或文本…" value={search}
           onChange={(e) => onSearch(e.target.value)}
           sx={{ ...fieldSx, flex: m ? "1 1 40px" : "1 1 200px", minWidth: 0, "& .MuiInputBase-input": { fontSize: m ? 13 : undefined } }} />
 
@@ -127,14 +128,14 @@ export default function FilterBar({
         >
           {m
             ? <TuneIcon sx={{ fontSize: 19 }} />
-            : <>Filters{active ? <span style={{ marginLeft: 6, width: 7, height: 7, borderRadius: "50%", background: COLORS.gold }} /> : null}</>}
+            : <>筛选{active ? <span style={{ marginLeft: 6, width: 7, height: 7, borderRadius: "50%", background: COLORS.gold }} /> : null}</>}
         </Button>
       </div>
 
       {!show && active && (
         <div style={{ paddingTop: 8 }}>
           <Button size="small" onClick={onClear} sx={{ color: COLORS.gold, fontFamily: FONT, textTransform: "none" }}>
-            Clear filters
+            清除筛选
           </Button>
         </div>
       )}
@@ -144,42 +145,43 @@ export default function FilterBar({
       {/* set + rarity + trait dropdowns */}
       <div style={{ display: "flex", gap: m ? 8 : 12, alignItems: "center", flexWrap: "wrap" }}>
         <FormControl size="small" sx={{ ...fieldSx, ...(m ? { flex: "1 1 120px", minWidth: 0 } : { minWidth: 190 }) }}>
-          <InputLabel>Set</InputLabel>
-          <Select label="Set" value={set} onChange={(e) => onSet(e.target.value)}
+          <InputLabel>卡包</InputLabel>
+          <Select label="卡包" value={set} onChange={(e) => onSet(e.target.value)}
             MenuProps={{ PaperProps: { style: { maxHeight: 420 } } }}>
-            <MenuItem value="all">All Sets</MenuItem>
+            <MenuItem value="all">全部卡包</MenuItem>
             {setOptions.map((s) => <MenuItem key={s.code} value={s.code}>{s.label}</MenuItem>)}
           </Select>
         </FormControl>
 
         <FormControl size="small" sx={{ ...fieldSx, ...(m ? { flex: "1 1 110px", minWidth: 0 } : { minWidth: 160 }) }}>
-          <InputLabel>Rarity</InputLabel>
-          <Select multiple label="Rarity" value={rarities}
+          <InputLabel>稀有度</InputLabel>
+          <Select multiple label="稀有度" value={rarities}
             onChange={(e) => onRarities(typeof e.target.value === "string" ? e.target.value.split(",") : e.target.value)}
             renderValue={(sel) => sel.join(", ")}>
-            {RARITIES.map((r) => <MenuItem key={r} value={r}>{r}</MenuItem>)}
+            {RARITIES.map((r) => <MenuItem key={r} value={r}>{rarityLabel(r)}</MenuItem>)}
           </Select>
         </FormControl>
 
         <Autocomplete multiple size="small" options={TRAITS} value={traits}
           onChange={(_, v) => onTraits(v)} disableCloseOnSelect
+          getOptionLabel={(o) => traitLabel(o)}
           sx={{ ...fieldSx, ...(m ? { flex: "1 1 100%" } : { width: 240 }) }}
-          renderInput={(params) => <TextField {...params} label="Trait" placeholder="Trait…" />}
+          renderInput={(params) => <TextField {...params} label="特性" placeholder="特性…" />}
           renderTags={(value, getTagProps) =>
             value.map((option, index) => (
-              <Chip size="small" label={option} {...getTagProps({ index })} sx={{ color: "#fff", background: COLORS.glow }} />
+              <Chip size="small" label={traitLabel(option)} {...getTagProps({ index })} sx={{ color: "#fff", background: COLORS.glow }} />
             ))}
         />
 
         {active && (
           <Button size="small" onClick={onClear} sx={{ color: COLORS.gold, fontFamily: FONT, textTransform: "none" }}>
-            Clear filters
+            清除筛选
           </Button>
         )}
       </div>
 
-      <Row label="Class" compact={m}>
-        <Pill compact={m} active={klass === "all"} onClick={() => onClass("all")}>All</Pill>
+      <Row label="职业" compact={m}>
+        <Pill compact={m} active={klass === "all"} onClick={() => onClass("all")}>全部</Pill>
         {CLASS_ORDER.map((c) => (
           <Pill key={c} compact={m} active={klass === c} accent={CLASS_COLORS[c]}
             onClick={() => onClass(klass === c ? "all" : c)}>
@@ -190,29 +192,29 @@ export default function FilterBar({
         ))}
       </Row>
 
-      <Row label="Type" compact={m}>
+      <Row label="类型" compact={m}>
         {CARD_TYPES.map((t) => (
-          <Pill key={t} compact={m} active={types.includes(t)} onClick={() => toggleInArray(types, t, onTypes)}>{t}</Pill>
+          <Pill key={t} compact={m} active={types.includes(t)} onClick={() => toggleInArray(types, t, onTypes)}>{cardTypeLabel(t)}</Pill>
         ))}
       </Row>
 
-      <Row label="Display" compact={m}>
-        <Pill compact={m} active={excludeDupes} onClick={() => onExcludeDupes(!excludeDupes)}>Duplicates</Pill>
+      <Row label="显示" compact={m}>
+        <Pill compact={m} active={excludeDupes} onClick={() => onExcludeDupes(!excludeDupes)}>重复卡</Pill>
       </Row>
 
-      <Row label="Cost" compact={m}>
+      <Row label="费用" compact={m}>
         {COST_BUCKETS.map((c) => (
           <NumPill key={c} compact={m} active={costs.includes(c)} onClick={() => toggleInArray(costs, c, onCosts)}>{c}</NumPill>
         ))}
       </Row>
 
-      <Row label="Attack" compact={m}>
+      <Row label="攻击" compact={m}>
         {STAT_BUCKETS.map((a) => (
           <NumPill key={a} compact={m} active={attacks.includes(a)} onClick={() => toggleInArray(attacks, a, onAttacks)}>{a}</NumPill>
         ))}
       </Row>
 
-      <Row label="Defense" compact={m}>
+      <Row label="生命" compact={m}>
         {STAT_BUCKETS.map((dv) => (
           <NumPill key={dv} compact={m} active={defenses.includes(dv)} onClick={() => toggleInArray(defenses, dv, onDefenses)}>{dv}</NumPill>
         ))}

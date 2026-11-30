@@ -7,6 +7,7 @@ import RemoveIcon from "@mui/icons-material/Remove";
 import { cardImage, cardImageSrc, cardNoImage, cardNoThumb, toThumb } from "../../decks/getCards";
 import { getCost, primaryType } from "../../decks/cardDetails";
 import { COLORS, FONT, CLASS_ORDER, DECK_CLASS_ORDER, CLASS_LABELS, CLASS_COLORS, displayName } from "./theme";
+import { cardDisplayName } from "../../decks/zh";
 import { classIcon } from "./icons";
 
 const sortedEntries = (map) =>
@@ -23,7 +24,7 @@ const sortedEntries = (map) =>
 const DeckCard = ({ name, count, copyMax, artNo, onInspect, onAdd, onRemove, readOnly }) => (
   <div
     onClick={() => (readOnly ? onInspect(name) : onAdd && onAdd(name))}
-    title={displayName(name)}
+    title={cardDisplayName(name)}
     style={{
       position: "relative", borderRadius: 6, overflow: "hidden", cursor: "pointer",
       aspectRatio: "124 / 173", background: COLORS.inset,
@@ -48,7 +49,7 @@ const DeckCard = ({ name, count, copyMax, artNo, onInspect, onAdd, onRemove, rea
     <div style={deckBar}>
       <button
         onClick={(e) => { e.stopPropagation(); onInspect(name); }}
-        title="Inspect card" style={deckBarBtn}
+        title="查看卡牌" style={deckBarBtn}
       >
         <SearchIcon sx={{ fontSize: 32 }} />
       </button>
@@ -56,7 +57,7 @@ const DeckCard = ({ name, count, copyMax, artNo, onInspect, onAdd, onRemove, rea
       {!readOnly && (
         <button
           onClick={(e) => { e.stopPropagation(); if (onRemove) onRemove(name); }}
-          title="Remove from deck" style={deckBarBtn}
+          title="从卡组移除" style={deckBarBtn}
         >
           <DeleteOutlineIcon sx={{ fontSize: 32 }} />
         </button>
@@ -117,9 +118,9 @@ const DeckRow = ({ name, count, artNo, onInspect, onAdd, onRemove, addDisabled }
         flex: 1, color: COLORS.text, fontFamily: FONT, fontSize: 13,
         whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis",
       }}
-      title={displayName(name)}
+      title={cardDisplayName(name)}
     >
-      {displayName(name)}
+      {cardDisplayName(name)}
     </span>
     <RowBtn onClick={(e) => { e.stopPropagation(); onRemove(name); }}><RemoveIcon sx={{ fontSize: 16 }} /></RowBtn>
     <RowBtn disabled={addDisabled} onClick={(e) => { e.stopPropagation(); if (!addDisabled) onAdd(name); }}>
@@ -170,26 +171,26 @@ const CoverSelect = ({ cover, onCoverChange, options, artNoOf, inputSx }) => {
   const value = cover && options.includes(cover) ? cover : "";
   return (
     <FormControl size="small" sx={inputSx}>
-      <InputLabel>Cover Card</InputLabel>
+      <InputLabel>封面卡</InputLabel>
       <Select
-        label="Cover Card"
+        label="封面卡"
         value={value}
         onChange={(e) => onCoverChange(e.target.value)}
         renderValue={(v) => (
           <span style={{ display: "inline-flex", alignItems: "center", gap: 8, minWidth: 0 }}>
             {v ? <CardThumb name={v} artNo={artNoOf ? artNoOf(v) : null} /> : null}
             <span style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-              {v ? displayName(v) : "Auto (middle card)"}
+              {v ? cardDisplayName(v) : "自动（中间那张）"}
             </span>
           </span>
         )}
       >
-        <MenuItem value="">Auto (middle card)</MenuItem>
+        <MenuItem value="">自动（中间那张）</MenuItem>
         {options.map((n) => (
           <MenuItem key={n} value={n}>
             <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
               <CardThumb name={n} artNo={artNoOf ? artNoOf(n) : null} />
-              {displayName(n)}
+              {cardDisplayName(n)}
             </span>
           </MenuItem>
         ))}
@@ -214,7 +215,7 @@ export const ManaCurve = ({ map }) => {
   return (
     <div style={{ background: COLORS.inset, borderRadius: 10, padding: "8px 8px 6px", marginBottom: 12 }}>
       <div style={{ textAlign: "center", color: COLORS.text, fontFamily: FONT, fontSize: 13, fontWeight: 700, marginBottom: 6 }}>
-        Cost
+        费用
       </div>
       <div style={{ display: "flex", gap: 4, marginBottom: 5 }}>
         {buckets.map((v, i) => (
@@ -280,19 +281,19 @@ export const Breakdown = ({ deckMap, evoDeckMap, deckLen, evoLen }) => {
     <div style={{ background: COLORS.inset, borderRadius: 10, padding: "10px 12px", marginBottom: 12 }}>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div>
-          <StatLine label="Follower" value={main.Follower} />
-          <StatLine label="Spell" value={main.Spell} />
-          <StatLine label="Amulet" value={main.Amulet} />
+          <StatLine label="从者" value={main.Follower} />
+          <StatLine label="法术" value={main.Spell} />
+          <StatLine label="护符" value={main.Amulet} />
         </div>
-        <div style={pcsStyle}>{deckLen} / 50 pcs</div>
+        <div style={pcsStyle}>{deckLen} / 50 张</div>
       </div>
       <div style={{ borderTop: `1px solid ${COLORS.border}`, margin: "8px 0" }} />
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <div>
-          <StatLine label="Evolved" value={evolved} />
-          <StatLine label="Advanced" value={advanced} />
+          <StatLine label="进化后" value={evolved} />
+          <StatLine label="超进化后" value={advanced} />
         </div>
-        <div style={pcsStyle}>{evoLen} / 10 pcs</div>
+        <div style={pcsStyle}>{evoLen} / 10 张</div>
       </div>
     </div>
   );
@@ -342,7 +343,7 @@ export default function DeckPanel({
           // Preview: name + class shown but not editable.
           <div style={{ display: "flex", flexDirection: "column", gap: 6, padding: "2px 40px 0 2px" }}>
             <div style={{ color: COLORS.text, fontFamily: FONT, fontSize: 19, fontWeight: 700, lineHeight: 1.2 }}>
-              {name || "Untitled deck"}
+              {name || "未命名卡组"}
             </div>
             {deckClass && (
               <div style={{ display: "inline-flex", alignItems: "center", gap: 8, color: COLORS.textDim, fontFamily: FONT, fontSize: 14 }}>
@@ -358,12 +359,12 @@ export default function DeckPanel({
         ) : (
           <>
             <TextField
-              size="small" placeholder="Deck name…" value={name} onChange={(e) => onNameChange(e.target.value)}
+              size="small" placeholder="卡组名称…" value={name} onChange={(e) => onNameChange(e.target.value)}
               sx={inputSx}
             />
             <FormControl size="small" sx={inputSx}>
-              <InputLabel>Deck Class</InputLabel>
-              <Select label="Deck Class" value={deckClass} onChange={(e) => onDeckClass(e.target.value)}
+              <InputLabel>卡组职业</InputLabel>
+              <Select label="卡组职业" value={deckClass} onChange={(e) => onDeckClass(e.target.value)}
                 renderValue={(v) => (
                   <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                     {classIcon(v) ? (
@@ -371,7 +372,7 @@ export default function DeckPanel({
                     ) : (
                       <span style={{ width: 10, height: 10, borderRadius: "50%", background: CLASS_COLORS[v] || "#888" }} />
                     )}
-                    {CLASS_LABELS[v] || "Choose a class"}
+                    {CLASS_LABELS[v] || "选择职业"}
                   </span>
                 )}
               >
@@ -398,8 +399,8 @@ export default function DeckPanel({
         <ManaCurve map={deckMap} />
         <Breakdown deckMap={deckMap} evoDeckMap={evoDeckMap} deckLen={deckLen} evoLen={evoLen} />
 
-        <SectionHeader title="Main Deck" count={deckLen} max={50} />
-        {deckLen === 0 && <Empty>Add cards to your main deck</Empty>}
+        <SectionHeader title="主卡组" count={deckLen} max={50} />
+        {deckLen === 0 && <Empty>向主卡组添加卡牌</Empty>}
         {isMobile ? (
           <div style={deckGrid}>
             {sortedEntries(deckMap).map(([n, c]) => (
@@ -418,8 +419,8 @@ export default function DeckPanel({
         )}
 
         <div style={{ height: 8 }} />
-        <SectionHeader title="Evolve Deck" count={evoLen} max={10} />
-        {evoLen === 0 && <Empty>Add cards to your evolve deck</Empty>}
+        <SectionHeader title="进化卡组" count={evoLen} max={10} />
+        {evoLen === 0 && <Empty>向进化卡组添加卡牌</Empty>}
         {isMobile ? (
           <div style={deckGrid}>
             {sortedEntries(evoDeckMap).map(([n, c]) => (
@@ -438,8 +439,8 @@ export default function DeckPanel({
         )}
 
         <div style={{ height: 8 }} />
-        <SectionHeader title="Favorite Tokens" count={favoriteLen || 0} />
-        {(favoriteLen || 0) === 0 && <Empty>Pick tokens in the Tokens tab — they open first in a match</Empty>}
+        <SectionHeader title="常用衍生物" count={favoriteLen || 0} />
+        {(favoriteLen || 0) === 0 && <Empty>在“衍生物”页签中挑选衍生物——对局开始时会先打开它们</Empty>}
         {isMobile ? (
           <div style={deckGrid}>
             {sortedEntries(favoriteTokenMap || new Map()).map(([n, c]) => (
@@ -464,11 +465,11 @@ export default function DeckPanel({
           <div style={{ display: "flex", gap: 8 }}>
             <Button fullWidth variant="outlined" onClick={onImport}
               sx={{ color: COLORS.text, borderColor: COLORS.border, fontFamily: FONT, textTransform: "none" }}>
-              Import
+              导入
             </Button>
             <Button fullWidth variant="outlined" onClick={onExport}
               sx={{ color: COLORS.text, borderColor: COLORS.border, fontFamily: FONT, textTransform: "none" }}>
-              Export
+              导出
             </Button>
           </div>
           <Button
@@ -480,14 +481,14 @@ export default function DeckPanel({
             }}
           >
             {canCreate
-              ? "Save Deck"
+              ? "保存卡组"
               : deckLen < 40
-                ? `Need ${Math.max(0, 40 - deckLen)} more cards`
+                ? `还需 ${Math.max(0, 40 - deckLen)} 张卡牌`
                 : !name.trim()
-                  ? "Enter a deck name"
+                  ? "请输入卡组名称"
                   : !deckClass
-                    ? "Select a deck class"
-                    : "Save Deck"}
+                    ? "请选择卡组职业"
+                    : "保存卡组"}
           </Button>
         </>
       )}

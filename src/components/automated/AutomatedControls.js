@@ -67,20 +67,30 @@ export default function AutomatedControls() {
 
   return (
 
-    <Stack direction="row" spacing={1} sx={{ position: "fixed", bottom: 120, left: 16, zIndex: 1000 }}>
+    <Stack
+      direction="row"
+      spacing={1}
+      alignItems="center"
+      sx={{
+        position: "fixed",
+        bottom: 92,
+        left: 18,
+        zIndex: 1200,
+      }}
+    >
 
       <HideUiButton />
-      <Chip label={`Phase: ${phase || "—"}`} color="primary" size="small" />
+      {/* 阶段提示已随结束回合按钮移到左下角（EndTurnButton） */}
 
       {phase === "gameOver" && winner != null && (
 
-        <Chip label={`Winner: P${winner}`} color="success" />
+        <Chip label={`获胜者：P${winner}`} color="success" />
 
       )}
 
       {selectedAttackerId && !pendingChoices && (
 
-        <Chip label="Select attack target" color="warning" size="small" />
+        <Chip label="选择攻击目标" color="warning" size="small" />
 
       )}
 
@@ -88,7 +98,7 @@ export default function AutomatedControls() {
 
         <Button variant="contained" size="small" color="secondary" onClick={handleAttackLeader}>
 
-          Attack Leader
+          攻击主战者
 
         </Button>
 
@@ -98,7 +108,7 @@ export default function AutomatedControls() {
 
         <Button variant="contained" size="small" color="secondary" onClick={() => sendAction({ type: "PASS_QUICK_WINDOW" })}>
 
-          End Quick Phase
+          结束快速阶段
 
         </Button>
 

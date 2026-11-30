@@ -7,102 +7,68 @@ const DISCORD_URL =
 
 export default function Terms() {
   return (
-    <LegalPage title="Terms of Service" updated="July 18, 2026">
+    <LegalPage title="服务条款" updated="2026年7月18日">
       <p>
-        These Terms of Service ("Terms") govern your use of the Shadowverse
-        Evolve Online Simulator (the "Service"), a free, fan-made online
-        simulator for the Shadowverse: Evolve trading card game. By using the
-        Service you agree to these Terms. If you do not agree, please do not
-        use the Service.
+        本服务条款（以下简称“条款”）规范您对影之诗 Evolve 在线模拟器（以下简称“本服务”）的使用。本服务是一个免费的、由爱好者制作的《Shadowverse: Evolve》集换式卡牌游戏在线模拟器。使用本服务即表示您同意这些条款；如果您不同意，请不要使用本服务。
       </p>
 
-      <h2>1. About the Service</h2>
+      <h2>1. 关于本服务</h2>
       <p>
-        The Service is a non-commercial fan project. It lets players build
-        decks and play simulated matches of Shadowverse: Evolve against other
-        players in real time. The Service is provided free of charge, requires
-        no account, and sells nothing.
+        本服务是一个非商业性的爱好者项目，让玩家可以构筑卡组，并与其他玩家实时进行《Shadowverse: Evolve》的模拟对局。本服务免费提供，无需注册账号，也不出售任何内容。
       </p>
 
-      <h2>2. Intellectual Property</h2>
+      <h2>2. 知识产权</h2>
       <p>
-        Shadowverse: Evolve, its card names, card artwork, characters, and
-        related materials are the property of their respective owners,
-        including Cygames, Inc. and Bushiroad Inc. This project is not
-        affiliated with, endorsed by, or sponsored by Cygames, Bushiroad, or
-        any of their partners. All such materials are used for non-commercial,
-        fan purposes only. If you are a rights holder and would like content
-        removed, please contact us (see Contact below) and we will comply
-        promptly.
+        《Shadowverse: Evolve》的卡牌名称、卡牌插画、角色及相关素材均为其权利人（包括 Cygames, Inc. 和 Bushiroad Inc.）的财产。本项目与 Cygames、Bushiroad 或其任何合作伙伴均无关联，亦未获得其认可或赞助。所有此类素材仅用于非商业性的爱好者用途。如果您是权利人并希望移除相关内容，请与我们联系（见“联系方式”），我们将立即配合处理。
       </p>
 
-      <h2>3. Acceptable Use</h2>
-      <p>When using the Service you agree not to:</p>
+      <h2>3. 合理使用</h2>
+      <p>使用本服务即表示您同意不进行以下行为：</p>
       <ul>
         <li>
-          use offensive, hateful, or impersonating display names or transmit
-          abusive content to other players;
+          使用冒犯性、仇恨性或冒充他人的显示名称，或向其他玩家发送辱骂性内容；
         </li>
         <li>
-          disrupt matches, harass other players, or intentionally degrade the
-          Service for others;
+          破坏对局、骚扰其他玩家，或故意损害其他玩家对本服务的正常使用；
         </li>
         <li>
-          attempt to gain unauthorized access to the Service, its servers, or
-          other players' sessions, or interfere with the Service by means such
-          as automated traffic, scraping at disruptive volume, or exploiting
-          bugs;
+          试图未经授权访问本服务、其服务器或其他玩家的会话，或通过自动化流量、大规模抓取、利用漏洞等方式干扰本服务；
         </li>
-        <li>use the Service for any unlawful purpose.</li>
+        <li>将本服务用于任何非法目的。</li>
       </ul>
 
-      <h2>4. Availability</h2>
+      <h2>4. 可用性</h2>
       <p>
-        The Service is a hobby project and is provided on an "as is" and "as
-        available" basis. We do not guarantee uptime, and matches, rooms, or
-        game state may be lost at any time (for example when a server
-        restarts). We may modify, suspend, or discontinue the Service at any
-        time without notice.
+        本服务是一个业余爱好项目，按“现状”和“当前可用”的基础提供。我们不保证服务持续可用；对局、房间或游戏状态可能随时丢失（例如服务器重启时）。我们可能随时修改、暂停或终止本服务，恕不另行通知。
       </p>
 
-      <h2>5. Disclaimer of Warranties and Limitation of Liability</h2>
+      <h2>5. 免责声明与责任限制</h2>
       <p>
-        To the maximum extent permitted by law, the Service is provided
-        without warranties of any kind, express or implied. To the maximum
-        extent permitted by law, the operators of the Service shall not be
-        liable for any indirect, incidental, special, consequential, or
-        punitive damages, or any loss of data, arising out of or relating to
-        your use of the Service.
+        在法律允许的最大范围内，本服务按“现状”提供，不附带任何明示或默示的保证。在法律允许的最大范围内，本服务的运营者对因您使用本服务而产生的或与之相关的任何间接、附带、特殊、后果性或惩罚性损害，以及任何数据丢失，概不承担责任。
       </p>
 
-      <h2>6. Termination</h2>
+      <h2>6. 终止</h2>
       <p>
-        We may restrict or block access to the Service for anyone who violates
-        these Terms or abuses the Service, at our discretion and without
-        notice.
+        对于违反本条款或滥用本服务的用户，我们可自行决定限制或屏蔽其对本服务的访问，且恕不另行通知。
       </p>
 
-      <h2>7. Changes to These Terms</h2>
+      <h2>7. 条款变更</h2>
       <p>
-        We may update these Terms from time to time. The "Last updated" date
-        at the top of this page reflects the most recent revision. Continued
-        use of the Service after changes take effect constitutes acceptance of
-        the revised Terms.
+        我们可能会不时更新本条款。页面顶部的“最近更新”日期反映了最新修订版本。变更生效后，您继续使用本服务即视为接受修订后的条款。
       </p>
 
-      <h2>8. Privacy</h2>
+      <h2>8. 隐私</h2>
       <p>
-        Our <Link to="/privacy">Privacy Policy</Link> describes what
-        information the Service handles and how.
+        我们的<Link to="/privacy">隐私政策</Link>说明了本服务会处理哪些信息以及处理方式。
       </p>
 
-      <h2>9. Contact</h2>
+      <h2>9. 联系方式</h2>
       <p>
-        Questions about these Terms can be raised in our{" "}
+        如对本条款有疑问，可以在我们的{" "}
         <a href={DISCORD_URL} target="_blank" rel="noreferrer">
-          community Discord server
+          社区 Discord 服务器
         </a>
-        .
+        中提出。
       </p>
     </LegalPage>
   );

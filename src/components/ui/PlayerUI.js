@@ -342,9 +342,9 @@ export default function PlayerUI({ name, compact = false, stageScale }) {
     if (reduxSelfResyncing) {
       // Still connected, but repairing a detected desync (sequence gap).
       return (
-        <div className={`wifiBadge wifiResync${inlineClass}`} title="Resyncing…">
+        <div className={`wifiBadge wifiResync${inlineClass}`} title="正在同步…">
           <SyncIcon className="wifiSpin" sx={{ height: 22, width: 22 }} />
-          <span className="wifiBadgeLabel">Resyncing</span>
+          <span className="wifiBadgeLabel">正在同步</span>
         </div>
       );
     }
@@ -392,7 +392,7 @@ export default function PlayerUI({ name, compact = false, stageScale }) {
           />
         </div>
         <div className="turnRow">
-          <span className="turnLabel">Turn</span>
+          <span className="turnLabel">回合</span>
           <IconButton
             size="small"
             className="turnAdjust decButton"
@@ -414,13 +414,13 @@ export default function PlayerUI({ name, compact = false, stageScale }) {
       <div
         className="evoBlock"
         onClick={automated ? undefined : () => handleSuperEvo()}
-        title="Super Evolve"
+        title="超进化"
         style={automated ? { cursor: "default" } : undefined}
       >
         <img
           src={sepLit ? sepOn : sepOff}
           className={sepLit ? undefined : "sepOff"}
-          alt="super evo"
+          alt="超进化"
         />
       </div>
 

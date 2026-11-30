@@ -1,0 +1,454 @@
+{
+  "Little Dragon Nanny Evolved": {
+    "name": "幼龙保姆",
+    "effect": "【进化时】从自己的牌堆中搜索1张龙巢，将其召唤，然后洗切牌堆。每回合限1次，当1张龙巢从自己的场上被置于墓场时，召唤1个幼年火龙衍生物。"
+  },
+  "Liu Feng, Goldennote Ward": {
+    "name": "荣弦天宫·琉芙",
+    "effect": "[evolve] [cost01]：使这张卡进化。"
+  },
+  "Liu Feng, Goldennote Ward Evolved": {
+    "name": "荣弦天宫·琉芙",
+    "effect": "【进化时】选择敌方场上的1个从者，给予其3点伤害。【超进化时】使自己的消费点上限+1。使自己的主战者[defense]+2。"
+  },
+  "Lyrala, Luminous Potionwright": {
+    "name": "光辉调药师·莉拉拉",
+    "effect": "【守卫】\n[fanfare]将1张铁甲骑士和1张战盾卫士衍生物置于EX区域。[act] [cost00]：使自己的主战者[defense]+2。仅在自己场上有3个及以上不同名的军官衍生物从者时才可发动，并且每回合限1次。"
+  },
+  "Mach Knight": {
+    "name": "音速骑士",
+    "effect": "[evolve][cost01]：使这个从者进化。[fanfare]如果这张卡是从手牌以外的地方被放置到场上，使其获得【疾驰】。"
+  },
+  "Mach Knight Evolved": {
+    "name": "音速骑士",
+    "effect": "【进化时】选择敌方场上的1个从者，给予其2点伤害。如果自己的墓场中有2张及以上的英勇卡，则改为给予其4点伤害。"
+  },
+  "Magical Knight": {
+    "name": "魔导骑士",
+    "effect": "[evolve][cost01]：使这个从者进化。每当其他的棋子从者被放置到自己的场上时，使其[attack]+1。"
+  },
+  "Mainyu, Darkdweller": {
+    "name": "暗栖者·玛伊纽",
+    "effect": "【灵气】\n每当1张护符被放置到自己的场上时，使这张卡[attack]+1。"
+  },
+  "Maisy, Red Riding Hood": {
+    "name": "小红帽·梅希",
+    "effect": "[fanfare]如果自己的场上有其他的寓言从者，在这张卡上放置1个寓言指示物。[act][cost01]，[engage]，移除这张卡上的1个寓言指示物：选择敌方场上的1个从者，将其破坏。"
+  },
+  "Manifest Devotion": {
+    "name": "显现的虔诚",
+    "effect": "查看自己牌堆顶的7张卡。可以将其中至多1张消费5及以下的护符与至多1张消费3及以下的护符召唤到场上。将剩余的卡以任意顺序置于牌堆底。"
+  },
+  "Marion, Ravishing Dragonewt": {
+    "name": "艳丽龙人·玛莉恩",
+    "effect": "[fanfare]抽取1张卡。舍弃1张手牌。[act] [engage]：选择敌方场上的1个从者，给予其4点伤害。仅在自己的墓场中有4张及以上消费7及以上的[dragoncraft]卡时才可发动。"
+  },
+  "Masamune, Raging Dragon": {
+    "name": "暴怒之龙·正宗",
+    "effect": "【破魔】\n[fanfare]如果自己的场上有3张及以上的龙之决斗者卡，使这个从者[attack]+2/[defense]+2并获得【疾驰】。"
+  },
+  "Milady, Mystic Queen Evolved": {
+    "name": "神秘皇后·梅迪",
+    "effect": "【进化时】选择敌方场上的1个从者，给予其X点伤害。X为「自己场上的棋子从者的个数」。"
+  },
+  "Mino, Shrewd Reaper": {
+    "name": "干练死神·蜜诺",
+    "effect": "[act] [engage]：选择敌方场上的1个从者，给予其3点伤害。仅在自己的墓场中有10张及以上的卡时才可发动。"
+  },
+  "Mithra, Daybreak Deity": {
+    "name": "拂晓之神·密特拉",
+    "effect": "[evolve] [cost01]：使这个从者进化。[fanfare]双方玩家各掷1个6面骰。如果掷出1、2或3，则抽取2张卡。如果掷出4、5或6，则随机舍弃2张手牌。"
+  },
+  "Moriana the Bejeweled": {
+    "name": "宝饰的莫莉亚娜",
+    "effect": "[fanfare]如果自己的【鲜血】处于发动状态，使自己的主战者[defense]+3并抽取1张卡。"
+  },
+  "Mr. Heinlein, Shadow Mage": {
+    "name": "暗影法师·海因莱因",
+    "effect": "[fanfare]将自己牌堆顶的4张卡置于墓场。回复X点消费点。X为「因这个能力被置于墓场的法术的张数」。[act][engage]，舍弃1张法术：选择敌方场上的1个从者，给予其4点伤害。"
+  },
+  "Ms. Miranda, Adored Academic": {
+    "name": "娇美教师·米兰",
+    "effect": "[fanfare]舍弃1张学者卡：抽取2张卡。"
+  },
+  "Mukan, Shadowcrypt Ward": {
+    "name": "瞑地守卫·姆坎",
+    "effect": "[evolve] [cost01]：使这张卡进化。"
+  },
+  "Mukan, Shadowcrypt Ward Evolved": {
+    "name": "瞑地守卫·姆坎",
+    "effect": "每当1个亡者从者被放置到自己的场上时，使自己的主战者[defense]+1。【进化时】选择自己墓场中的1个消费3及以下的亡者从者，将其召唤。【超进化时】选择自己墓场中的1个消费3及以下的亡者从者。将其召唤并使其获得【强袭】。"
+  },
+  "Mysterian Knowledge": {
+    "name": "马纳历亚的知识",
+    "effect": "使用这张卡时，需要额外公开自己手牌中的2张学者卡作为代价。\n----------\n抽取1张卡。将1张马纳历亚导弹置于EX区域。"
+  },
+  "Mysterian Missile TOKEN": {
+    "name": "马纳历亚导弹",
+    "effect": "选择敌方场上的1个从者，给予其3点伤害。如果自己的墓场中有10张及以上的学者卡，则给予其主战者2点伤害。"
+  },
+  "Mysterian Whitewyrm Evolved": {
+    "name": "马纳历亚白蛟龙",
+    "effect": "【守卫】\n【进化时】使自己的主战者[defense]+3。"
+  },
+  "Mysterian Wyrmist": {
+    "name": "马纳历亚蛟龙使",
+    "effect": "[evolve] [cost02]：使这个从者进化为马纳历亚白蛟龙或马纳历亚黑蛟龙。仅在自己的墓场中有5张及以上的学者卡时才可发动。[fanfare]可以舍弃1张学者卡。如果这么做，则抽取1张卡。如果不这么做，则将这张卡埋葬。"
+  },
+  "Mystic King": {
+    "name": "神秘王将",
+    "effect": "[evolve][cost02]：使这个从者进化。[act]将自己场上的另1个棋子从者置入其所有者的墓场：选择敌方场上的1个从者，给予其5点伤害。直到这个回合结束为止，这张卡的[evolve]以外的[act]能力不可发动。"
+  },
+  "Necrocarnival": {
+    "name": "死灵嘉年华",
+    "effect": "从下述之中抉择1项。死灵充能(10)-可以改为至多抉择2项。\n【1】选择自己墓场中的1个消费2点及以下的从者，将其召唤到场上。\n【2】召唤2个怨灵衍生物。"
+  },
+  "Nirle, Draconic Prodigy Evolved": {
+    "name": "龙之神童·尼尔",
+    "effect": "【进化时】选择自己场上的1个拥有[evolve]、与龙之神童·尼尔不同名的荒野从者，使其进化。"
+  },
+  "Old Man and Old Woman": {
+    "name": "老爷爷与老奶奶",
+    "effect": "【破魔】"
+  },
+  "Oldblood King": {
+    "name": "血脉之王",
+    "effect": "[evolve] [cost01]：使这个从者进化。[fanfare]召唤2个丛林蝙蝠衍生物。只要这张卡在自己的场上，自己场上的全体丛林蝙蝠就拥有【突进】与【强袭】。"
+  },
+  "Oldblood King Evolved": {
+    "name": "血脉之王",
+    "effect": "【进化时】使自己场上的全体丛林蝙蝠[attack]+1。只要这张卡在自己的场上，自己场上的全体丛林蝙蝠就拥有【突进】与【强袭】。"
+  },
+  "Olivia, Heroic Dark Angel": {
+    "name": "毅勇的堕天使·奥莉薇",
+    "effect": "[evolve] [cost01]：使这张卡进化。【守卫】\n[fanfare]抽取1张卡。"
+  },
+  "Olivia, Heroic Dark Angel Evolved": {
+    "name": "毅勇的堕天使·奥莉薇",
+    "effect": "【守卫】\n【进化时】选择敌方场上的1个从者，给予其5点伤害。【超进化时】使自己的主战者[defense]+3。回复3点消费点。"
+  },
+  "Onion Patch": {
+    "name": "洋葱军团长·芭赛特",
+    "effect": "【突进】\n只要自己的墓场中有5张及以上名为洋葱军团长·芭赛特的卡，这个从者就拥有【疾驰】与「先制-选择敌方场上的1个从者，给予其1点伤害」。\n----------\n牌组中最多可以放入50张这张卡。"
+  },
+  "Orator of the Bones": {
+    "name": "骸骨的代言者",
+    "effect": "[evolve] [cost01]：使这个从者进化。"
+  },
+  "Orthrus, Hellhound Blader Evolved": {
+    "name": "地狱犬剑士·俄耳托斯",
+    "effect": "【进化时】抉择1项。\n【1】选择敌方场上的1个从者。死灵充能(10)-给予其5点伤害。\n【2】将自己牌堆顶的2张卡埋葬。"
+  },
+  "Owen, Knight of Mysteria": {
+    "name": "马纳历亚骑士·欧文",
+    "effect": "【突进】\n[fanfare]如果自己的墓场中有5张及以上的学者卡，使这个从者[attack]+1/[defense]+1并获得【强袭】。先制-将1张马纳历亚导弹置于EX区域。"
+  },
+  "Palla, Student Teacher": {
+    "name": "见习教师·帕拉",
+    "effect": "[fanfare]抽取1张卡。如果自己的墓场中有5张及以上的学者卡，回复1点消费点。"
+  },
+  "Penelope, Potions Prodigy": {
+    "name": "魔法药剂师·蓓妮露佩",
+    "effect": "[evolve] [cost01]：使这张卡进化。[fanfare]召唤1个魔法沉积物衍生物。"
+  },
+  "Penelope, Potions Prodigy Evolved": {
+    "name": "魔法药剂师·蓓妮露佩",
+    "effect": "【进化时】使自己的主战者[defense]+2。使自己场上的1个蓄积+1。"
+  },
+  "Phantom Blade Wielder": {
+    "name": "幻影刀士",
+    "effect": "[evolve] [cost01]：使这个从者进化。在自己的回合结束阶段开始时，如果自己拥有2点及以上的消费点，选择敌方场上的1个从者，给予其2点伤害。"
+  },
+  "Phildau, Lionheart Ward Evolved": {
+    "name": "狮心守卫·菲尔道",
+    "effect": "【守卫】\n【进化时】选择敌方场上的1个从者，给予其3点伤害。【超进化时】选择敌方场上的1张卡，将其破坏。"
+  },
+  "Phoenix Empress": {
+    "name": "不死鸟女帝",
+    "effect": "【突进】\n[lastwords]使自己的消费点上限-1：将这张卡以横置状态放置到其所有者的场上。"
+  },
+  "Poseidon": {
+    "name": "波赛顿",
+    "effect": "【守卫】\n[fanfare]从自己的牌堆中搜索至多2张消费2及以下、不同名的龙之决斗者从者，将其召唤，然后洗切牌堆。"
+  },
+  "Precious Bloodfangs": {
+    "name": "高贵的血牙",
+    "effect": "从下述之中抉择1项。\n【1】召唤X个丛林蝙蝠衍生物。X为「敌方场上的卡的张数」。\n【2】使自己场上的全体丛林蝙蝠衍生物[attack]+1/[defense]+1。"
+  },
+  "Pure-Voiced Dragoon": {
+    "name": "清亮之声的龙骑兵",
+    "effect": "[fanfare]从自己的牌堆中搜索1张消费4及以下的龙之决斗者从者，将其召唤，然后洗切牌堆。如果自己的【超越】处于发动状态，使自己的主战者[defense]+3。"
+  },
+  "Rabbit Ear Attendant": {
+    "name": "兔耳侍者",
+    "effect": "[fanfare]如果自己的场上有其他的寓言从者，抽取1张卡。"
+  },
+  "Radiance Angel": {
+    "name": "光辉天使",
+    "effect": "[evolve][cost01]：使这个从者进化。【守卫】\n[fanfare]抽取1张卡。"
+  },
+  "Radiance Angel Evolved": {
+    "name": "光辉天使",
+    "effect": "【守卫】\n【进化时】使自己的主战者[defense]+2。"
+  },
+  "Raven, Eventide Vampire": {
+    "name": "黄昏的吸血鬼·雷文",
+    "effect": "[act] [engage]，埋葬1个丛林蝙蝠：从下述之中抉择1项。\n【1】选择敌方场上的1个从者。给予其4点伤害并抽取1张卡。\n【2】给予敌方的全体主战者各2点伤害。使自己的主战者[defense]+2。抽取1张卡。"
+  },
+  "Raven, Midnight Vampire": {
+    "name": "午夜的吸血鬼·雷文",
+    "effect": "[fanfare]将1张丛林蝙蝠置于EX区域。每个自己的回合限1次，当1个丛林蝙蝠被放置到自己的场上时，给予敌方的全体主战者各1点伤害。"
+  },
+  "Raven, Noontide Vampire": {
+    "name": "正午的吸血鬼·雷文",
+    "effect": "[fanfare]将1张丛林蝙蝠置于EX区域。每个自己的回合限1次，当1个丛林蝙蝠被放置到自己的场上时，使自己的主战者[defense]+1。"
+  },
+  "Reno, Luxwing Featherfolk": {
+    "name": "光翼翼人·雷诺",
+    "effect": "【突进】\n先制-给予敌方的全体主战者各1点伤害。[fanfare]如果这张卡是被能力放置到场上，使其获得【强袭】，并且直到这个回合结束为止，获得「这张卡不会受到伤害」。"
+  },
+  "Romelia, Lightning Striker": {
+    "name": "雷击斗士·罗梅莉亚",
+    "effect": "[evolve] [cost01]：使这个从者进化。【破魔】\n[lastwords]如果自己的场上有余震，则在每个余震上放置1个闪电指示物。如果没有，则召唤1个余震。"
+  },
+  "Romelia, Lightning Striker Evolved": {
+    "name": "雷击斗士·罗梅莉亚",
+    "effect": "【强袭】【破魔】\n【进化时】选择敌方场上的1个从者，如果自己的场上有护符，则给予其3点伤害。[lastwords]如果自己的场上有余震，则在每个余震上放置1个闪电指示物。如果没有，则召唤1个余震。"
+  },
+  "Ronavero, Darkhaven Ward": {
+    "name": "暗港守卫·罗纳维罗",
+    "effect": "[evolve] [cost01]：使这张卡进化。"
+  },
+  "Ronavero, Darkhaven Ward Evolved": {
+    "name": "暗港守卫·罗纳维罗",
+    "effect": "【进化时】选择敌方场上的1个从者。将其[attack]变为0、[defense]变为1，并将其横置。【超进化时】选择自己墓场中的1张消费4及以下的信仰法术或信仰护符，将其置于EX区域。这个回合中这张卡的消费-4。"
+  },
+  "Rookie Succubus": {
+    "name": "新手魅魔",
+    "effect": "[fanfare][lastwords]召唤1个丛林蝙蝠衍生物。"
+  },
+  "Roy, Dragoncleaver": {
+    "name": "斩龙剑士·罗伊",
+    "effect": "[evolve] [cost01]：使这个从者进化。[fanfare]从自己的牌堆中搜索1张消费2的[dragoncraft]法术，将其公开并加入手牌，然后洗切牌堆。"
+  },
+  "Roy, Dragoncleaver Evolved": {
+    "name": "斩龙剑士·罗伊",
+    "effect": "【进化时】选择敌方场上的1个从者，给予其2点伤害。如果其为蛟龙族从者，则改为给予其5点伤害。"
+  },
+  "Ruler of Cocytus": {
+    "name": "冥河的支配者",
+    "effect": "[fanfare]给予自己的主战者6点伤害。将1张沉默骑士、1张冥河之仆、1张炼狱之魔和1张亚斯她录的宣判置于EX区域。"
+  },
+  "Saintly Leader": {
+    "name": "圣洁领袖",
+    "effect": "【守卫】\n[act] [engage]，将自己墓场中的3个拥有【守卫】的从者消失：选择敌方场上的1个从者，将其消失。"
+  },
+  "Sapphire Priestess": {
+    "name": "蓝宝石祭司",
+    "effect": "在自己的回合结束阶段开始时，如果这个回合中自己的从者攻击了3次及以上，则抽取3张卡。"
+  },
+  "Sektor": {
+    "name": "塞克托",
+    "effect": "[evolve][cost03]：使这个从者进化。"
+  },
+  "Sektor Evolved": {
+    "name": "塞克托",
+    "effect": "【守卫】"
+  },
+  "Sentry Gate": {
+    "name": "哨戒门",
+    "effect": "每当敌方场上的1个从者攻击时，其操控者可以支付[cost02]来破坏这张护符。如果不支付，则给予该从者2点伤害。"
+  },
+  "Serene Sanctuary": {
+    "name": "宁静圣域",
+    "effect": "[fanfare]从自己的牌堆中搜索1张光辉者护符，将其公开并加入手牌，然后洗切牌堆。[act] [engage]：将这张卡埋葬。仅在这张卡拥有祈祷指示物时才可发动。[lastwords]使自己的主战者[defense]+1。"
+  },
+  "Shadowcrypt Memorial": {
+    "name": "瞑地的灵园",
+    "effect": "[fanfare]将自己牌堆顶的1张卡埋葬。[act] [engage]，将这张卡埋葬：召唤1个怨灵衍生物。仅在这个回合中自己场上的从者进化过时才可发动。"
+  },
+  "Shikigami Summons": {
+    "name": "式神召唤",
+    "effect": "召唤1个小纸人衍生物。如果自己的墓场中有7张及以上的法术与阴阳师卡，则抽取1张卡。"
+  },
+  "Shuten-Doji": {
+    "name": "酒吞童子",
+    "effect": "[evolve] [cost01]：使这个从者进化。【破魔】\n[fanfare]将自己墓场中的2张妖怪卡消失：使这个从者进化。"
+  },
+  "Sky Sprite": {
+    "name": "天空精灵",
+    "effect": "[fanfare]选择自己场上的另1个这个回合被放置到场上的从者，使其[attack]+2/[defense]+2。"
+  },
+  "Snowman King": {
+    "name": "雪人大王",
+    "effect": "只要这张卡在场上，场上的消费3及以下的从者无法攻击敌方。[lastwords]使自己的主战者[defense]+3。"
+  },
+  "Soul Collector": {
+    "name": "收魂者",
+    "effect": "[evolve][cost01]：使这个从者进化。[fanfare]选择敌方场上的1个消费4点及以下的从者，将其消失。"
+  },
+  "Soul Collector Evolved": {
+    "name": "收魂者",
+    "effect": "【进化时】选择自己墓场中的1个[havencraft]从者，将其加入手牌。"
+  },
+  "Soul Dealer Evolved": {
+    "name": "灵魂商人",
+    "effect": "【守卫】\n【进化时】选择敌方场上的1个从者。将其破坏，并使自己的主战者[defense]+X。X为「被选择的从者的攻击力」。"
+  },
+  "Soul Predation": {
+    "name": "捕食灵魂",
+    "effect": "选择敌方场上的1个从者与自己场上的1个从者。将其破坏并抽取1张卡。"
+  },
+  "Starry-Eyed Penguin Wizard": {
+    "name": "追梦的企鹅魔法师",
+    "effect": "[evolve] [cost01]：使这张卡进化。"
+  },
+  "Summoning Drills": {
+    "name": "召唤训练",
+    "effect": "【蓄积】\n[fanfare]召唤1个守备形态巨像衍生物。[fanfare]舍弃1张手牌：将1张攻击形态巨像衍生物置于EX区域。使自己场上与EX区域中的全体巨像从者[attack]+1。"
+  },
+  "Surefire Bullet": {
+    "name": "必中子弹",
+    "effect": "[quick]选择敌方场上的1个从者，给予其3点伤害。如果其为进化后从者，则改为给予其4点伤害。"
+  },
+  "Swordsnout Trencher": {
+    "name": "剑吻掘进兵",
+    "effect": "【突进】\n如果自己的【超越】处于发动状态，这张卡拥有【疾驰】。"
+  },
+  "Swordwhip Dragoon": {
+    "name": "剑鞭龙骑兵",
+    "effect": "[fanfare]选择敌方场上的至多2个从者，在它们之间分配2点伤害。如果自己的【超越】处于发动状态，则改为在它们之间分配4点伤害。"
+  },
+  "Talisman Disciple": {
+    "name": "符咒弟子",
+    "effect": "[lastwords]从自己的牌堆中搜索1张式神召唤，将其公开并加入手牌，然后洗切牌堆。"
+  },
+  "Tico, Mysterian Spellnerd": {
+    "name": "马纳历亚创作家·琪可",
+    "effect": "【守卫】\n[lastwords]查看自己牌堆顶的1张卡。如果其为学者卡，可以将它公开并加入手牌。"
+  },
+  "Traditional Sorcerer": {
+    "name": "古雅的术师",
+    "effect": "每当1个式神从者被放置到自己的场上时，使其获得【守卫】。[fanfare]如果自己的墓场中有7张及以上的法术与阴阳师卡，则召唤1个小纸人衍生物并使自己的主战者[defense]+2。"
+  },
+  "Truth Summons": {
+    "name": "真理召唤",
+    "effect": "【土之秘术】：召唤1个守护者巨像衍生物。"
+  },
+  "Underworld Watchman Khawy": {
+    "name": "冥界看守人·卡威",
+    "effect": "【守卫】\n[lastwords]选择敌方场上的1个从者。将其破坏，并使自己的主战者[defense]+X。X为「被选择的从者的攻击力」。"
+  },
+  "Unicorn Dancer Unica": {
+    "name": "独角兽舞者·尤妮卡",
+    "effect": "[evolve][cost01]：使这个从者进化。先制：使自己的主战者[defense]+2。"
+  },
+  "Unicorn Dancer Unica Evolved": {
+    "name": "独角兽舞者·尤妮卡",
+    "effect": "先制：使自己的主战者[defense]+2。"
+  },
+  "Valiant Fencer": {
+    "name": "骁勇剑士",
+    "effect": "[evolve][cost01]：使这个从者进化。仅在自己的手牌中有2张及以下的卡时才可发动这个能力。[fanfare]从自己的牌堆中搜索1张与这张卡不同名的英勇卡，将其公开并加入手牌。"
+  },
+  "Valiant Fencer Evolved": {
+    "name": "骁勇剑士",
+    "effect": "【进化时】选择自己场上的1个拥有[evolve]的英勇从者，使其进化。"
+  },
+  "Vampiric Fortress": {
+    "name": "吸血鬼的古城",
+    "effect": "[fanfare]查看自己牌堆顶的3张卡。可以将其中1张吸血鬼卡公开并加入手牌。将剩余的卡以任意顺序置于牌堆底。[act][cost01]，[engage]，将这张卡置入其所有者的墓场：召唤1个丛林蝙蝠衍生物。"
+  },
+  "Vania, Nightshade Vampire": {
+    "name": "夜影吸血鬼·瓦妮娅",
+    "effect": "[evolve] [cost01]：使这个从者进化为慈爱女王·瓦妮娅。[evolve] [cost03]：使这个从者进化为鲜血女王·瓦妮娅。仅在自己的墓场中有5张及以上的吸血鬼卡时才可发动。[fanfare]将1张丛林蝙蝠置于EX区域。"
+  },
+  "Vayle, Mysterian Summoner": {
+    "name": "马纳历亚召唤师·费尔",
+    "effect": "[evolve] [cost01]：使这个从者进化。"
+  },
+  "Vayle, Mysterian Summoner Evolved": {
+    "name": "马纳历亚召唤师·费尔",
+    "effect": "【进化时】查看自己牌堆顶的5张卡。可以将其中至多2张消费2及以下的学者卡置于EX区域。这个回合中它们的消费-2。将剩余的卡以任意顺序置于牌堆底。"
+  },
+  "Veight, Vampire Noble": {
+    "name": "吸血贵公子·拜特",
+    "effect": "[evolve][cost01]：使这个从者进化。先制：召唤1个丛林蝙蝠衍生物。"
+  },
+  "Veight, Vampire Noble Evolved": {
+    "name": "吸血贵公子·拜特",
+    "effect": "【进化时】将1张丛林蝙蝠置于EX区域。先制：召唤1个丛林蝙蝠衍生物。"
+  },
+  "Virtuous Lindworm Evolved": {
+    "name": "高洁的林德虫",
+    "effect": "【守卫】\n在自己的回合结束阶段开始时，使自己的主战者[defense]+6并抽取3张卡。"
+  },
+  "Vlad, Impaler Evolved": {
+    "name": "穿刺公·弗拉德",
+    "effect": "【疾驰】【吸血】"
+  },
+  "Waters of the Megalorca": {
+    "name": "巨虎鲸之水",
+    "effect": "召唤1个巨虎鲸衍生物。如果自己的【超越】处于发动状态，则改为召唤2个。"
+  },
+  "Whitefang Temple": {
+    "name": "白牙神殿",
+    "effect": "在自己的回合结束阶段开始时，在这张卡上放置1个祈祷指示物，并使自己的主战者[defense]+1。在自己的主阶段开始时，如果这张卡拥有3个及以上的祈祷指示物，则将这张卡埋葬，然后从自己的牌堆中搜索1张消费4及以下的信仰从者，将其召唤并洗切牌堆。"
+  },
+  "Whitefrost Whisper": {
+    "name": "白霜低语",
+    "effect": "如果自己的【超越】处于发动状态，这张卡的消费-1。\n----------\n选择敌方场上的1个横置的从者，将其破坏。如果自己的场上有银冰龙人·菲琳，则给予被选择的从者的主战者2点伤害。"
+  },
+  "Wilbert, Grand Knight": {
+    "name": "尊荣骑士·维尔伯特",
+    "effect": "【守卫】\n[fanfare]查看自己牌堆顶的5张卡。可以将其中1张消费5及以下、拥有【守卫】且与尊荣骑士·维尔伯特不同名的从者召唤到场上。将剩余的卡以任意顺序置于牌堆底。每当1个拥有【守卫】的从者从自己的场上被置于墓场时，给予敌方的全体主战者各1点伤害。"
+  },
+  "Winged Staff Priestess": {
+    "name": "翼杖祭司",
+    "effect": "【守卫】\n[lastwords]从自己的牌堆中搜索1张翼杖祭司，将其公开并加入手牌，然后洗切牌堆。"
+  },
+  "Witch of Calamity, Millie Parfait": {
+    "name": "灾厄魔女·米莉·帕菲",
+    "effect": "[fanfare]召唤1个魔法沉积物衍生物。使自己场上的1个蓄积+1。抽取1张卡。[q][act]【土之秘术】：这个回合中你使用的下一张法术的消费-4。这个能力每回合限1次。"
+  },
+  "Wizardess of Oz": {
+    "name": "奥兹的魔女",
+    "effect": "[fanfare]召唤1个魔法沉积物衍生物。使自己场上的1个蓄积+1。抽取1张卡。[q][act]【土之秘术】：这个回合中你使用的下一张法术的消费-4。这个能力每回合限1次。"
+  },
+  "Wyrm God of the Skies": {
+    "name": "苍穹蛟龙神",
+    "effect": "这张卡只能从手牌中使用。\n----------\n[evolve] [cost01]：使这个从者进化。[act] [cost02]，将EX区域中的这张卡埋葬：选择自己场上的1个从者，使其[attack]+4/[defense]+4。直到这个回合结束为止，其无法攻击敌方。"
+  },
+  "Wyrm God of the Skies Evolved": {
+    "name": "苍穹蛟龙神",
+    "effect": "【进化时】使自己的主战者[defense]+3。[lastwords]将这张卡置于其所有者的EX区域。"
+  },
+  "Young Ogrehunter Momo": {
+    "name": "狩鬼少女·小桃",
+    "effect": "【强袭】\n[fanfare]如果自己的场上有其他的寓言从者，使这个从者获得【突进】。从者攻击时：如果敌方从者的[defense]为5及以下，则抽取1张卡，然后舍弃1张手牌。"
+  },
+  "Yuna, Occult Hunter": {
+    "name": "灵异猎人·由奈",
+    "effect": "[fanfare]将2张怨灵或丛林蝙蝠置于EX区域。"
+  },
+  "Yuzuki, Righteous Demon": {
+    "name": "义鬼·柚月",
+    "effect": "【破魔】\n[fanfare]每位对手各埋葬1个从者。死灵充能(10)-改为各埋葬2个。[act] [cost03]，舍弃这张卡：选择敌方场上的1个从者。给予其5点伤害，并将自己牌堆顶的1张卡埋葬。"
+  },
+  "Zashiki-Warashi": {
+    "name": "座敷童子",
+    "effect": "[evolve] [cost01]：使这个从者进化。"
+  },
+  "Zell, Windreader": {
+    "name": "读风者·泽尔",
+    "effect": "[fanfare]选择自己场上的1个[dragoncraft]从者，如果自己的消费点上限为10，则使其获得【疾驰】。"
+  },
+  "Zirnitra, Dragon's Flame": {
+    "name": "龙之炎·吉尔尼特拉",
+    "effect": "使用这张卡时，埋葬1个名字中含有「吉尔尼特拉」的从者：这张卡的消费-3。\n----------\n[fanfare]召唤1个龙衍生物。自己场上的每1个蛟龙族衍生物使你抽取1张卡。只要这张卡在自己的场上，自己场上的全体蛟龙族衍生物就拥有【疾驰】。"
+  },
+  "Zizdvend, Fate's Arbiter Evolved": {
+    "name": "命运仲裁者·兹兹德文德",
+    "effect": "【进化时】选择敌方场上的1个从者，给予其与自己场上的节庆从者个数×2等量的伤害。在自己的回合结束阶段开始时，给予敌方的全体主战者与自己场上的其他节庆从者个数等量的伤害。"
+  }
+}

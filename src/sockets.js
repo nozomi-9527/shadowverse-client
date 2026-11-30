@@ -3,15 +3,18 @@ import io from "socket.io-client";
 // export const socket = io.connect("http://localhost:5000");
 //export const socket = io("https://juvenile-closed-stork.glitch.me", {
 
-// Use a local server when developing on localhost, otherwise the deployed one.
-// This lets two browsers play against `npm run server` on :5000 for testing,
-// without touching the production target.
-export const SERVER_URL =
+// 服务器选择：
+//  - URL 带 ?server=local → 连本地服务器（单人练习需要新版服务端代码）
+//  - 否则 → 连公共服务器，和其他玩家联机（桌面客户端与网页版共用）
+// 开发时如需调试本地服务器，在地址后加 ?server=local 即可。
+const forceLocal =
   typeof window !== "undefined" &&
-  (window.location.hostname === "localhost" ||
-    window.location.hostname === "127.0.0.1")
-    ? "http://localhost:5000"
-    : "https://shadowverse-server.onrender.com/";
+  new URLSearchParams(window.location.search).get("server") === "local";
+
+export const PUBLIC_SERVER_URL = "https://shadowverse-server.onrender.com/";
+export const LOCAL_SERVER_URL = "http://localhost:5000";
+
+export const SERVER_URL = forceLocal ? LOCAL_SERVER_URL : PUBLIC_SERVER_URL;
 
 export const socket = io(SERVER_URL, {
   transports: ["websocket"],

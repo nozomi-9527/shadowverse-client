@@ -1,6 +1,9 @@
 import React, { useRef, useLayoutEffect, useState, useEffect } from "react";
 import { cardImageSrc, cardNoImage } from "../../decks/getCards";
 import { getDetails } from "../../decks/cardDetails";
+import cardPrintings from "../../decks/cardPrintings.json";
+import { cardDisplayName, cardEffectZh } from "../../decks/zh";
+import { cardTypeLabel, rarityLabel, traitListLabel, SET_CODE_LABELS_ZH } from "../../decks/zh/labels";
 import EffectText from "./EffectText";
 import { COLORS, FONT, CLASS_LABELS, displayName } from "./theme";
 import { classIcon, ATTACK_ICON, DEFENSE_ICON, costIcon } from "./icons";
@@ -75,6 +78,13 @@ const costFallback = {
   width: 34, height: 34, borderRadius: "50%", background: COLORS.glow,
   color: "#fff", fontFamily: FONT, fontSize: 18, fontWeight: 700,
 };
+
+// 卡名 → 卡包代码（用于卡包长名的中文回退显示）。
+const SET_CODE_BY_NAME = (() => {
+  const m = new Map();
+  for (const p of cardPrintings) if (!m.has(p.name)) m.set(p.name, p.set);
+  return m;
+})();
 
 export default function CardInspector({
   name,
@@ -210,7 +220,7 @@ export default function CardInspector({
     return (
       <div style={emptyStyle}>
         <div style={{ color: COLORS.textDim, fontFamily: FONT, textAlign: "center" }}>
-          Select a card to inspect it here.
+          在此选择一张卡进行查看。
         </div>
       </div>
     );
@@ -218,9 +228,13 @@ export default function CardInspector({
 
   const d = getDetails(name) || {};
   // Rarity and set differ per printing; prefer the inspected printing's values
-  // (passed in) over the name-keyed defaults.
+  // (passed in) over the name-keyed defaults. Set names show in Chinese when a
+  // translation exists for the card's set code.
   const effRarity = rarity != null ? rarity : d.rarity;
-  const effCardSet = cardSet != null ? cardSet : d.cardSet;
+  const setCode =
+    (printings[0] && printings[0].set) || SET_CODE_BY_NAME.get(name);
+  const effCardSet =
+    (setCode && SET_CODE_LABELS_ZH[setCode]) || cardSet || d.cardSet;
   const isFollower = (d.cardType || "").toLowerCase().startsWith("follower");
   const hasCost = d.cost && d.cost !== "-";
   const costNum = parseInt(d.cost, 10);
@@ -232,7 +246,9 @@ export default function CardInspector({
   const rarityCounts = {};
   printings.forEach((p) => { rarityCounts[p.rarity] = (rarityCounts[p.rarity] || 0) + 1; });
   const labelFor = (p) =>
-    rarityCounts[p.rarity] > 1 ? `${p.rarity || "—"} · ${p.set}` : p.rarity || "—";
+    rarityCounts[p.rarity] > 1
+      ? `${rarityLabel(p.rarity || "—")} · ${SET_CODE_LABELS_ZH[p.set] || p.set}`
+      : rarityLabel(p.rarity || "—");
   const showPicker = printings.length > 1 && typeof onSelectPrinting === "function";
 
   return (
@@ -284,7 +300,7 @@ export default function CardInspector({
 
       {/* Name */}
       <div style={{ fontFamily: FONT, color: COLORS.text, fontSize: nameSize, fontWeight: 700, lineHeight: 1.2 }}>
-        {displayName(name)}
+        {cardDisplayName(name)}
       </div>
 
       {/* class · type · rarity */}
@@ -295,17 +311,17 @@ export default function CardInspector({
             {CLASS_LABELS[d.class] || d.class}
           </span>
         )}
-        {d.cardType && <Badge scale={metaScale}>{d.cardType}</Badge>}
+        {d.cardType && <Badge scale={metaScale}>{cardTypeLabel(d.cardType)}</Badge>}
         {/* Only show the rarity badge when the Rarity/Art picker isn't shown —
             otherwise the selected rarity would appear twice. */}
-        {!showPicker && effRarity && effRarity !== "-" && <Badge scale={metaScale} color="rgba(243,196,75,0.85)">{effRarity}</Badge>}
+        {!showPicker && effRarity && effRarity !== "-" && <Badge scale={metaScale} color="rgba(243,196,75,0.85)">{rarityLabel(effRarity)}</Badge>}
       </div>
 
       {/* rarity / art picker — choose which printing's art this card uses */}
       {showPicker && (
         <div>
           <div style={{ color: COLORS.textDim, fontFamily: FONT, fontSize: 11, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 6 }}>
-            Rarity / Art
+            稀有度 / 卡图
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
             {printings.map((p) => {
@@ -337,24 +353,24 @@ export default function CardInspector({
           {hasCost && (
             <span style={statItem}>
               {costIcon(costNum) ? (
-                <img src={costIcon(costNum)} alt="cost" style={{ height: (fill ? 24 : large ? 28 : 36) * metaScale }} />
+                <img src={costIcon(costNum)} alt="费用" style={{ height: (fill ? 24 : large ? 28 : 36) * metaScale }} />
               ) : (
                 <span style={{ ...costFallback, width: (fill ? 26 : large ? 28 : 34) * metaScale, height: (fill ? 26 : large ? 28 : 34) * metaScale, fontSize: (fill ? 15 : large ? 16 : 18) * metaScale }}>{d.cost}</span>
               )}
-              <span style={{ ...statLabel, fontSize: 12 * metaScale }}>Cost</span>
+              <span style={{ ...statLabel, fontSize: 12 * metaScale }}>费用</span>
             </span>
           )}
           {(hasAtk || hasDef) && (
             <span style={{ display: "inline-flex", alignItems: "center", gap: 18 * metaScale }}>
               {hasAtk && (
                 <span style={statItem}>
-                  <img src={ATTACK_ICON} alt="attack" style={{ height: (fill ? 20 : large ? 22 : 27) * metaScale }} />
+                  <img src={ATTACK_ICON} alt="攻击" style={{ height: (fill ? 20 : large ? 22 : 27) * metaScale }} />
                   <span style={{ ...statVal, fontSize: statValSize }}>{d.attack}</span>
                 </span>
               )}
               {hasDef && (
                 <span style={statItem}>
-                  <img src={DEFENSE_ICON} alt="defense" style={{ height: (fill ? 20 : large ? 22 : 27) * metaScale }} />
+                  <img src={DEFENSE_ICON} alt="生命" style={{ height: (fill ? 20 : large ? 22 : 27) * metaScale }} />
                   <span style={{ ...statVal, fontSize: statValSize }}>{d.defense}</span>
                 </span>
               )}
@@ -365,7 +381,7 @@ export default function CardInspector({
 
       {d.trait && d.trait !== "-" && (
         <div style={{ fontFamily: FONT, color: COLORS.textDim, fontSize: metaSize }}>
-          Trait: <span style={{ color: COLORS.text }}>{d.trait}</span>
+          特性：<span style={{ color: COLORS.text }}>{traitListLabel(d.trait)}</span>
         </div>
       )}
 
@@ -402,10 +418,10 @@ export default function CardInspector({
         >
           {fitEffect ? (
             <FitScale deps={[name, d.effect]}>
-              <EffectText text={d.effect} />
+              <EffectText text={cardEffectZh(name) || d.effect} />
             </FitScale>
           ) : (
-            <EffectText text={d.effect} tooltips />
+            <EffectText text={cardEffectZh(name) || d.effect} tooltips />
           )}
         </div>
       )}
@@ -419,7 +435,7 @@ export default function CardInspector({
         <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: large ? 20 : 14, paddingTop: 4 }}>
           <StepBtn size={stepSize} onClick={onRemove} disabled={count <= 0}><RemoveIcon sx={{ fontSize: large ? 30 : 24 }} /></StepBtn>
           <div style={{ fontFamily: FONT, color: COLORS.text, fontSize: countSize, minWidth: large ? 92 : 70, textAlign: "center" }}>
-            {count} <span style={{ fontSize: large ? 16 : 13, color: COLORS.textDim }}>in deck</span>
+            {count} <span style={{ fontSize: large ? 16 : 13, color: COLORS.textDim }}>已在卡组中</span>
           </div>
           <StepBtn size={stepSize} onClick={onAdd} disabled={atLimit} accent><AddIcon sx={{ fontSize: large ? 30 : 24 }} /></StepBtn>
         </div>

@@ -171,5 +171,11 @@ export function mergePrintingWithGameplay(
   if (overlay.defense != null) merged.defense = overlay.defense;
   if (overlay.printingType) merged.printingType = overlay.printingType;
 
+  // 护符和法术没有攻防，防止 stub 默认值（2/2）让界面错误显示数值
+  if (merged.cardType === "amulet" || merged.cardType === "spell") {
+    delete merged.attack;
+    delete merged.defense;
+  }
+
   return merged;
 }

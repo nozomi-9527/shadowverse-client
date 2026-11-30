@@ -468,7 +468,7 @@ export default function Cemetery({
             onClick={
               cemeterySelected ? handleBanishSelected : handleCemeterySelected
             }
-            aria-label={cemeterySelected ? "View banish" : "View cemetery"}
+            aria-label={cemeterySelected ? "查看消失区" : "查看墓场"}
             sx={{
               ...ghostButtonSx,
               position: "absolute",
@@ -478,27 +478,27 @@ export default function Cemetery({
               padding: "3px 12px",
             }}
           >
-            {cemeterySelected ? "Banish" : "Cemetery"}
+            {cemeterySelected ? "消失" : "墓场"}
           </Button>
           <div style={{ ...deckModalToolbar, paddingRight: 82 }}>
             <span style={deckModalTitle}>
-              {cemeterySelected ? "CEMETERY" : "BANISH"}
+              {cemeterySelected ? "墓场" : "消失"}
             </span>
             <Button
               onClick={(e) => setTraitMenuAnchor(e.currentTarget)}
               sx={traitButtonSx}
-              title={traits[0] || "All Traits"}
+              title={traits[0] || "全部特性"}
             >
-              {traits[0] ? `Trait: ${traits[0]}` : "Trait: All"}
+              {traits[0] ? `特性：${traits[0]}` : "特性：全部"}
             </Button>
             <span style={deckModalCount}>
-              {activeTypeCounts.Follower} FOLLOWERS
+              {activeTypeCounts.Follower} 从者
             </span>
             <span style={deckModalCount}>
-              {activeTypeCounts.Spell} SPELLS
+              {activeTypeCounts.Spell} 法术
             </span>
             <span style={deckModalCount}>
-              {activeTypeCounts.Amulet} AMULETS
+              {activeTypeCounts.Amulet} 护符
             </span>
           </div>
           <CardMUI sx={deckModalCards} variant="outlined">
@@ -622,7 +622,7 @@ export default function Cemetery({
               })}
             {traits.length > 0 && visibleIndices.length === 0 && (
               <div style={{ fontFamily: FONT, color: COLORS.textDim, padding: 40 }}>
-                No cards match these filters.
+                没有符合筛选条件的卡。
               </div>
             )}
           </CardMUI>
@@ -639,7 +639,7 @@ export default function Cemetery({
           selected={traits.length === 0}
           onClick={() => handleTraitSelect(null)}
         >
-          All Traits
+          全部特性
         </MenuItem>
         {availableTraits.map((trait) => (
           <MenuItem
@@ -672,66 +672,66 @@ export default function Cemetery({
           }}
         >
           {multi && (
-            <MenuItem disabled>{selected.size} cards selected</MenuItem>
+            <MenuItem disabled>已选择 {selected.size} 张卡</MenuItem>
           )}
           {multi && !automated && (
-            <MenuItem onClick={handleSortSelected}>Sort</MenuItem>
+            <MenuItem onClick={handleSortSelected}>排序</MenuItem>
           )}
           {cemeterySelected && canActivateFromCemetery && !multi && (
-            <MenuItem onClick={handleAutomatedActivateFromCemetery}>Activate</MenuItem>
+            <MenuItem onClick={handleAutomatedActivateFromCemetery}>起动</MenuItem>
           )}
           {cemeterySelected && !automated && (
-            <MenuItem onClick={handleCardToHandFromCemetery}>Hand</MenuItem>
+            <MenuItem onClick={handleCardToHandFromCemetery}>手牌</MenuItem>
           )}
           {cemeterySelected &&
             !automated &&
             !multi &&
             primaryType(activePile[cardIndex]) !== "Spell" && (
               <MenuItem onClick={handleCardToFieldFromCemetery}>
-                Field
+                场上
               </MenuItem>
             )}
           {cemeterySelected && !automated && selectedAreSpells && (
-            <MenuItem onClick={handleCardToPlayedFromCemetery}>Play</MenuItem>
+            <MenuItem onClick={handleCardToPlayedFromCemetery}>打出</MenuItem>
           )}
           {cemeterySelected && !automated && (
             <MenuItem onClick={handleToTopOfDeckFromCemetery}>
-              Top of Deck
+              牌堆顶
             </MenuItem>
           )}
           {cemeterySelected && !automated && (
             <MenuItem onClick={handleToBotOfDeckFromCemetery}>
-              Bot of Deck
+              牌堆底
             </MenuItem>
           )}
           {cemeterySelected && !automated && (
-            <MenuItem onClick={handleCardToBanishFromCemetery}>Banish</MenuItem>
+            <MenuItem onClick={handleCardToBanishFromCemetery}>消失</MenuItem>
           )}
           {banishSelected && !automated && (
-            <MenuItem onClick={handleCardToHandFromBanish}>Hand</MenuItem>
+            <MenuItem onClick={handleCardToHandFromBanish}>手牌</MenuItem>
           )}
           {banishSelected &&
             !automated &&
             !multi &&
             primaryType(activePile[cardIndex]) !== "Spell" && (
-              <MenuItem onClick={handleCardToFieldFromBanish}>Field</MenuItem>
+              <MenuItem onClick={handleCardToFieldFromBanish}>场上</MenuItem>
             )}
           {banishSelected && !automated && selectedAreSpells && (
-            <MenuItem onClick={handleCardToPlayedFromBanish}>Play</MenuItem>
+            <MenuItem onClick={handleCardToPlayedFromBanish}>打出</MenuItem>
           )}
           {banishSelected && !automated && (
             <MenuItem onClick={handleCardToCemeteryFromBanish}>
-              Cemetery
+              墓场
             </MenuItem>
           )}
           {banishSelected && !automated && (
             <MenuItem onClick={handleToTopOfDeckFromBanish}>
-              Top of Deck
+              牌堆顶
             </MenuItem>
           )}
           {banishSelected && !automated && (
             <MenuItem onClick={handleToBotOfDeckFromBanish}>
-              Bot of Deck
+              牌堆底
             </MenuItem>
           )}
         </Menu>

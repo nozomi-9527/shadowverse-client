@@ -97,7 +97,7 @@ function GameRow({ icon, name, code, players, right }) {
             fontSize: 12,
           }}
         >
-          #{code} · {players}/2 players
+          #{code} · {players}/2 人
         </div>
       </div>
       <div style={{ flexShrink: 0 }}>{right}</div>
@@ -186,7 +186,7 @@ export default function ActiveGamesBoard({
             textShadow: "0 0 12px rgba(10, 175, 230, 0.8)",
           }}
         >
-          ACTIVE GAMES
+          进行中的对局
         </span>
         <span
           style={{
@@ -195,7 +195,7 @@ export default function ActiveGamesBoard({
             fontSize: 13,
           }}
         >
-          {publicRooms.length} open
+          {publicRooms.length} 个公开
         </span>
       </div>
 
@@ -234,13 +234,13 @@ export default function ActiveGamesBoard({
 
     const listItems = [];
     if (reconnectRoom) {
-      listItems.push(sectionLabel("RECONNECT", "reconnect-label"));
+      listItems.push(sectionLabel("重新连接", "reconnect-label"));
       listItems.push({
         key: "reconnect",
         node: (
           <GameRow
               icon={null}
-              name="Your game in progress"
+              name="你的进行中对局"
               code={reconnectRoom}
               players={1}
               right={
@@ -263,7 +263,7 @@ export default function ActiveGamesBoard({
                     },
                   }}
                 >
-                  Reconnect
+                  重新连接
                 </Button>
               }
             />
@@ -271,13 +271,13 @@ export default function ActiveGamesBoard({
       });
     }
     if (myRoom) {
-      listItems.push(sectionLabel("YOUR ROOM", "mine-label"));
+      listItems.push(sectionLabel("你的房间", "mine-label"));
       listItems.push({
         key: "mine",
         node: (
           <GameRow
               icon={classIcon(myRoom.deckClass)}
-              name={`${myRoom.hostName || "You"} (you)`}
+              name={`${myRoom.hostName || "你"} (你)`}
               code={myRoom.roomId}
               players={1}
               right={
@@ -302,7 +302,7 @@ export default function ActiveGamesBoard({
                       },
                     }}
                   >
-                    {copied ? "Copied!" : "Copy"}
+                    {copied ? "已复制！" : "复制"}
                   </Button>
                   <Button
                     size="small"
@@ -321,12 +321,12 @@ export default function ActiveGamesBoard({
                       px: 1,
                     }}
                   >
-                    {myRoom.isPrivate ? "Private" : "Public"}
+                    {myRoom.isPrivate ? "私密" : "公开"}
                   </Button>
                   <Button
                     size="small"
                     onClick={() => onCloseRoom?.()}
-                    aria-label="Close room"
+                    aria-label="关闭房间"
                     sx={{
                       minWidth: 0,
                       fontFamily: "Share Tech Mono, monospace",
@@ -349,7 +349,7 @@ export default function ActiveGamesBoard({
             />
         ),
       });
-      listItems.push(sectionLabel("PUBLIC", "public-label"));
+      listItems.push(sectionLabel("公开房间", "public-label"));
     }
 
     if (publicRooms.length === 0) {
@@ -366,11 +366,11 @@ export default function ActiveGamesBoard({
               lineHeight: 1.4,
             }}
           >
-            No open games right now.
+            当前没有公开的对局。
             {!isMobile && (
               <>
                 <br />
-                Press PLAY to host one.
+                按 PLAY 创建一局。
               </>
             )}
           </div>
@@ -383,7 +383,7 @@ export default function ActiveGamesBoard({
           node: (
             <GameRow
               icon={classIcon(room.deckClass)}
-              name={room.hostName || "Anonymous"}
+              name={room.hostName || "匿名"}
               code={room.roomId}
               players={room.players}
               right={
@@ -406,7 +406,7 @@ export default function ActiveGamesBoard({
                     },
                   }}
                 >
-                  Join
+                  加入
                 </Button>
               }
             />

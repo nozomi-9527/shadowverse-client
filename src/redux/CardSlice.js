@@ -3582,6 +3582,7 @@ export const CardSlice = createSlice({
         state.played = Array.isArray(s.played) ? s.played.slice(0, 1) : [];
       if (s.evoDeck !== undefined) state.evoDeck = s.evoDeck;
       if (s.deck !== undefined) state.deck = s.deck;
+      if (s.enemyDeckSize !== undefined) state.enemyDeckSize = s.enemyDeckSize;
       if (s.playPoints !== undefined) state.playPoints = s.playPoints;
       if (s.evoPoints !== undefined) state.evoPoints = s.evoPoints;
       if (s.playerHealth !== undefined) state.playerHealth = s.playerHealth;

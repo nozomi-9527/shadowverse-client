@@ -4,12 +4,14 @@ import CreateDeck from "./pages/CreateDeck";
 import SharedDeck from "./pages/SharedDeck";
 import Terms from "./pages/Terms";
 import Privacy from "./pages/Privacy";
+import ConnectionBanner from "./components/ui/ConnectionBanner";
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 function App() {
   return (
     <Router>
+      <ConnectionBanner />
       <Routes>
         <Route exact path="/" element={<Home />} />
         <Route path="/game" element={<Game />} />

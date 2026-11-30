@@ -32,15 +32,24 @@ import useMediaQuery from "@mui/material/useMediaQuery";
 import { computeDeckClass } from "../decks/cardDetails";
 import {
   socket,
+  playerId,
+  SERVER_URL,
+  PUBLIC_SERVER_URL,
   saveRoom,
   getSavedRoom,
   clearSavedRoom,
   clearSavedState,
 } from "../sockets";
+import { deckToEnginePayload } from "../engine/adapter";
+import { getCardDefClient } from "../engine/cardLookup";
 import { setGameMode } from "../redux/GameStateSlice";
 import { persistor } from "../redux/store";
 import { shuffle } from "../lib/shuffle";
 import ActiveGamesBoard from "../components/ui/ActiveGamesBoard";
+import SettingsDialog from "../components/ui/SettingsDialog";
+import { loadSettings, subscribeSettings } from "../settings/clientSettings";
+import { resolveHomeLeader } from "../settings/homeBackgrounds";
+import SettingsIcon from "@mui/icons-material/Settings";
 import { ensureShare } from "../lib/shares";
 
 import CloseIcon from "@mui/icons-material/Close";
@@ -101,6 +110,12 @@ export default function Home() {
   const [deckMap] = useState(new Map());
   const [evoDeckMap] = useState(new Map());
 
+  // 客户端设置：主页角色立绘与手牌大小（localStorage 持久化）
+  const [clientSettings, setClientSettings] = useState(() => loadSettings());
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  useEffect(() => subscribeSettings((next) => setClientSettings(next)), []);
+  const customLeader = resolveHomeLeader(clientSettings);
+
   const [showSelected, setShowSelected] = useState([]);
   const [contextMenu, setContextMenu] = useState(null);
   const [roomNumber, setRoomNumber] = useState("");
@@ -154,18 +169,18 @@ export default function Home() {
   const announcements = [
     {
       date: "2026-11-24",
-      title: "Card list updated to CP05",
-      body: "The deck builder now includes all cards up to and including CP05.",
+      title: "卡牌列表已更新至 CP05",
+      body: "卡组构筑器现已收录截至 CP05 的全部卡牌。",
     },
     {
       date: "2026-07-18",
-      title: "Discord login & cloud decks",
-      body: "Sign in with Discord to store your decks in the cloud and use them from any device.",
+      title: "Discord 登录与云端卡组",
+      body: "使用 Discord 登录即可将卡组保存到云端，并在任何设备上使用。",
     },
     {
       date: "2026-06-21",
-      title: "Import from Decklog EN/JP",
-      body: "Build a deck instantly by importing from a Decklog EN/JP URL or share code.",
+      title: "支持从 Decklog EN/JP 导入",
+      body: "粘贴 Decklog EN/JP 的链接或分享码即可一键导入卡组。",
     },
   ];
 
@@ -242,6 +257,45 @@ export default function Home() {
     setLeaderImage(randomLeader());
   }, []);
 
+  // 单人练习重载后：等本地 socket 连上，自动发起练习并进入对局
+  useEffect(() => {
+    const raw = sessionStorage.getItem("sve_practice_pending");
+    if (!raw) return;
+    let pending;
+    try {
+      pending = JSON.parse(raw);
+    } catch {
+      sessionStorage.removeItem("sve_practice_pending");
+      return;
+    }
+    sessionStorage.removeItem("sve_practice_pending");
+
+    const start = () => {
+      const roomId = "practice_" + socket.id;
+      dispatch(setRoom(roomId));
+      dispatch(setDeckClass(pending.deckClass));
+      dispatch(setGameMode("automated"));
+      saveRoom(roomId);
+      socket.emit("start_practice", { deck: pending.deck, playerId });
+      navigate("/game", { state: { fresh: true, practice: true } });
+    };
+
+    if (socket.connected) start();
+    else {
+      socket.once("connect", start);
+      // 5 秒连不上本地服务器则退回主页并提示
+      const timer = setTimeout(() => {
+        socket.off("connect", start);
+        setHintSnack("本地服务器未启动，无法进入练习模式");
+        setOpenSnack(true);
+      }, 5000);
+      return () => {
+        clearTimeout(timer);
+        socket.off("connect", start);
+      };
+    }
+  }, [dispatch, navigate]);
+
   useEffect(() => {
     setShowSelected(new Array(reduxDecks.length).fill(false));
   }, [reduxDecks]);
@@ -278,7 +332,7 @@ export default function Home() {
     if (!d || !d.deck || d.deck.length === 0) return;
 
     if (!authUser) {
-      setHintSnack("Sign in with Discord to preview a deck.");
+      setHintSnack("请先使用 Discord 登录，才能预览卡组。");
       return;
     }
     if (d.shareId) {
@@ -294,7 +348,7 @@ export default function Home() {
       navigate(`/decks/${share.id}`);
     } catch (e) {
       console.warn("Couldn’t open the deck's page:", e.message || e);
-      setHintSnack("Couldn’t open this deck. Try again in a moment.");
+      setHintSnack("无法打开该卡组，请稍后再试。");
     }
   };
 
@@ -334,7 +388,7 @@ export default function Home() {
         setRoomNumber(roomId);
         const room = {
           roomId,
-          hostName: displayName || "Challenger",
+          hostName: displayName || "挑战者",
           // Prefer the deck's declared class (now required in the builder); fall
           // back to computing it from the card contents for legacy decks.
           deckClass: deckClassOf(selectedDeck),
@@ -457,6 +511,39 @@ export default function Home() {
     // Mark this as a fresh game start (vs. a reconnect) so the game auto-selects
     // a leader for the deck's class on load.
     navigate("/game", { state: { fresh: true } });
+  };
+
+  // 单人练习：练习需要新版服务端代码（公共服务器没有），所以重载页面到
+  // ?server=local 让 socket 连本地服务器，再自动进入练习对局。
+  const handlePractice = () => {
+    if (Object.keys(selectedDeck).length === 0) {
+      setHintSnack("请先选择一张卡组再开始练习");
+      setOpenSnack(true);
+      return;
+    }
+    const deck = deckToEnginePayload(selectedDeck.deck || [], selectedDeck.evoDeck || []);
+    sessionStorage.setItem(
+      "sve_practice_pending",
+      JSON.stringify({ deck, deckClass: deckClassOf(selectedDeck) }),
+    );
+    // 引擎只实现了 BP01–BP17 等旧卡包；BP18 以后的新卡是白板（属性 0/0、无效果）。
+    // 卡组里若含这类卡，先提示再进入练习，避免误以为对局出 bug。
+    const unsupported = [...deck.mainDeck, ...deck.evolveDeck].filter(
+      (no) => !getCardDefClient(no),
+    );
+    const enter = () => {
+      window.location.href = "/?server=local";
+    };
+    if (unsupported.length > 0) {
+      setHintSnack(
+        `注意：卡组中有 ${unsupported.length} 张卡引擎暂不支持（BP18 之后的新卡），对战中不会有实际效果`,
+      );
+      setOpenSnack(true);
+      setTimeout(enter, 2200);
+      return;
+    }
+    // 重载到带 ?server=local 的地址，让 sockets.js 连本地服务器
+    enter();
   };
 
   const handleCardSelection = (card) => {
@@ -630,10 +717,10 @@ export default function Home() {
               marginTop: 4,
             }}
           >
-            NEW DECK
+            新建卡组
           </div>
         </div>
-      );
+    );
     }
     const selected = !isMobile && showSelected[it.idx];
     return (
@@ -744,7 +831,7 @@ export default function Home() {
                   style={{ ...tileStyle, display: "flex", flexDirection: "column", alignItems: "center" }}
                 >
                   <img height={150} src={cardback} alt="cardback" style={{ display: "block" }} />
-                  <div style={{ color: "white", fontSize: 14, fontFamily: "Noto Serif JP,serif", marginTop: 4 }}>NEW DECK</div>
+                  <div style={{ color: "white", fontSize: 14, fontFamily: "Noto Serif JP,serif", marginTop: 4 }}>新建卡组</div>
                 </div>
               ) : (
                 <div
@@ -820,7 +907,7 @@ export default function Home() {
     <React.Fragment>
       <IconButton
         size="small"
-        aria-label="close"
+        aria-label="关闭"
         color="inherit"
         onClick={handleCloseSnack}
       >
@@ -865,16 +952,16 @@ export default function Home() {
           onSubmit: (e) => e.preventDefault(),
         }}
       >
-        <DialogTitle>Delete Deck</DialogTitle>
+        <DialogTitle>删除卡组</DialogTitle>
         <DialogContent>
           <DialogContentText>
-            Are you sure you want to delete this deck?
+            确定要删除这张卡组吗？
           </DialogContentText>
         </DialogContent>
         <DialogActions>
-          <Button onClick={handleCloseDialogue}>No</Button>
+          <Button onClick={handleCloseDialogue}>取消</Button>
           <Button onClick={handleDeleteDeck} type="submit">
-            Yes
+            确定
           </Button>
         </DialogActions>
       </Dialog>
@@ -906,7 +993,7 @@ export default function Home() {
             pb: 1,
           }}
         >
-          JOIN ROOM
+          加入房间
         </DialogTitle>
         <DialogContent sx={{ pb: 1 }}>
           <input
@@ -926,7 +1013,7 @@ export default function Home() {
             onKeyDown={(e) => {
               if (e.key === "Enter") handleJoinSubmit();
             }}
-            placeholder="Room Code..."
+            placeholder="房间号..."
           />
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
@@ -938,7 +1025,7 @@ export default function Home() {
               color: "#7da7bd",
             }}
           >
-            Cancel
+            取消
           </Button>
           <Button
             onClick={handleJoinSubmit}
@@ -964,7 +1051,7 @@ export default function Home() {
               },
             }}
           >
-            Join
+            加入
           </Button>
         </DialogActions>
       </Dialog>
@@ -972,7 +1059,7 @@ export default function Home() {
         open={openSnack}
         autoHideDuration={6000}
         onClose={handleCloseSnack}
-        message="Copied link to clipboard"
+        message="链接已复制到剪贴板"
         action={action}
       />
       <Snackbar
@@ -1000,6 +1087,26 @@ export default function Home() {
       {!isMobile && (
       <>
       <AccountBadge style={{ position: "absolute", top: 14, left: 14, zIndex: 4 }} />
+      {/* 设置入口：手牌大小 / 主页背景 */}
+      <IconButton
+        aria-label="设置"
+        onClick={() => setSettingsOpen(true)}
+        sx={{
+          position: "absolute",
+          top: 14,
+          left: 190,
+          zIndex: 4,
+          color: "#daf6ff",
+          backgroundColor: "rgba(10, 14, 20, 0.72)",
+          border: "1px solid rgba(72, 171, 224, 0.45)",
+          backdropFilter: "blur(8px)",
+          borderRadius: "10px",
+          "&:hover": { backgroundColor: "rgba(72, 171, 224, 0.28)" },
+        }}
+      >
+        <SettingsIcon />
+      </IconButton>
+      <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)} />
       <div
         style={{
           height: "100vh",
@@ -1028,6 +1135,25 @@ export default function Home() {
           </GradientText>
         </div>
         <div
+          onClick={() => {
+            if (SERVER_URL !== PUBLIC_SERVER_URL) window.location.href = "/";
+          }}
+          title={SERVER_URL}
+          style={{
+            textAlign: "center",
+            fontFamily: '"Microsoft YaHei", sans-serif',
+            fontSize: 12,
+            color: SERVER_URL === PUBLIC_SERVER_URL ? "#8cdcff" : "#f3c44b",
+            cursor: SERVER_URL === PUBLIC_SERVER_URL ? "default" : "pointer",
+            marginTop: -60,
+            marginBottom: 20,
+          }}
+        >
+          {SERVER_URL === PUBLIC_SERVER_URL
+            ? "● 联机模式 · 公共服务器（可与其他玩家对战）"
+            : "● 本地练习模式 · 点击切回联机"}
+        </div>
+        <div
           style={{
             display: "flex",
             alignItems: "center",
@@ -1045,13 +1171,13 @@ export default function Home() {
               thickness={1}
               onClick={() => {
                 if (noDeck) {
-                  setHintSnack("You must select a deck to continue");
+                  setHintSnack("请先选择一张卡组再继续");
                   return;
                 }
                 handleCreateRoom();
               }}
             >
-              PLAY
+              开始对战
             </StarBorder>
             <StarBorder
               as="button"
@@ -1063,17 +1189,27 @@ export default function Home() {
                 // Already hosting: joining another game would silently abandon
                 // the open room, so block until it's closed.
                 if (myRoom) {
-                  setHintSnack("Close your current room before joining another game");
+                  setHintSnack("请先关闭当前房间，再加入其他游戏");
                   return;
                 }
                 if (noDeck) {
-                  setHintSnack("You must select a deck to continue");
+                  setHintSnack("请先选择一张卡组再继续");
                   return;
                 }
                 setJoinOpen(true);
               }}
             >
-              JOIN ROOM
+              加入房间
+            </StarBorder>
+            <StarBorder
+              as="button"
+              className="home-star-btn"
+              color="#f3c44b"
+              speed="6s"
+              thickness={1}
+              onClick={handlePractice}
+            >
+              单人练习
             </StarBorder>
           </Stack>
         </div>
@@ -1101,7 +1237,7 @@ export default function Home() {
               fadeOut
               fadeOutColor="rgba(8, 16, 30, 0.9)"
               width="100%"
-              ariaLabel="Deck selection"
+              ariaLabel="卡组选择"
             />
           ) : (
             renderDeckCarousel({ desktop: true })
@@ -1167,7 +1303,7 @@ export default function Home() {
               gradientHeight={0}
               containerStyle={{ verticalAlign: "middle" }}
             />{" "}
-            users online
+            名玩家在线
           </div>
         )}
         <div
@@ -1195,7 +1331,7 @@ export default function Home() {
             letterSpacing: "0.1em",
           }}
         >
-          ANNOUNCEMENTS
+          公告
         </div>
         {/* React Bits Carousel: one announcement per card, autoplaying (pauses
             on hover); drag or tap the dots to browse. */}
@@ -1239,7 +1375,7 @@ export default function Home() {
       <div className="LeaderContainerHome">
         <img
           className="LeaderImageHome"
-          src={leaderImage}
+          src={customLeader || leaderImage}
           alt={"leader"}
           style={leaderNum === 6 ? { paddingTop: "100px" } : {}}
         />
@@ -1291,7 +1427,7 @@ export default function Home() {
           >
             <img
               className="LeaderImageMobile"
-              src={leaderImage}
+              src={customLeader || leaderImage}
               alt=""
               style={{ height: "100%", width: "auto", maxWidth: "none" }}
             />
@@ -1336,7 +1472,7 @@ export default function Home() {
                 gradientHeight={0}
                 containerStyle={{ verticalAlign: "middle" }}
               />{" "}
-              users online
+              名玩家在线
             </div>
           )}
 
@@ -1376,7 +1512,7 @@ export default function Home() {
                 py: 1,
               }}
             >
-              ANNOUNCEMENTS
+              公告
             </Button>
             {showAnnounce && (
               <div
@@ -1430,7 +1566,7 @@ export default function Home() {
                 fadeOut
                 fadeOutColor="rgba(8, 16, 30, 0.9)"
                 width="100%"
-                ariaLabel="Deck selection"
+                ariaLabel="卡组选择"
               />
             </div>
           ) : (
@@ -1458,9 +1594,9 @@ export default function Home() {
           horizontal: "left",
         }}
       >
-        <MenuItem onClick={() => handlePreviewDeck()}>Preview</MenuItem>
-        <MenuItem onClick={handleEditDeck}>Edit</MenuItem>
-        <MenuItem onClick={handleOpenDialogue}>Delete</MenuItem>
+        <MenuItem onClick={() => handlePreviewDeck()}>预览</MenuItem>
+        <MenuItem onClick={handleEditDeck}>编辑</MenuItem>
+        <MenuItem onClick={handleOpenDialogue}>删除</MenuItem>
       </Menu>
 
     </div>

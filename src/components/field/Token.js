@@ -160,7 +160,7 @@ export default function Token({ ready, setReady, setTokenReady, setHovering }) {
             color: "white",
           }}
         >
-          Token
+          衍生物
         </div>
       </div>
       <Modal
@@ -182,15 +182,15 @@ export default function Token({ ready, setReady, setTokenReady, setHovering }) {
         >
           <ModalHideUiRow />
           <div style={deckModalToolbar}>
-            <span style={deckModalTitle}>TOKEN</span>
+            <span style={deckModalTitle}>衍生物</span>
             <span style={deckModalCount}>
-              {tokenTypeCounts.Follower} FOLLOWERS
+              {tokenTypeCounts.Follower} 从者
             </span>
             <span style={deckModalCount}>
-              {tokenTypeCounts.Spell} SPELLS
+              {tokenTypeCounts.Spell} 法术
             </span>
             <span style={deckModalCount}>
-              {tokenTypeCounts.Amulet} AMULETS
+              {tokenTypeCounts.Amulet} 护符
             </span>
             <input
               style={{
@@ -211,8 +211,8 @@ export default function Token({ ready, setReady, setTokenReady, setHovering }) {
               onChange={(event) => handleTextInput(event.target.value)}
               placeholder={
                 favoriteTokens.length && !textInput.trim()
-                  ? "Favorites — search all tokens…"
-                  : "Search for tokens..."
+                  ? "收藏 — 搜索全部衍生物…"
+                  : "搜索衍生物..."
               }
             />
           </div>
@@ -265,7 +265,7 @@ export default function Token({ ready, setReady, setTokenReady, setHovering }) {
         }}
       >
         {primaryType(contextCard) !== "Spell" && (
-          <MenuItem onClick={handleCardToField}>Field</MenuItem>
+          <MenuItem onClick={handleCardToField}>场上</MenuItem>
         )}
       </Menu>
 

@@ -58,14 +58,23 @@ export function engineViewToRedux(view, playerSlot) {
   };
 
   const applyStats = (inst, idx, displayCardNo) => {
-    const stats = getCardStatsClient(displayCardNo || inst.cardNo);
+    const cardNo = displayCardNo || inst.cardNo;
+    const stats = getCardStatsClient(cardNo);
+    // 护符/法术没有攻防，不应显示数值框（引擎给的攻击/防御为 undefined）
+    const isFollower = getCardDefClient(cardNo)?.cardType !== "amulet" &&
+      getCardDefClient(cardNo)?.cardType !== "spell";
     let atk = stats.attack;
     let defVal = stats.defense;
     for (const m of inst.modifiers || []) {
       atk += m.atk ?? 0;
       defVal += m.def ?? 0;
     }
-    customValues[idx] = { showAtk: true, atk, showDef: true, def: defVal };
+    customValues[idx] = {
+      showAtk: isFollower,
+      atk: isFollower ? atk : 0,
+      showDef: isFollower,
+      def: isFollower ? defVal : 0,
+    };
     wardField[idx] = stats.keywords.includes("ward") ? 1 : 0;
     baneField[idx] = stats.keywords.includes("bane") ? 1 : 0;
     auraField[idx] = stats.keywords.includes("aura") ? 1 : 0;
@@ -123,13 +132,20 @@ export function engineViewToRedux(view, playerSlot) {
     }
     const displayNo = evoInst?.cardNo || inst.cardNo;
     const est = getCardStatsClient(displayNo);
+    const enemyDef = getCardDefClient(displayNo);
+    const enemyIsFollower = enemyDef?.cardType !== "amulet" && enemyDef?.cardType !== "spell";
     let atk = est.attack;
     let defVal = est.defense;
     for (const m of inst.modifiers || []) {
       atk += m.atk ?? 0;
       defVal += m.def ?? 0;
     }
-    enemyCustom[i] = { showAtk: true, atk, showDef: true, def: defVal };
+    enemyCustom[i] = {
+      showAtk: enemyIsFollower,
+      atk: enemyIsFollower ? atk : 0,
+      showDef: enemyIsFollower,
+      def: enemyIsFollower ? defVal : 0,
+    };
   });
   es.zones.exArea.forEach((inst, i) => {
     const idx = 5 + i;
@@ -137,13 +153,20 @@ export function engineViewToRedux(view, playerSlot) {
     enemyFieldInstanceIds[idx] = inst.instanceId;
     enemyEngaged[idx] = false;
     const est = getCardStatsClient(inst.cardNo);
+    const exDef = getCardDefClient(inst.cardNo);
+    const exIsFollower = exDef?.cardType !== "amulet" && exDef?.cardType !== "spell";
     let atk = est.attack;
     let defVal = est.defense;
     for (const m of inst.modifiers || []) {
       atk += m.atk ?? 0;
       defVal += m.def ?? 0;
     }
-    enemyCustom[idx] = { showAtk: true, atk, showDef: true, def: defVal };
+    enemyCustom[idx] = {
+      showAtk: exIsFollower,
+      atk: exIsFollower ? atk : 0,
+      showDef: exIsFollower,
+      def: exIsFollower ? defVal : 0,
+    };
     const printed = getCardStatsClient(inst.cardNo).cost ?? 0;
     const effective = view.opponentExPlayCosts?.[inst.instanceId];
     if (effective != null && effective < printed) {
@@ -156,6 +179,8 @@ export function engineViewToRedux(view, playerSlot) {
     handInstanceIds: ps.zones.hand.map((c) => c.instanceId),
     enemyHand: Array(view.opponentHandCount).fill("Hidden Card"),
     deck: ps.zones.deck.map((c) => cardName(c)),
+    // 对手牌堆数量（卡面隐藏，仅数量可见），供对手卡组 UI 显示
+    enemyDeckSize: view.opponentDeckCount ?? es.zones.deck.length,
     field,
     fieldInstanceIds,
     evoField,

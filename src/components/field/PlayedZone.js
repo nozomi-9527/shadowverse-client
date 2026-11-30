@@ -260,7 +260,7 @@ export default function PlayedZone({
             variant="h6"
             component="h2"
           >
-            Played (shared)
+            已打出（共用）
           </Typography>
           <CardMUI
             sx={{
@@ -313,20 +313,20 @@ export default function PlayedZone({
           horizontal: "left",
         }}
       >
-        {!automated && <MenuItem onClick={handleToHand}>Hand</MenuItem>}
+        {!automated && <MenuItem onClick={handleToHand}>手牌</MenuItem>}
         {!automated && primaryType(played[cardIndex]) !== "Spell" && (
-          <MenuItem onClick={handleToField}>Field</MenuItem>
+          <MenuItem onClick={handleToField}>场上</MenuItem>
         )}
         {!automated && (
-          <MenuItem onClick={handleToTopOfDeck}>Top of Deck</MenuItem>
+          <MenuItem onClick={handleToTopOfDeck}>牌堆顶</MenuItem>
         )}
         {!automated && (
-          <MenuItem onClick={handleToBotOfDeck}>Bot of Deck</MenuItem>
+          <MenuItem onClick={handleToBotOfDeck}>牌堆底</MenuItem>
         )}
         {!automated && (
-          <MenuItem onClick={handleToCemetery}>Cemetery</MenuItem>
+          <MenuItem onClick={handleToCemetery}>墓场</MenuItem>
         )}
-        {!automated && <MenuItem onClick={handleToBanish}>Banish</MenuItem>}
+        {!automated && <MenuItem onClick={handleToBanish}>消失</MenuItem>}
       </Menu>
 
       <ModalDragGhost drag={playedDrag} ready={ready} setHovering={setHovering} />

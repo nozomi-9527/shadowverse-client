@@ -1,0 +1,419 @@
+{
+ "Divine Thunder": {
+  "effect": "Select an enemy follower on the field. Deal 7 damage to it and 3 damage to its leader."
+ },
+ "Dragon Knights": {
+  "effect": "You may play this for 2 more play points. ---------- Choose up to 2. If you played this for 2 more play points, choose up to 4 instead. (1) Summon a Lancelot, Twinfang Prodigy token. (2) Summon a Vane, Indomitable Knight token. (3) Summon a Siegfried, Dragonslayer token. (4) Summon a Percival, Lord of Flames token."
+ },
+ "Dragonrend Quake": {
+  "effect": "[quick] This card costs 3 less to play if your leader is [dragoncraft]. ---------- Select 2 followers on the field. Deal the first follower damage equal to the second's attack. Deal the second follower damage equal to the first's attack."
+ },
+ "Eahta, God of the Blade": {
+  "effect": "This costs 2 less to play for every 2 faceup evolved Earth followers in your evolve deck. ---------- Full Uncap Unlocked. When this becomes uncapped, give it Rush and Assail. When this becomes fully uncapped, [cost01]: Select an enemy follower on the field. Destroy it and deal 3 damage to its leader."
+ },
+ "Earth Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Earth follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Elmott, Pyrestarter": {
+  "effect": "When this becomes uncapped, deal each enemy leader 1 damage. [fanfare] Reveal 3 Fire cards from your hand: Select an enemy follower on the field and deal it 3 damage."
+ },
+ "Enchanted Dress TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Enchanted Slippers TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card. ---------- (At the start of the game, if your deck is based on the THE IDOLM@STER CINDERELLA GIRLS universe, put 5 Magical Item tokens into your EX area.)"
+ },
+ "Ever-Lively Table": {
+  "effect": ""
+ },
+ "Evolution Point": {
+  "effect": "At the start of the game, the player going second gets 3 Evolution Points. When paying an [evolve] cost, you may use an Evolution Point in lieu of 1 play point by turning it facedown. (Only one can be used per evolution.)"
+ },
+ "Ewige Freundschaft": {
+  "effect": "[quick]. Discard a Dark card: Put 2 Dark Quartz tokens into your EX area. Draw a card."
+ },
+ "Ewiyar, Wind Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Put a Wind Quartz token into your EX area."
+ },
+ "Ewiyar, Wind Personified Evolved": {
+  "effect": "On Evolve - Put a Wind Quartz token into your EX area. Draw a card. On Super-Evolve - Put a Gold Brick token into your EX area. Draw a card."
+ },
+ "Feather, Bombastic Brawler": {
+  "effect": "Rush. Ward. [fanfare] Put a Light Quartz token into your EX area."
+ },
+ "Fediel, Darkness Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. Whenever you discard a Dark card, deal 1 damage to each enemy leader and enemy follower on the field."
+ },
+ "Fediel, Darkness Personified Evolved": {
+  "effect": "On Evolve - Discard 2 cards: Draw 2 cards. On Super-Evolve - Select up to 2 differently named cards in your cemetery not named Fediel, Darkness Personified. Add them to your hand, then discard a card. Whenever you discard a Dark card, deal 1 damage to each enemy leader and enemy follower on the field."
+ },
+ "Feower, Double Blade Flash": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, select an enemy follower on the field and deal it 4 damage. When this becomes fully uncapped, deal 4 damage to each enemy leader. Quick-[act] [cost03], discard this: Select an enemy follower on the field. Deal it 4 damage and draw a card."
+ },
+ "Ferry, Spirit Maiden": {
+  "effect": "During your turn, when this is discarded by the ability of a Dark card you control, summon this. ---------- [evolve] [cost01]: Evolve this. Full Uncap Unlocked. When this becomes fully uncapped, [cost03]: Select up to 2 other Dark followers on your field and refresh them."
+ },
+ "Ferry, Spirit Maiden Evolved": {
+  "effect": "Full Uncap Unlocked. On Evolve - Draw a card. When this becomes fully uncapped, [cost03]: Select up to 2 other Dark followers on your field and refresh them."
+ },
+ "Fif, Prodigious Sorcerer": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, you may summon a 5-cost Granblue follower from your hand. When this becomes fully uncapped, [cost02]: Look at the top 5 cards of your deck. You may summon a 5-cost Granblue follower not named Fif, Prodigious Sorcerer from among them. Put the rest on the bottom of your deck in any order."
+ },
+ "Fil TOKEN": {
+  "effect": "Select a Granblue follower on your field and give it [attack]+2/[defense]+2."
+ },
+ "Fiorito, Muscles in Bloom": {
+  "effect": "[evolve] [cost00]: Evolve this. Activate only if there are at least 4 faceup evolved Earth followers in your evolve deck. Ward. [fanfare] Put an Earth Quartz token into your EX area. You may turn a facedown evolved Earth follower in your evolve deck faceup."
+ },
+ "Fiorito, Muscles in Bloom Evolved": {
+  "effect": "Assail. Bane. Ward."
+ },
+ "Fire Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Fire follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Fount of Angels": {
+  "effect": "[fanfare] Look at the top 3 cards of your deck. You may reveal an Angel or Fallen Angel card from among them and add it to your hand. Put the rest on the bottom of your deck in any order. [act] [engage], bury this card: Give your leader [defense]+1. Activate only if there are at least 2 Angel and/or Fallen Angel followers on your field."
+ },
+ "Galleon, Earth Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] You may turn a facedown evolved Earth follower in your evolve deck faceup. Then, if there are at least 4 faceup evolved Earth followers in your evolve deck, draw a card."
+ },
+ "Galleon, Earth Personified Evolved": {
+  "effect": "On Evolve - Look at the top 4 cards of your deck. You may reveal a Granblue card from among them and add it to your hand. Put the rest on the bottom of your deck in any order. On Super-Evolve - Put X Earth Quartz tokens into your EX area. Give your leader 🛡️+X. X equals half the number of faceup evolved Earth followers in your evolve deck (rounded up)."
+ },
+ "Genesis of Legend": {
+  "effect": "[fanfare] Each player reveals up to 1 non-spell card from their hand simultaneously. Each player who revealed an X-cost card summons it. X equals the cost of the 2nd card when the revealed cards are ordered from highest cost to lowest. [q][act] [cost02], [engage], bury this card: Select an enemy follower on the field and destroy it."
+ },
+ "Ghandagoza, Fist of Rage": {
+  "effect": "Whenever this is revealed from your hand, select a Fire follower on your field. Give it Rush and Assail. ---------- Rush. Assail. Strike - Reveal 3 Fire cards from your hand: Select an enemy follower on the field. Deal 6 damage to it and its leader."
+ },
+ "Ghost": {
+  "effect": ""
+ },
+ "Gold Brick TOKEN": {
+  "effect": "[act] [cost00]: Select a Granblue follower on your field and uncap it. If it has Full Uncap Unlocked, fully uncap it as well. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Gran & Djeeta": {
+  "effect": "[fanfare] Discard a Granblue card: Draw 2 cards. When this becomes uncapped, [cost03]: Select an enemy follower on the field. Deal 4 damage to it and 2 damage to its leader, and, put a Gold Brick token into your EX area."
+ },
+ "Grand Summoning": {
+  "effect": "Search your deck for a follower that costs 3 or less and a follower that costs 5 or less and summon them. If your leader is [runecraft], also search your deck for a follower that costs 7 or less, summon it, and recover 2 play points. Shuffle your deck."
+ },
+ "Hexed Fowl of Ebon": {
+  "effect": "Rush. [fanfare] If there's an amulet on your field, deal 2 damage to each enemy leader."
+ },
+ "Holy Fowl of Ivory": {
+  "effect": "Ward. [fanfare] If there's an amulet on your field, give your leader [defense]+2."
+ },
+ "Isaac, Congenial Engineer": {
+  "effect": "[fanfare] Put a Water Quartz token into your EX area. Quick-[act] [engage]: Look at the top card of your deck. You may bury it."
+ },
+ "Katalina, Sky Guardian": {
+  "effect": "Ward. [fanfare] Search your deck for a 1-cost follower with Quick-Activate, summon it, then shuffle. Put a Water Quartz token into your EX area. Quick-[act] [cost01], discard this: Put a Water Quartz token into your EX area. Draw a card."
+ },
+ "Korwa, Ravishing Designer": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Put a Wind Quartz token into your EX area. At the start of your end phase, if followers you control have become uncapped and/or fully uncapped at least 3 times this turn, put a Fil token into your EX area."
+ },
+ "Korwa, Ravishing Designer Evolved": {
+  "effect": "On Evolve - Search your deck for a 1-cost Wind card, reveal it, add it to your hand, then shuffle. At the start of your end phase, if followers you control have become uncapped and/or fully uncapped at least 3 times this turn, put a Fil token into your EX area."
+ },
+ "Kou & You, Love and Hatred": {
+  "effect": "Rush. Assail. Strike - Reveal the top card of your deck. If you revealed a 5-cost Granblue follower, summon it. If not, add it to your hand."
+ },
+ "Lady Grey, Deathweaver": {
+  "effect": "[evolve] [cost01]: Evolve this. Drain. [fanfare] Put a Dark Quartz token into your EX area. Whenever you discard a Dark card, give this [attack]+1."
+ },
+ "Lady Grey, Deathweaver Evolved": {
+  "effect": "Drain. On Evolve - Discard a Dark card: Draw a card. Whenever you discard a Dark card, give this [attack]+1."
+ },
+ "Lancelot, Twinfang Prodigy TOKEN": {
+  "effect": "Storm. [fanfare] Put a Water Quartz token into your EX area. Draw a card. Discard a card."
+ },
+ "Light Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Light follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Lu Woh, Light Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Put a Light Quartz token into your EX area."
+ },
+ "Lu Woh, Light Personified Evolved": {
+  "effect": "On Evolve - Select a 5-cost Granblue follower in your cemetery and summon it. On Super-Evolve - Give this Aura and \"Whenever an enemy follower on the field with Storm attacks, give it 🗡️-5.\""
+ },
+ "Luminiera Omega": {
+  "effect": "[fanfare] Reveal the top card of your deck. If you revealed a Light card, increase your max play points by 1. [act] [engage], bury this: Put a Light Quartz token into your EX area. Draw a card. Activate only if there are at least three 5-cost Granblue followers on your field."
+ },
+ "Lunalu, Fangirl A": {
+  "effect": "[evolve] [cost02]: Evolve this. When this becomes uncapped, select a Granblue follower in your cemetery and add it to your hand."
+ },
+ "Lunalu, Fangirl A Evolved": {
+  "effect": "On Evolve - Select another Granblue follower on your field. Search your deck for a card of the same name, summon it, give it \"At the start of your end phase, banish this.\", then shuffle. When this becomes uncapped, select a Granblue follower in your cemetery and add it to your hand."
+ },
+ "Lycaon Evolved": {
+  "effect": "On Evolve - Discard an amulet: Select an enemy follower on the field. Deal it 5 damage and draw a card."
+ },
+ "Lyria, Azure Maiden": {
+  "effect": "Full Uncap Unlocked. [fanfare] Look at the top 3 cards of your deck. You may reveal a Granblue card from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Magitrain": {
+  "effect": ""
+ },
+ "Manamel, Super Cutest": {
+  "effect": "When this becomes uncapped, discard a Dark card: Draw a card. At the start of your end phase, select an enemy follower on the field. If you've discarded a Dark card this turn, deal 2 damage to it and 1 damage to its leader."
+ },
+ "Marduk": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Bury the top 2 cards of your deck."
+ },
+ "Mari, Meg's Bestie": {
+  "effect": "When this is discarded by the ability of a Dark card you control, put a Dark Quartz token into your EX area and draw a card. ---------- [fanfare] Put a Dark Quartz token into your EX area. If there's a Meg, Girl Next Door on your field, give your leader [defense]+2."
+ },
+ "Meg, Girl Next Door": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Discard a Dark card: Draw a card."
+ },
+ "Meg, Girl Next Door Evolved": {
+  "effect": "On Evolve - Select a Dark follower in your cemetery not named Meg, Girl Next Door that costs 2 or less and summon it."
+ },
+ "Metera, Peerless Shot": {
+  "effect": "When this becomes uncapped, select an enemy follower on the field and deal it 5 damage. At the start of your end phase, if followers you control have become uncapped and/or fully uncapped at least 3 times this turn, deal 5 damage to each enemy leader."
+ },
+ "Miho Kohinata [Summer Firsts]": {
+  "effect": "While there are at least 3 Cute followers on your field, this has Rush. [fanfare] Look at the top card of your deck. If it's a Cute card, you may reveal it and add it to your hand."
+ },
+ "Miku Maekawa [Summer Cat Rendezvous]": {
+  "effect": "Strike - Select an enemy follower on the field and deal it 2 damage. [act] [cost01], Lesson (1): Give this Storm."
+ },
+ "Mimi, Right Paw Hellhound": {
+  "effect": ""
+ },
+ "Mio Honda [Mermaid Star]": {
+  "effect": "Rush. [fanfare] Look at the top 2 cards of your deck. You may summon a Passion follower from among them. Bury the rest. [act] [cost02], Lesson (2): Look at the top 2 cards of your deck. You may summon a Passion follower from among them. Bury the rest."
+ },
+ "Mirin, Samurai Dreamer": {
+  "effect": "[evolve] [cost01]: Evolve this. At the start of your end phase, if followers you control have become uncapped and/or fully uncapped at least 3 times this turn, deal 2 damage to each enemy leader."
+ },
+ "Mirin, Samurai Dreamer Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 2 damage. If this is uncapped, deal 4 damage instead. At the start of your end phase, if followers you control have become uncapped and/or fully uncapped at least 3 times this turn, deal 2 damage to each enemy leader."
+ },
+ "Moon and Sun": {
+  "effect": "[act] [cost04], banish this card from your cemetery: Select an Amaterasu and Tsukuyomi in your cemetery and summon them. ---------- Search your deck for an Amaterasu or Tsukuyomi, summon it, then shuffle your deck."
+ },
+ "Mordred, Slumbering Lion": {
+  "effect": "While followers you control have become uncapped and/or fully uncapped at least 3 times this turn, this has Storm. [fanfare] If there are no cards named Arthur, Slumbering Dragon on your field, search your deck for an Arthur, Slumbering Dragon, summon it, then shuffle."
+ },
+ "Moriae Encomium": {
+  "effect": "[fanfare] Draw a card. [lastwords] Select an enemy follower with 3 defense or less on the field and destroy it."
+ },
+ "Mugen, Steel-Bodied Honesty": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Mugen, Steel-Bodied Honesty Evolved": {
+  "effect": "On Evolve - Select up to 2 enemy followers on the field. Destroy them and put a Light Quartz token into your EX area."
+ },
+ "Narmaya, Ephemeral Blade": {
+  "effect": "[evolve] [cost01]: Evolve this. Bane. [fanfare] Discard a Granblue card: Put a Wind Quartz or Dark Quartz token into your EX area. Draw a card."
+ },
+ "Narmaya, Ephemeral Blade Evolved": {
+  "effect": "Bane. On Evolve - Select an enemy follower on the field. Deal it 4 damage and put a Gold Brick token into your EX area."
+ },
+ "Nehan, Dispenser of Samsara": {
+  "effect": "[fanfare] Look at the top 5 cards of your deck. You may summon a 5-cost Granblue follower not named Nehan, Dispenser of Samsara from among them. Put the rest on the bottom of your deck in any order."
+ },
+ "New Year's Soul Devil": {
+  "effect": "[fanfare] The coming year will be filled with happiness. ---------- This card can't be used in official events."
+ },
+ "Niyon, Mystic Musician": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, select an enemy follower on the field and give it 🗡️-1/🛡️-1. When this becomes fully uncapped, select an enemy follower on the field and give it 🗡️-2/🛡️-2."
+ },
+ "Noa, Primal Shipwright": {
+  "effect": "Ward. [fanfare] Give this 🗡️+X/🛡️+X. X equals your max play points."
+ },
+ "Oceanus": {
+  "effect": "Whenever a follower on your field evolves, choose one of the following. (1) Select an enemy follower on the field and deal it 2 damage. (2) Give your leader [defense]+1."
+ },
+ "Only One Wish": {
+  "effect": "Reveal the top card of your deck. If you revealed a Light card, put a Light Quartz token into your EX area, increase your max play points by 1, then, if you have 10 max play points, search your deck for a Zooey, Arbiter of the Skies, reveal it, add it to your hand, then shuffle."
+ },
+ "Paradise Vanguard": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] If there are at least 5 Angel cards in your cemetery, select an enemy follower on the field and banish it."
+ },
+ "Paradise Vanguard Evolved": {
+  "effect": "On Evolve - Select an enemy follower that costs 4 or less on the field and banish it."
+ },
+ "Percival, Lord of Flames TOKEN": {
+  "effect": "[fanfare] Select an enemy follower on the field. Deal it 4 damage and put a Fire Quartz token into your EX area."
+ },
+ "Petra, Ether of the Wind": {
+  "effect": "[fanfare] Select an enemy follower on the field. It doesn't refresh during its controller's next start phase and put a Wind Quartz token into your EX area."
+ },
+ "Pholia, Retired Sovereign": {
+  "effect": "[fanfare] If there are at least 7 followers in your cemetery with Quick-Activate, summon a Bai Ze token. Quick-[act] [cost00]: The next Quick-[act] ability you play this turn costs 1 less. Activate only once per turn."
+ },
+ "Pulsefire Assault": {
+  "effect": "[quick] Select an enemy follower on the field and deal it 3 damage. If it's an evolved follower, deal 4 damage instead."
+ },
+ "Randall, Feet Fighter": {
+  "effect": "This costs X less to play. X equals the number of times followers you control have become uncapped and/or fully uncapped this turn. ---------- Storm. At the start of your end phase, return this to its owner's hand."
+ },
+ "Razia, Vengeful Cannonlancer": {
+  "effect": "[fanfare] Draw a card. You may turn a facedown evolved Earth follower in your evolve deck faceup. When this becomes uncapped, select an enemy follower on the field and deal it X damage. X equals the number of faceup evolved Earth followers in your evolve deck. If X is at least 4, deal 2 damage to the selected follower's leader."
+ },
+ "Regal Wildcat": {
+  "effect": "Storm. [fanfare] Select another follower on your field and give it [attack]+2/[defense]+2 and Storm. If your leader is [swordcraft], give to each other follower on your field instead."
+ },
+ "Riamu's Reverie": {
+  "effect": "This card costs 1 more to play for every follower on the field. ---------- Deal 7 damage to each follower on the field."
+ },
+ "Riina Tada [Eight-Beat Rocker] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Sae Kobayakawa [Pastel Pink Love] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Sandalphon, Primarch Successor": {
+  "effect": "[evolve] [cost01]: Evolve this. Ward. [fanfare] Select up to 2 enemy followers on the field. Deal 2 damage to them and each enemy leader, and, if you have 0 Super Evolution Point, evolve this and give your leader [defense]+2."
+ },
+ "Sandalphon, Primarch Successor Evolved": {
+  "effect": "Ward. On Evolve - Select up to 2 enemy followers on the field. Deal 2 damage to them and each enemy leader, and, if there are at least three 5-cost Granblue followers on your field, deal 2 more damage to the selected followers and each enemy leader."
+ },
+ "Scathacha, True Dragon": {
+  "effect": "This costs X less to play. X equals the number of times followers you control have become uncapped and/or fully uncapped this turn. ---------- [fanfare] Put a Wind Quartz token into your EX area. Draw a card."
+ },
+ "Seofon, Star Sword Sovereign": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, draw 2 cards, then put a card from your hand on the bottom of your deck. When this becomes fully uncapped, search your deck for up to 2 differently named followers that costs 2 or less, summon them, then shuffle."
+ },
+ "Seox, Heavenly Howl": {
+  "effect": "During your turn, when this is discarded by the ability of a Dark card you control, [cost03]: Summon this. --------- Full Uncap Unlocked. When this becomes uncapped, give this Storm. When this becomes fully uncapped, [cost02]: Search your deck for a Seox, Heavenly Howl, summon it, then shuffle."
+ },
+ "Shiki Ichinose [Tsubomi] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Siegfried, Dragonslayer TOKEN": {
+  "effect": "Ward. [fanfare] Select an engaged enemy follower on the field. Destroy it and put an Earth Quartz token into your EX area."
+ },
+ "Silva, Ardent Sniper": {
+  "effect": "Storm. When this uncaps, select up to 2 followers in your cemetery with Quick-[act] that cost a total of 6 or less and summon them. Quick-[act] [cost02], discard this: Select an enemy follower on the field and deal it 4 damage."
+ },
+ "Skull, Freedom Raider": {
+  "effect": "While there are at least 4 faceup evolved Earth followers in your evolve deck, this has Storm. [fanfare] You may turn a facedown evolved Earth follower in your evolve deck faceup."
+ },
+ "Sophia, Pious Pilgrim": {
+  "effect": "[evolve] [cost01]: Evolve this. Ward. [fanfare] Put a Water Quartz token into your EX area. Quick-[act] [cost03], discard this: Draw 2 cards."
+ },
+ "Sophia, Pious Pilgrim Evolved": {
+  "effect": "Ward. On Evolve - Search your deck for a follower with Quick-[act] that costs 3 or less, summon it, then shuffle."
+ },
+ "Spawn of the Abyss Evolved": {
+  "effect": "At the start of your end phase, if your leader is [abysscraft], give your leader [defense]+4, draw 2 cards, then each opponent discards 2 cards and buries 2 followers."
+ },
+ "Stone Breaker": {
+  "effect": "[quick]. Choose 1. (1) Select an enemy follower on the field and deal it 2 damage. (2) Discard a Dark card: Select an enemy follower on the field. Deal 3 damage to it and 1 damage to its leader."
+ },
+ "Summer Encounter": {
+  "effect": "[quick] Select an enemy follower on the field that costs 3 or less. Destroy it and bury the top card of your deck."
+ },
+ "Summer Sea Breeze": {
+  "effect": "Draw a card. If there's a follower on your field that costs 5 or more, recover 1 play point."
+ },
+ "Super-Evolution Point": {
+  "effect": "At the start of the game, each player gets 1 Super-Evolution Point. When paying an [evolve] cost, you may additionally use a Super-Evolution Point by turning it facedown to give the follower [attack]+1/[defense]+1 and trigger any On Super-Evolve abilities it has. Use only on turn 7 or later when going first and turn 6 or later when going second."
+ },
+ "Suttungr": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Select up to 2 enemy followers on the field and engage them. They don't refresh during their controller's next start phase."
+ },
+ "Suttungr Evolved": {
+  "effect": "Follower Strike - Give this follower [attack]+2/[defense]+2."
+ },
+ "Sweet Sentiments": {
+  "effect": "Select an enemy follower on the field. Deal it 3 damage and give [attack]+1 to each follower that costs 1 or less on your field."
+ },
+ "Taketsumi, Creator of Paradise": {
+  "effect": ""
+ },
+ "Threo, Divine Havoc": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, you may turn up to 2 facedown evolved Earth followers in your evolve deck faceup. When this becomes fully uncapped, deal 1 damage to each enemy leader and enemy follower on the field for every 2 faceup evolved Earth followers in your evolve deck."
+ },
+ "Tiamat Omega": {
+  "effect": "[fanfare] Put 2 Wind Quartz tokens into your EX area. [act] [engage], bury this: Look at the top card of your deck. If it's a Wind card, you may reveal it and add it to your hand. [act] this only if followers you control have become uncapped and/or fully uncapped at least 3 times this turn."
+ },
+ "Tien, Treacherous Trigger": {
+  "effect": "Whenever this is revealed from your hand, select an enemy follower on the field and deal it 1 damage. ---------- Full Uncap Unlocked. When this becomes uncapped, select an enemy follower on the field and deal it 4 damage. When this becomes fully uncapped, select a follower on your field that costs 3 or less and give it Storm."
+ },
+ "Tikoh, Asclepian Surgeon": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Put a Light Quartz token into your EX area. If there's a 5-cost Granblue follower on your field, give your leader [defense]+2."
+ },
+ "Tikoh, Asclepian Surgeon Evolved": {
+  "effect": "On Evolve - Put a Light Quartz token into your EX area. If there's a 5-cost Granblue follower on your field, give your leader [defense]+2."
+ },
+ "Troue, Heroic Visionary": {
+  "effect": "Ward. [fanfare] Put a Water Quartz token into your EX area. Draw a card. Quick-[act] [engage]: Put a Water Quartz token into your EX area."
+ },
+ "Tsukuyomi": {
+  "effect": "Rush. Whenever this card becomes engaged, deal 1 damage to each enemy leader. If there's an Amaterasu on your field, deal 2 damage instead."
+ },
+ "Tweyen, Dark Huntress": {
+  "effect": "When playing this, engage two 5-cost Granblue followers on your field: This costs 5 less. ---------- Full Uncap Unlocked. When this becomes uncapped, draw 2 cards, then discard a card. When this becomes fully uncapped, give this Storm."
+ },
+ "Valkyrie of Chaos": {
+  "effect": "[evolve] [cost01]: Evolve this follower. Rush."
+ },
+ "Valkyrie of Chaos Evolved": {
+  "effect": "Ward."
+ },
+ "Valkyrie of Order": {
+  "effect": "[fanfare] [costX]: Give this follower [attack]+X/[defense]+X, where X equals a number of your choice."
+ },
+ "Vane, Indomitable Knight TOKEN": {
+  "effect": "[fanfare] Put a Wind Quartz token into your EX area. Give your leader [defense]+3."
+ },
+ "Vaseraga, Shadowed Scythe": {
+  "effect": "When this is discarded by the ability of a Dark card you control, [cost01]: Select an enemy follower on the field and deal it 3 damage. ---------- [fanfare] Select an enemy follower on the field and destroy it. When this becomes uncapped, give this \"[lastwords] Put this onto its owner's field.\""
+ },
+ "Vira, Knight Fanatic": {
+  "effect": "[evolve] [cost01]: Evolve this. Ward. While you have at least 7 max play points, if this would take damage, it takes that much -1 instead. [fanfare] Put a Light Quartz token into your EX area."
+ },
+ "Vira, Knight Fanatic Evolved": {
+  "effect": "Ward. While you have at least 7 max play points, if this would take damage, it takes that much -1 instead. On Evolve - Select an enemy follower on the field. Reveal the top 3 cards of your deck, deal damage equal to the number of Light cards revealed this way to the selected follower, add 1 of the revealed cards to your hand, and, put the rest on the bottom of your deck in any order."
+ },
+ "Vyrn, Li'l Red Dragon": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] If there's a Gran & Djeeta on your field, evolve this."
+ },
+ "Vyrn, Li'l Red Dragon Evolved": {
+  "effect": "On Evolve - Put a Gold Brick token into your EX area."
+ },
+ "Walder, Forest Ranger": {
+  "effect": "While there are at least 4 faceup evolved Earth followers in your evolve deck, this has Rush and \"Strike - Put an Earth Quartz token into your EX area.\" [fanfare] Put an Earth Quartz token into your EX area. You may turn a facedown evolved Earth follower in your evolve deck faceup."
+ },
+ "Wamdus, Water Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Look at the top 3 cards of your deck. You may reveal up to 2 spells with Quick and/or followers with Quick-[act] from among them and add them to your hand. Bury the rest. Quick-[act] [cost01], discard this: Select an enemy follower on the field and deal it 2 damage."
+ },
+ "Wamdus, Water Personified Evolved": {
+  "effect": "On Super-Evolve - Give this \"Any spell with Quick, follower with Quick-Activate, or Quick-[act] ability you play costs 1 less.\" At the start of your end phase, recover 3 play points."
+ },
+ "Water Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Water follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Wilnas, Flame Personified": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Look at the top card of your deck. If it's a Fire card, you may reveal it and add it to your hand."
+ },
+ "Wilnas, Flame Personified Evolved": {
+  "effect": "On Evolve - Reveal X Fire cards from your hand: Select up to 2 enemy followers on the field and deal X damage divided between them. On Super-Evolve - Reveal X Fire cards from your hand: Select an enemy follower on the field. Deal X damage to it and its leader."
+ },
+ "Wind Quartz TOKEN": {
+  "effect": "[act] [cost00]: Select a Wind follower on your field and uncap it. If it has Full Uncap Unlocked and is uncapped, fully uncap it instead. (Put this from your EX area underneath the selected follower. Uncapped followers get [attack]+1. Fully uncapped followers get [attack]+1/[defense]+1)"
+ },
+ "Wolfling's Struggle": {
+  "effect": ""
+ },
+ "Yoshino Yorita [Warrior's Path] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Yuel & Societte, Dancing Duo": {
+  "effect": "[fanfare] Reveal 3 Fire cards from your hand: Select an enemy follower on the field. Deal 3 to it and its leader. Quick-[act] [cost01], discard this: Select an enemy follower on the field and deal it 4 damage. Activate only if another Quick-[act] you control has executed this turn."
+ },
+ "Yukimi Sajo [Hands and Days Together] TOKEN": {
+  "effect": "Give your leader [defense]+1. Draw a card."
+ },
+ "Zeta, Crimson Lancer": {
+  "effect": "Storm. Full Uncap Unlocked. When this becomes uncapped, give this \"Strike - Select an enemy follower on the field and deal it 5 damage.\" When this becomes fully uncapped, give this \"Strike - Deal 2 damage to each enemy follower on the field.\""
+ },
+ "Zooey, Arbiter of the Skies": {
+  "effect": "Full Uncap Unlocked. When this becomes uncapped, select an enemy follower on the field and deal it 5 damage. Increase your max play points by 1. When this becomes fully uncapped, [cost01]: Give each other 5-cost Granblue follower on your field [attack]+2/[defense]+2."
+ }
+}

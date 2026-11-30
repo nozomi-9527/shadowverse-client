@@ -803,19 +803,19 @@ export default function Deck({
           onMouseLeave={() => handlePopoverClose()}
         >
           <div onMouseLeave={() => handlePopoverClose()}>
-            <MenuItem onClick={() => handleDraw()}>Draw</MenuItem>
-            <MenuItem onClick={() => handleMill()}>Mill</MenuItem>
-            <MenuItem onClick={() => handleBanishFromTop()}>Banish</MenuItem>
+            <MenuItem onClick={() => handleDraw()}>抽卡</MenuItem>
+            <MenuItem onClick={() => handleMill()}>置入墓场</MenuItem>
+            <MenuItem onClick={() => handleBanishFromTop()}>消失</MenuItem>
             <MenuItem onClick={() => handleCardToEx()} disabled={exAreaFull}>
-              Card to EX
+              卡牌放入EX区域
             </MenuItem>
-            <MenuItem onClick={() => handleShuffle()}>Shuffle Deck</MenuItem>
-            <MenuItem onClick={() => handleViewDeck()}>View Deck</MenuItem>
-            <MenuItem onClick={() => handleRevealDeck()}>Look At Top</MenuItem>
-            <MenuItem onClick={() => handleDrawFour()}>Draw Four</MenuItem>
-            <MenuItem onClick={() => handleMulligan()}>Mulligan Four</MenuItem>
+            <MenuItem onClick={() => handleShuffle()}>洗牌</MenuItem>
+            <MenuItem onClick={() => handleViewDeck()}>查看牌堆</MenuItem>
+            <MenuItem onClick={() => handleRevealDeck()}>查看牌堆顶</MenuItem>
+            <MenuItem onClick={() => handleDrawFour()}>抽四张卡</MenuItem>
+            <MenuItem onClick={() => handleMulligan()}>换四张起手</MenuItem>
             <MenuItem onClick={() => handleShuffleHand()}>
-              Shuffle Hand
+              洗手牌
             </MenuItem>
             {/* <MenuItem onClick={(event) => handleReset(event)}>Reset</MenuItem> */}
           </div>
@@ -844,31 +844,31 @@ export default function Deck({
           horizontal: "left",
         }}
       >
-        {multi && <MenuItem disabled>{selected.size} cards selected</MenuItem>}
+        {multi && <MenuItem disabled>已选择 {selected.size} 张卡</MenuItem>}
         {!reveal && (
-          <MenuItem onClick={() => handleAddFromDeckToHand()}>Hand</MenuItem>
+          <MenuItem onClick={() => handleAddFromDeckToHand()}>手牌</MenuItem>
         )}
         {!reveal && !multi && primaryType(name) !== "Spell" && (
           <MenuItem onClick={() => handleCardToFieldFromDeck()}>
-            Field
+            场上
           </MenuItem>
         )}
         {!reveal && selectedAreSpells && (
-          <MenuItem onClick={() => handleCardToPlayedFromDeck()}>Play</MenuItem>
+          <MenuItem onClick={() => handleCardToPlayedFromDeck()}>打出</MenuItem>
         )}
         {reveal && (
-          <MenuItem onClick={() => handleToHandFromRevealed()}>Hand</MenuItem>
+          <MenuItem onClick={() => handleToHandFromRevealed()}>手牌</MenuItem>
         )}
         {reveal && (
-          <MenuItem onClick={() => handleToTopOfDeck()}>Top of Deck</MenuItem>
+          <MenuItem onClick={() => handleToTopOfDeck()}>牌堆顶</MenuItem>
         )}
         {reveal && (
-          <MenuItem onClick={() => handleToBotOfDeck()}>Bot of Deck</MenuItem>
+          <MenuItem onClick={() => handleToBotOfDeck()}>牌堆底</MenuItem>
         )}
-        <MenuItem onClick={() => handleToBanish()}>Banish</MenuItem>
+        <MenuItem onClick={() => handleToBanish()}>消失</MenuItem>
         {!reveal && (
           <MenuItem onClick={() => handleAddFromDeckToHandWithoutRevealing()}>
-            Hand (No Reveal)
+            手牌（不展示）
           </MenuItem>
         )}
       </Menu>
@@ -881,7 +881,7 @@ export default function Deck({
         PaperProps={{ style: { maxHeight: 420 } }}
       >
         <MenuItem selected={traits.length === 0} onClick={() => handleTraitSelect(null)}>
-          All Traits
+          全部特性
         </MenuItem>
         {availableTraits.map((trait) => (
           <MenuItem
@@ -919,7 +919,7 @@ export default function Deck({
           {reveal && (
             <Button
               onClick={handleToggleLookSide}
-              aria-label={lookBottom ? "Look at top of deck" : "Look at bottom of deck"}
+              aria-label={lookBottom ? "查看牌堆顶" : "查看牌堆底"}
               sx={{
                 ...ghostButtonSx,
                 position: "absolute",
@@ -929,7 +929,7 @@ export default function Deck({
                 padding: "3px 12px",
               }}
             >
-              {lookBottom ? "Top" : "Bottom"}
+              {lookBottom ? "顶" : "底"}
             </Button>
           )}
           <div
@@ -941,27 +941,27 @@ export default function Deck({
             <span style={deckModalTitle}>
               {reveal
                 ? lookBottom
-                  ? "LOOK AT BOTTOM"
-                  : "LOOK AT TOP"
-                : "VIEW DECK"}
+                  ? "查看牌堆底"
+                  : "查看牌堆顶"
+                : "查看牌堆"}
             </span>
             <Button
               onClick={(e) => setTraitMenuAnchor(e.currentTarget)}
               sx={traitButtonSx}
-              title={traits[0] || "All Traits"}
+              title={traits[0] || "全部特性"}
             >
-              {traits[0] ? `Trait: ${traits[0]}` : "Trait: All"}
+              {traits[0] ? `特性：${traits[0]}` : "特性：全部"}
             </Button>
             {!reveal && (
               <>
                 <span style={deckModalCount}>
-                  {activeTypeCounts.Follower} FOLLOWERS
+                  {activeTypeCounts.Follower} 从者
                 </span>
                 <span style={deckModalCount}>
-                  {activeTypeCounts.Spell} SPELLS
+                  {activeTypeCounts.Spell} 法术
                 </span>
                 <span style={deckModalCount}>
-                  {activeTypeCounts.Amulet} AMULETS
+                  {activeTypeCounts.Amulet} 护符
                 </span>
               </>
             )}
@@ -970,7 +970,7 @@ export default function Deck({
                 <Button
                   onClick={() => handleStepCount(-1)}
                   sx={{ ...ghostButtonSx, minWidth: 34, padding: "4px 0" }}
-                  aria-label="Decrease cards"
+                  aria-label="减少卡牌数量"
                 >
                   −
                 </Button>
@@ -996,12 +996,12 @@ export default function Deck({
                   onKeyDown={(event) => {
                     if (event.key === "Enter") handleSubmit();
                   }}
-                  placeholder="# of Cards"
+                  placeholder="卡牌数量"
                 />
                 <Button
                   onClick={() => handleStepCount(1)}
                   sx={{ ...primaryButtonSx, minWidth: 34, padding: "4px 0" }}
-                  aria-label="Increase cards"
+                  aria-label="增加卡牌数量"
                 >
                   +
                 </Button>
@@ -1013,13 +1013,13 @@ export default function Deck({
                           onClick={() => handleAllToDeckEdge(lookBottom)}
                           sx={ghostButtonSx}
                         >
-                          {lookBottom ? "Top Deck All" : "Bot Deck All"}
+                          {lookBottom ? "全部移到牌堆顶" : "全部移到牌堆底"}
                         </Button>
                         <Button onClick={handleCemeteryAll} sx={ghostButtonSx}>
-                          Cemetery All
+                          全部墓地
                         </Button>
                         <Button onClick={handleBanishAll} sx={ghostButtonSx}>
-                          Banish All
+                          全部消失
                         </Button>
                       </>
                     )}
@@ -1027,7 +1027,7 @@ export default function Deck({
                       onClick={handleRevealAll}
                       sx={revealAllActive ? ghostButtonSx : primaryButtonSx}
                     >
-                      {revealAllActive ? "Hide All" : "Reveal All"}
+                      {revealAllActive ? "全部隐藏" : "全部展示"}
                     </Button>
                   </>
                 )}

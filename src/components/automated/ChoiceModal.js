@@ -380,7 +380,7 @@ export default function ChoiceModal({ setHovering }) {
           pr: 1,
         }}
       >
-        Game Choice Required
+        需要做出选择
         <HideUiButton sx={{ backgroundColor: "transparent", color: "inherit" }} />
       </DialogTitle>
 
@@ -404,7 +404,7 @@ export default function ChoiceModal({ setHovering }) {
 
             <Typography sx={{ mb: 2 }}>
 
-              Keep your opening hand or redraw 4 cards? (One time only)
+              保留起手手牌还是重抽4张？（仅限一次）
 
             </Typography>
 
@@ -438,19 +438,19 @@ export default function ChoiceModal({ setHovering }) {
 
         {pending.type === "selectTrigger" && (
 
-          <Typography>Select which ability resolves first:</Typography>
+          <Typography>选择先结算哪个能力：</Typography>
 
         )}
 
         {pending.type === "selectTarget" && (
 
-          <Typography sx={{ mb: 1 }}>Select a target:</Typography>
+          <Typography sx={{ mb: 1 }}>选择一个目标：</Typography>
 
         )}
 
         {(pending.type === "selectZoneCard" || pending.type === "selectDeckCard") && (
 
-          <Typography sx={{ mb: 1 }}>Choose a card:</Typography>
+          <Typography sx={{ mb: 1 }}>选择一张卡：</Typography>
 
         )}
 
@@ -458,7 +458,7 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Choose a matching card to add to your {pending.to}.
+            选择一张匹配的卡，加入你的 {pending.to}。
 
           </Typography>
 
@@ -468,16 +468,17 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Select {pending.count} card{pending.count === 1 ? "" : "s"} to{" "}
+            选择 {pending.count} 张卡以
 
             {pending.action === "banish"
-              ? "banish"
+              ? "消失"
               : pending.action === "bury"
-                ? "bury"
-                : "discard"}{" "}
-            ({selectedDiscardIds.length}/
+                ? "埋入"
+                : "弃置"}
 
-            {pending.count}).
+            （{selectedDiscardIds.length}/
+
+            {pending.count}）。
 
           </Typography>
 
@@ -489,9 +490,9 @@ export default function ChoiceModal({ setHovering }) {
 
             <Typography sx={{ mb: 1 }}>
 
-              Select {pending.count} card{pending.count === 1 ? "" : "s"} to discard (
+              选择 {pending.count} 张卡弃置（
 
-              {selectedDiscardIds.length}/{pending.count}).
+              {selectedDiscardIds.length}/{pending.count}）。
 
             </Typography>
 
@@ -535,11 +536,11 @@ export default function ChoiceModal({ setHovering }) {
 
             <Typography sx={{ mb: 1 }}>
 
-              Discard any number of cards from your hand, then draw that many plus{" "}
+              弃置手中任意数量的卡牌，然后抽相同数量外加{" "}
 
-              {pending.drawBonus}. ({selectedDiscardIds.length} selected → draw{" "}
+              {pending.drawBonus} 张。（已选 {selectedDiscardIds.length} 张 → 抽{" "}
 
-              {selectedDiscardIds.length + pending.drawBonus})
+              {selectedDiscardIds.length + pending.drawBonus} 张）
 
             </Typography>
 
@@ -581,7 +582,7 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Engage Ward followers (optional). Engaged followers are placed horizontally.
+            横置具有守卫的从者（可选）。被横置的从者会以横向放置。
 
           </Typography>
 
@@ -591,9 +592,9 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Engage followers with total cost {selectedEngageCost}/{pending.minTotalCost} or more.
+            横置总费用为 {selectedEngageCost}/{pending.minTotalCost} 或以上的从者。
 
-            Engaged followers are placed horizontally.
+            被横置的从者会以横向放置。
 
           </Typography>
 
@@ -601,7 +602,7 @@ export default function ChoiceModal({ setHovering }) {
 
         {pending.type === "choose" && (
 
-          <Typography>Choose an option:</Typography>
+          <Typography>选择一个选项：</Typography>
 
         )}
 
@@ -609,9 +610,9 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography>
 
-            Choose up to {pending.max} option{pending.max === 1 ? "" : "s"} (
+            最多选择 {pending.max} 个选项（
 
-            {selectedDiscardIds.length}/{pending.max}). Click options in the order they should resolve.
+            {selectedDiscardIds.length}/{pending.max}）。按希望结算的顺序点击选项。
 
           </Typography>
 
@@ -619,13 +620,13 @@ export default function ChoiceModal({ setHovering }) {
 
         {pending.type === "putHandOnDeck" && pending.phase === "selectCard" && (
 
-          <Typography sx={{ mb: 1 }}>Choose a card to put on your deck:</Typography>
+          <Typography sx={{ mb: 1 }}>选择一张放到牌堆上的卡：</Typography>
 
         )}
 
         {pending.type === "putHandOnDeck" && pending.phase === "selectPosition" && (
 
-          <Typography sx={{ mb: 1 }}>Put the selected card on the top or bottom of your deck:</Typography>
+          <Typography sx={{ mb: 1 }}>将选中的卡放到牌堆顶或牌堆底：</Typography>
 
         )}
 
@@ -633,11 +634,11 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Select up to {pending.count} Departed follower(s) to summon (total cost{" "}
+            最多选择 {pending.count} 名已离场的从者进行召唤（总费用{" "}
 
-            {selectedCemeterySummonCost}/{pending.maxTotalCost} or less;{" "}
+            {selectedCemeterySummonCost}/{pending.maxTotalCost} 或以下；{" "}
 
-            {selectedDiscardIds.length}/{pending.count} selected).
+            已选 {selectedDiscardIds.length}/{pending.count}）。
 
           </Typography>
 
@@ -647,9 +648,9 @@ export default function ChoiceModal({ setHovering }) {
 
           <Typography sx={{ mb: 1 }}>
 
-            Select Machina followers to summon (total cost {selectedDeckSummonCost}/
+            选择要召唤的 Machina 从者（总费用 {selectedDeckSummonCost}/
 
-            {pending.maxTotalCost} or less). Unselected cards go to the bottom of your deck.
+            {pending.maxTotalCost} 或以下）。未选中的卡将放到牌堆底。
 
           </Typography>
 
@@ -725,7 +726,7 @@ export default function ChoiceModal({ setHovering }) {
 
                 <Typography variant="subtitle2" sx={{ mt: 1, mb: 0.5 }}>
 
-                  Eligible cards
+                  可选卡牌
 
                 </Typography>
 
@@ -767,7 +768,7 @@ export default function ChoiceModal({ setHovering }) {
 
                 <Typography variant="subtitle2" sx={{ mt: 2, mb: 0.5, color: "text.secondary" }}>
 
-                  Other cards (cannot choose)
+                  其他卡牌（无法选择）
 
                 </Typography>
 
@@ -956,7 +957,7 @@ export default function ChoiceModal({ setHovering }) {
 
             <Typography variant="subtitle2" sx={{ mt: 2, mb: 0.5, color: "text.secondary" }}>
 
-              Other cards (cannot summon)
+              其他卡牌（无法召唤）
 
             </Typography>
 
@@ -997,7 +998,7 @@ export default function ChoiceModal({ setHovering }) {
 
             <Typography variant="subtitle2" sx={{ mt: 2, mb: 0.5, color: "text.secondary" }}>
 
-              Other cards (cannot summon)
+              其他卡牌（无法召唤）
 
             </Typography>
 
@@ -1045,7 +1046,7 @@ export default function ChoiceModal({ setHovering }) {
 
                 cardNo={c.cardNo}
 
-                label={`Engage ${c.label}`}
+                label={`横置 ${c.label}`}
 
                 selected={selectedDiscardIds.includes(c.instanceId)}
 
@@ -1093,11 +1094,11 @@ export default function ChoiceModal({ setHovering }) {
 
           <>
 
-            <Button onClick={() => handleMulligan(false)}>Keep</Button>
+            <Button onClick={() => handleMulligan(false)}>保留</Button>
 
             <Button onClick={() => handleMulligan(true)} variant="contained">
 
-              Redraw
+              重抽
 
             </Button>
 
@@ -1119,7 +1120,7 @@ export default function ChoiceModal({ setHovering }) {
 
           >
 
-            Discard selected
+            弃置所选卡牌
 
           </Button>
 
@@ -1129,9 +1130,9 @@ export default function ChoiceModal({ setHovering }) {
 
           <Button variant="contained" color="error" onClick={confirmDiscard}>
 
-            Confirm discard ({selectedDiscardIds.length} → draw{" "}
+            确认弃置（{selectedDiscardIds.length} → 抽{" "}
 
-            {selectedDiscardIds.length + pending.drawBonus})
+            {selectedDiscardIds.length + pending.drawBonus} 张）
 
           </Button>
 
@@ -1159,7 +1160,7 @@ export default function ChoiceModal({ setHovering }) {
 
           >
 
-            Confirm
+            确认
 
           </Button>
 
@@ -1201,7 +1202,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Skip
+              跳过
 
             </Button>
 
@@ -1217,7 +1218,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Skip
+              跳过
 
             </Button>
 
@@ -1241,7 +1242,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Engage selected
+              横置所选
 
             </Button>
 
@@ -1271,7 +1272,7 @@ export default function ChoiceModal({ setHovering }) {
 
           >
 
-            Engage selected ({selectedEngageCost} PP)
+            横置所选（{selectedEngageCost} PP）
 
           </Button>
 
@@ -1325,7 +1326,7 @@ export default function ChoiceModal({ setHovering }) {
 
           >
 
-            Confirm choices
+            确认选择
 
           </Button>
 
@@ -1353,7 +1354,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Summon selected
+              召唤所选
 
             </Button>
 
@@ -1363,7 +1364,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Skip
+              跳过
 
             </Button>
 
@@ -1393,7 +1394,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Summon selected
+              召唤所选
 
             </Button>
 
@@ -1403,7 +1404,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Summon none
+              不召唤
 
             </Button>
 
@@ -1421,7 +1422,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Top of deck
+              牌堆顶
 
             </Button>
 
@@ -1431,7 +1432,7 @@ export default function ChoiceModal({ setHovering }) {
 
             >
 
-              Bottom of deck
+              牌堆底
 
             </Button>
 

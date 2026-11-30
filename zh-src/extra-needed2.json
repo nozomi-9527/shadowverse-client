@@ -1,0 +1,683 @@
+{
+ "Adelle, Jealous Dragon TOKEN": {
+  "effect": "Whenever an Ian, Dragon Buster is put from your field into the cemetery, deal 5 damage to each enemy leader."
+ },
+ "Aftershock TOKEN": {
+  "effect": "Whenever a Draconic Duelist follower is put onto your field, place a lightning counter on this card. [act] [engage]: Select a [dragoncraft] follower on your field and give it [attack]+2. Activate only if this card has at least 5 lightning counters. [act] [engage]: Select an enemy follower on the field. Destroy it and deal 3 damage to its leader. Activate only if this card has at least 10 lightning counters."
+ },
+ "Amerro, Spear Knight Evolved": {
+  "effect": "On Evolve: Select a Heroic card in your cemetery and play it for 0 play points. Strike: If there is another Heroic follower on your field, give this follower [attack]+1/[defense]+1."
+ },
+ "Angelic Prism Priestess": {
+  "effect": "[evolve][cost01]: Evolve this. [fanfare] Look at the top 3 cards of your deck. You may reveal an amulet from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Angelic Prism Priestess Evolved": {
+  "effect": "On Evolve - You may summon an amulet that costs 2 or less from your hand."
+ },
+ "Anne, Mysterian Prodigy": {
+  "effect": "[fanfare] Choose one of the following. If there are at least 10 Academic cards in your cemetery, choose up to 2 instead. (1) Search your deck for an Anne's Sorcery, put it into your EX area, then shuffle your deck. The next Anne's Sorcery you play this turn costs 5 less. (2) Search your deck for a Grea, Mysterian Dragoness, summon it, then shuffle your deck."
+ },
+ "Antelope Pelt Warrior": {
+  "effect": "At the start of your main phase, deal 1 damage to your leader."
+ },
+ "Apollo, Heaven's Envoy": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Deal 1 damage to each enemy leader and enemy follower on the field."
+ },
+ "Apollo, Heaven's Envoy Evolved": {
+  "effect": "On Evolve - Deal 1 damage to each enemy leader and enemy follower on the field."
+ },
+ "Aquascale Stalwart": {
+  "effect": "Ward. [fanfare] If Overflow is active for you, look at the top 5 cards of your deck. You may reveal a [dragoncraft] follower that costs 5 or more from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Aragavy, Eternal Hunter": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Give your leader [defense]-2: Draw a card."
+ },
+ "Aragavy, Eternal Hunter Evolved": {
+  "effect": "On Evolve - Select up to 3 enemy followers on the field and deal 5 damage divided between them. If your leader's defense is 10 or less, deal 10 damage divided between them instead. On Super-Evolve - Give this Storm."
+ },
+ "Archangel Reina Evolved": {
+  "effect": "Ward. On Evolve: Recover X play points. X equals the number of faceup followers in your evolve deck. Turn them facedown."
+ },
+ "Arcus, Spirited Manager": {
+  "effect": "This follower can't attack enemies. At the start of your main phase, Necrocharge (10) - Summon a Ghost token. [act] Bury another follower: Choose one of the following. Activate only once per turn. (1) Draw a card. (2) Summon 2 Ghost tokens. (3) Bury the top 2 cards of your deck."
+ },
+ "Aryll, Moonstruck Vampire": {
+  "effect": "[fanfare] Summon 2 Forest Bat tokens. [act] [engage]: Select a Vampire token follower on your field and give it [attack]+1/[defense]+1, Rush, and Drain."
+ },
+ "Azazel Evolved": {
+  "effect": "Bane. On Evolve: Change each enemy leader's [defense] to 10."
+ },
+ "Badb Catha Evolved": {
+  "effect": "On Evolve - Choose one of the following. (1) Engage each enemy follower on the field. (2) Deal 2 damage to each enemy leader. (3) Put the top card of your deck into your EX area."
+ },
+ "Bahamut Evolved": {
+  "effect": "On Evolve: Destroy each amulet on the field. If there are at least 2 enemy followers on the field, this follower can't attack enemy leaders."
+ },
+ "Bazooka Goblins": {
+  "effect": "[evolve] [cost02]: Evolve this follower. [fanfare] Select an enemy card that costs 2 or less on the field and destroy it."
+ },
+ "Bazooka Goblins Evolved": {
+  "effect": "On Evolve - Select an enemy card that costs 2 or less on the field and destroy it."
+ },
+ "Bear Pelt Warrior": {
+  "effect": "Rush. Strike - Deal 1 damage to each leader. [lastwords] Give your leader [defense]+4."
+ },
+ "Beastcall Aria": {
+  "effect": "[fanfare] Summon a Holy Falcon token. [act][cost02], [engage], put this card into its owner's cemetery: Summon a Holy Tiger token."
+ },
+ "Beastfaced Mage": {
+  "effect": "[act] [engage], Earth Rite: Select an enemy follower on the field and deal it 2 damage. [lastwords] Summon a Magic Sediment token."
+ },
+ "Bergent, Onion Patchmaster": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Look at the top 5 cards of your deck. You may summon up to 2 cards named Onion Patch from among them. Put the rest on the bottom of your deck in any order."
+ },
+ "Bergent, Onion Patchmaster Evolved": {
+  "effect": "While this card is on your field, if an Onion Patch on your field would deal damage, it deals that much plus 1 instead. [act] [cost01], [engage]: Search your deck for up to 2 cards named Onion Patch, summon them, then shuffle your deck."
+ },
+ "Berserker's Pelt": {
+  "effect": "Once on each of your turns, when your leader loses defense, select a follower on your field and give it [attack]+1/[defense]+1. [act] [engage], bury this card: Give your leader [defense]+2. Activate only if your leader's defense is 10 or less."
+ },
+ "Beryl, Nightmare Incarnate": {
+  "effect": "[fanfare] Deal 3 damage to your leader. Strike - Give your leader [defense]+5."
+ },
+ "Biofabrication": {
+  "effect": "Select a faceup evolved follower in your evolve deck. Turn it facedown and draw a card."
+ },
+ "Blood Moon": {
+  "effect": "[fanfare] Search your deck for a Beast follower, reveal it, add it to your hand, then shuffle your deck. [act] [engage], bury this card: Deal 1 damage to each leader."
+ },
+ "Boost Kicker": {
+  "effect": "[fanfare] [costX]: Deal X damage to each enemy follower on the field. X equals a number of your choice. At the start of your end phase, recover 1 play point."
+ },
+ "Burnite, Anathema of Flame": {
+  "effect": "This costs 2 less to play if there are at least 4 [dragoncraft] cards in your cemetery that cost 7 or more. ---------- [evolve] [cost01]: Evolve this. [fanfare] Discard a card: Select an enemy follower on the field. Deal it damage equal to the discarded card's cost and draw a card."
+ },
+ "Burnite, Anathema of Flame Evolved": {
+  "effect": "On Evolve - Discard a card: Select an enemy follower on the field. Deal it damage equal to the discarded card's cost and draw a card. On Super-Evolve - Give your leader [defense]+5. At the start of your end phase, if there are at least 7 [dragoncraft] cards in your cemetery that cost 7 or more, deal 7 damage to each enemy leader."
+ },
+ "Castle in the Sky": {
+  "effect": "[fanfare] Search your deck for a follower with Storm, reveal it, and add it to your hand. [act][engage], put this card into its owner's cemetery: Select a follower with Storm on your field and give it [attack]+1. [act][cost10], [engage], put this card into its owner's cemetery: You may put any number of followers with Storm from your hand onto your field. Give them [attack]+2/[defense]+2."
+ },
+ "Ceryneian Hind": {
+  "effect": "[evolve] [cost01]: Evolve this follower into a Ceryneian Lighthind or Ceryneian Darkhind. [fanfare] Look at the top 5 cards of your deck. You may reveal an amulet from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Ceryneian Lighthind Evolved": {
+  "effect": "Ward. On Evolve - Bury an amulet: Give your leader [defense]+4."
+ },
+ "Chaht, Ringside Announcer": {
+  "effect": "This card costs 3 less to play if there's a Colosseum on High on your field. ---------- [evolve] [cost01]: Evolve this follower."
+ },
+ "Chaht, Ringside Announcer Evolved": {
+  "effect": "On Evolve - Search your deck for an Arena card, reveal it, add it to your hand, then shuffle your deck."
+ },
+ "Charming Gentlemouse": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] [cost02]: Search your deck for a Charming Gentlemouse, summon it, then shuffle your deck."
+ },
+ "Charming Gentlemouse Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it damage equal to 2 times the number of cards named Charming Gentlemouse on your field."
+ },
+ "Colosseum on High": {
+  "effect": "[fanfare] Each player looks at the top 3 cards of their deck. They may summon a follower from among them. They bury the rest. While this card is on the field, if a follower on the field can attack a follower, it can't attack leaders."
+ },
+ "Cougar Pelt Warrior": {
+  "effect": "[evolve] [cost01]: Evolve this follower."
+ },
+ "Crimson Meteor Storm": {
+  "effect": "Spellchain (10) - This card costs 2 less to play. ---------- Deal 6 damage to each enemy follower on the field. Deal 3 damage to each enemy leader."
+ },
+ "Croce": {
+  "effect": "[Union Burst][fanfare] Place X battery counters on this. X equals your max play points. ---------- This can't have more than 7 battery counters. [act] [costX], [engage], remove X battery counters from this: Search your deck for a Geo Theogonia follower not named Croce that costs X or less, summon it, then shuffle."
+ },
+ "Curse Crafter Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 2 damage. If there are at least 7 spells and Onmyoji cards in your cemetery, deal 4 damage instead. [act] Bury a Shikigami follower: Select an enemy follower on the field and deal it 4 damage. For the rest of this turn, this card's [act] abilities can't be activated."
+ },
+ "Dance of Death": {
+  "effect": "Select an enemy follower on the field. Deal 5 damage to it and 2 damage to its leader."
+ },
+ "Darkhaven Grace": {
+  "effect": "[fanfare] Select an enemy follower on the field and destroy it. [act] [engage], bury this: Deal 2 damage to each enemy leader. Draw a card. Activate only if a follower on your field evolved this turn."
+ },
+ "Demoncaller": {
+  "effect": "[evolve] [cost01]: Evolve this follower. Whenever a Shikigami follower is put onto your field, give it [attack]+1 and Rush."
+ },
+ "Demoncaller Evolved": {
+  "effect": "On Evolve - Summon a Paper Shikigami token. Whenever a Shikigami follower is put onto your field, give it [attack]+1 and Rush."
+ },
+ "Demonic Hedonist": {
+  "effect": "[evolve][cost01]: Evolve this follower. At the start of your end phase, if Sanguine is active for you, draw a card, then discard a card."
+ },
+ "Demonic Procession": {
+  "effect": "Look at the top 5 cards of your deck. You may reveal a Yokai follower from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Demonic Simulacrum": {
+  "effect": "[fanfare] Deal 3 damage to your leader. Discard a random card."
+ },
+ "Diurnal Slumber TOKEN": {
+  "effect": "Select up to 3 Togh Keyoh cards in your cemetery with different names that cost 2 or less and add them to your hand."
+ },
+ "Dragon Chef": {
+  "effect": "[fanfare] Give your leader [defense]+2. If there's an amulet on your field, give [defense]+4 instead."
+ },
+ "Dragon's Handspur": {
+  "effect": "Select an enemy follower on the field. Deal it 2 damage and draw a card."
+ },
+ "Dragonblader": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Each player puts a Dragon token into their EX area."
+ },
+ "Dragonclad Blademaster": {
+  "effect": "[act] [engage]: Select an enemy follower on the field and deal it 3 damage. Activate only if there are at least 3 Draconic Duelist cards on your field."
+ },
+ "Dragonplate Warrior": {
+  "effect": "[fanfare] If Overflow is active for you, recover 2 play points. During your turn, whenever you play a [dragoncraft] spell, deal 2 damage to each enemy follower on the field."
+ },
+ "Dragoon Scyther": {
+  "effect": "Bane. While there's another Draconic Duelist card on your field, this follower has Storm."
+ },
+ "Edelweiss, Sagelight Ward": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Edelweiss, Sagelight Ward Evolved": {
+  "effect": "On Evolve - Summon a Strikeform Golem token. Put a Guardform Golem token into your EX area. On Super-Evolve - Draw 2 cards. Whenever a Golem follower is put onto your field, add 1 to a Stack on your field."
+ },
+ "Elana's Prayer": {
+  "effect": "Once per turn, when your leader gains [defense], give each follower on your field [attack]+1/[defense]+1."
+ },
+ "Emerald Maiden": {
+  "effect": "Ward. [fanfare] Give this follower [defense]+X. X equals the number of other followers with Ward on your field."
+ },
+ "Emmylou, Witch of Wonder": {
+  "effect": "[fanfare] Choose 1. (1) Summon a Magic Sediment token. (2) Earth Rite: Select an enemy follower on the field and deal it 3 damage."
+ },
+ "Enstatued Seraph": {
+  "effect": "This card can't be destroyed by abilities. At the start of your end phase, put a prayer counter on this card. Then, if this card has at least 4 prayer counters, put it into its owner's cemetery, give your leader [defense]+10, and search your deck for up to 2 cards and put them into your EX area. Those cards cost 0 play points to play."
+ },
+ "Eyfa, Windrider": {
+  "effect": "[evolve] [cost01]: Evolve this. Storm. Intimidate."
+ },
+ "Falise, Leonardian Mage": {
+  "effect": "[fanfare] Earth Rite: Give this follower Storm. [fanfare] Spellchain (7): Deal 4 damage to each enemy follower on the field."
+ },
+ "Fan of Otohime": {
+  "effect": "[act] [engage], bury this: Summon a Megalorca token. [act] [cost01], [engage], bury this: Select an enemy follower on the field and deal it 4 damage. Activate only if there's a Marine follower on your field."
+ },
+ "Filene, Whitefrost Dragonewt": {
+  "effect": "[fanfare] Select an enemy follower on the field and engage it. It doesn't refresh during its controller's next start phase. [fanfare] If Overflow is active for you, search your deck for a Whitefrost Whisper, put it into your EX area, then shuffle your deck."
+ },
+ "Flamewinged Might": {
+  "effect": "Select a follower on your field and give it [attack]+2."
+ },
+ "Flashstep Quickblader": {
+  "effect": "[evolve] [cost01]: Evolve this. Storm."
+ },
+ "Flashstep Quickblader Evolved": {
+  "effect": "Storm. On Evolve - Select an enemy leader or enemy follower on the field and deal it 1 damage."
+ },
+ "Focus": {
+  "effect": "[quick] This card can't be played during your turn. ---------- If you have at least 2 play points, give your leader [defense]+1 and draw a card."
+ },
+ "Force of the Dragonewt": {
+  "effect": "[quick] Select an enemy follower on the field. Deal it 3 damage, draw a card, then discard a card."
+ },
+ "Frog Cleric": {
+  "effect": "[fanfare] Give your leader [defense]+2. [act][cost02]: Give your leader [defense]+1."
+ },
+ "Galua of Two Breaths": {
+  "effect": "[fanfare] [cost02]: Select an enemy card on the field and destroy it."
+ },
+ "Gargantuan Ghost TOKEN": {
+  "effect": "Ward. At the start of your main phase, banish this card."
+ },
+ "Garyu, Supreme Dragonkin Evolved": {
+  "effect": "On Evolve - You may summon a [dragoncraft] follower that costs 5 or less from your hand. While this card is on your field, each other [dragoncraft] follower on your field has Ward."
+ },
+ "Gift for Bloodkin": {
+  "effect": "This card costs 2 less to play if there are at least 5 Vampire cards in your cemetery. ---------- Summon 2 Forest Bat tokens. If there's a follower with \"Vania\" in its name in your cemetery, draw a card."
+ },
+ "Gingerbread House": {
+  "effect": "Stack. [fanfare] Give your leader [defense]+3."
+ },
+ "Ginsetsu, Great Fox": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Put 5 One-Tailed Fox tokens into your EX area."
+ },
+ "Gold Rush Ghost": {
+  "effect": "Storm. [fanfare] Choose 1. If this was put onto the field from the cemetery, choose up to 2 instead. (1) Summon an Arcane Personnel Carrier token. Give your leader [defense]+1. (2) Bury the top 2 cards of your deck. At the start of each opponent's end phase, bury this."
+ },
+ "Goldennote Melody": {
+  "effect": "Choose 1. If a follower on your field evolved this turn, choose up to 2 instead. (1) Give your leader [defense]+3. (2) Draw 2 cards."
+ },
+ "Golem's Rampage": {
+  "effect": "Bury a Golem follower: Deal 3 damage to each enemy leader and enemy follower on the field."
+ },
+ "Gourmet Emperor Khaiza": {
+  "effect": "[fanfare] Select an enemy follower that costs 2 play points or less on the field. Destroy it and give its leader [defense]+3."
+ },
+ "Gravity Grappler": {
+  "effect": "At the start of your end phase, if you have at least 2 play points, summon a Mystic Artifact token."
+ },
+ "Grea's Ember": {
+  "effect": "[quick] Select an enemy follower on the field and deal it 2 damage. If there are at least 5 Academic cards in your cemetery, deal 3 damage instead."
+ },
+ "Heavenly Aegis Evolved": {
+  "effect": "Aura. On Evolve: For the rest of this turn and during each opponent's next turn, this follower doesn't take damage. This card can't be destroyed by abilities."
+ },
+ "Holy Counterattack": {
+  "effect": "[quick] This card can't be played during your turn. ---------- Select an engaged enemy follower on the field and deal it 2 damage. If there's a follower with Ward on your field, deal 4 damage instead."
+ },
+ "Holy Lancer": {
+  "effect": "[evolve] [cost01]: Evolve this follower. Ward. [fanfare] If there's another follower with Ward on your field, select an enemy follower on the field and deal it 3 damage."
+ },
+ "Holy Lancer Evolved": {
+  "effect": "Ward. On Evolve - Select an enemy follower on the field and deal it 4 damage."
+ },
+ "Homework Time!": {
+  "effect": "Draw a card. If there are at least 5 Academic cards in your cemetery, put a Looking Smart! token into your EX area."
+ },
+ "Hulking Giant": {
+  "effect": "[fanfare] Earth Rite: Select an enemy follower on the field and deal it 5 damage. [lastwords] Earth Rite: Deal 3 damage to each enemy leader."
+ },
+ "Hypersonic Dragonewt": {
+  "effect": "While there's another Draconic Duelist card on your field, this follower has Rush and Assail. [fanfare] [cost01]: If Overflow is active for you, search your deck for a Hypersonic Dragonewt, summon it, then shuffle your deck."
+ },
+ "Ice Dancing Dragonewt": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] If Overflow is active for you, give this follower [attack]+1 and Storm."
+ },
+ "Ice Dancing Dragonewt Evolved": {
+  "effect": "This follower ignores Ward."
+ },
+ "Ignominious Samurai": {
+  "effect": "Assail. Strike - Select an enemy follower on the field and deal it 4 damage."
+ },
+ "Ironcrown Majesty": {
+  "effect": "Choose 1. If a follower on your field evolved this turn, choose up to 2 instead. (1) Summon a Steelclad Knight, Shield Guardian, and Knight token. (2) Give each Officer token follower on your field [attack]+1/[defense]+1."
+ },
+ "Ironfist Priest": {
+  "effect": "[evolve] [cost01]: Evolve this. Ward."
+ },
+ "Ironfist Priest Evolved": {
+  "effect": "Ward. On Evolve - Deal 4 damage to each enemy leader."
+ },
+ "It's a Sweets Buffet!": {
+  "effect": "Stack. [fanfare] Give your leader [defense]+3."
+ },
+ "Jeno, Levin Axeraider": {
+  "effect": "When this is discarded, look at the top card of your deck. If it's a Levin card, you may reveal it and add it to your hand. ---------- While there are at least 5 Levin cards in your cemetery, this has Storm."
+ },
+ "Jerva of Draconic Mail": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Discard your hand. At the start of your end phase, deal 5 damage to each other follower on the field and draw a card."
+ },
+ "Jerva of Draconic Mail Evolved": {
+  "effect": "At the start of your end phase, deal 5 damage to each other follower on the field and each enemy leader and draw a card."
+ },
+ "Jeweled Priestess": {
+  "effect": "[evolve] [cost01]: Evolve this follower."
+ },
+ "Kaguya Evolved": {
+  "effect": "On Evolve: Summon an Ephemeral Moon token. Give your leader [defense]+3. Whenever an amulet is put onto your field, select an enemy follower on the field and deal it X damage. X equals the amulet's cost."
+ },
+ "Karula, Arts Master": {
+  "effect": "[evolve] [cost01]: Evolve this follower. At the start of your end phase, if you have at least 2 play points, deal 2 damage to each enemy leader. If you have at least 4, draw a card. If you have at least 6, select up to 1 enemy follower on the field and destroy it."
+ },
+ "Katakura Kojuro": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Select another Draconic Duelist follower on your field and, if Overflow is active for you, give it [attack]+1/[defense]+1."
+ },
+ "Katakura Kojuro Evolved": {
+  "effect": "On Evolve - Look at the top 4 cards of your deck. You may reveal a Draconic Duelist follower from among them and add it to your hand. Put the rest on the bottom of your deck in any order."
+ },
+ "Kiss of the Princess": {
+  "effect": "If there is a Princess follower on your field, this card costs 1 less to play. Choose one of the following. (1) Select a follower on your field and give it [attack]+1. You may put a Fable counter on it. (2) Select up to 3 [swordcraft] followers in your cemetery. Return them to your deck, shuffle it, and draw a card."
+ },
+ "Kit, Luxfang Champion": {
+  "effect": "When this is discarded, you may put it into your EX area. ---------- Rush. [fanfare] If Overflow is active for you, give this [attack]+1 and Assail."
+ },
+ "Lilanthim, Anathema of Edacity": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Select an enemy follower on the field and deal it 2 damage. [act] Earth Rite: Give this Assail."
+ },
+ "Lilanthim, Anathema of Edacity Evolved": {
+  "effect": "On Super-Evolve - Select up to 2 enemy followers on the field and destroy them. Add 2 to a Stack on your field. [act] Earth Rite: Give this Assail. [lastwords] Earth Rite: Put this onto its owner's field engaged."
+ },
+ "Lindworm": {
+  "effect": "[evolve] [cost05]: Evolve this follower into a Virtuous Lindworm or Iniquitous Lindworm. [fanfare] Recover play points equal to the number of [dragoncraft] spells in your cemetery."
+ },
+ "Little Dragon Nanny": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Little Dragon Nanny Evolved": {
+  "effect": "On Evolve - Search your deck for a Dragon's Nest, summon it, then shuffle. Once per turn, when a Dragon's Nest is put from your field into the cemetery, summon a Fire Drake Whelp token."
+ },
+ "Liu Feng, Goldennote Ward": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Liu Feng, Goldennote Ward Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 3 damage. On Super-Evolve - Increase your max play points by 1. Give your leader [defense]+2."
+ },
+ "Lyrala, Luminous Potionwright": {
+  "effect": "Ward. [fanfare] Put a Steelclad Knight and Shield Guardian token into your EX area. [act] [cost00]: Give your leader [defense]+2. Activate only if there are at least 3 Officer token followers on your field with different names, and only once per turn."
+ },
+ "Mach Knight": {
+  "effect": "[evolve][cost01]: Evolve this follower. [fanfare] If this card was put onto the field from anywhere other than your hand, give it Storm."
+ },
+ "Mach Knight Evolved": {
+  "effect": "On Evolve: Select an enemy follower on the field and deal it 2 damage. If there are at least 2 Heroic cards in your cemetery, deal 4 damage instead."
+ },
+ "Magical Knight": {
+  "effect": "[evolve][cost01]: Evolve this follower. Whenever another Chess follower is put onto your field, give it [attack]+1."
+ },
+ "Mainyu, Darkdweller": {
+  "effect": "Aura. Whenever an amulet is put onto your field, give this [attack]+1."
+ },
+ "Maisy, Red Riding Hood": {
+  "effect": "[fanfare] If there is another Fable follower on your field, put a Fable counter on this card. [act][cost01], [engage], remove a Fable counter from this card: Select an enemy follower on the field and destroy it."
+ },
+ "Manifest Devotion": {
+  "effect": "Look at the top 7 cards of your deck. You may summon up to 1 amulet that costs 5 or less and up to 1 amulet that costs 3 or less from among them. Put the rest on the bottom of your deck in any order."
+ },
+ "Marion, Ravishing Dragonewt": {
+  "effect": "[fanfare] Draw a card. Discard a card. [act] [engage]: Select an enemy follower on the field and deal it 4 damage. Activate only if there are at least 4 [dragoncraft] cards in your cemetery that cost 7 or more."
+ },
+ "Masamune, Raging Dragon": {
+  "effect": "Bane. [fanfare] If there are at least 3 Draconic Duelist cards on your field, give this follower [attack]+2/[defense]+2 and Storm."
+ },
+ "Milady, Mystic Queen Evolved": {
+  "effect": "On Evolve: Select an enemy follower on the field and deal it X damage. X equals the number of Chess followers on your field."
+ },
+ "Mino, Shrewd Reaper": {
+  "effect": "[act] [engage]: Select an enemy follower on the field and deal it 3 damage. Activate only if there are at least 10 cards in your cemetery."
+ },
+ "Mithra, Daybreak Deity": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Each player rolls a 6-sided die. If they roll a 1, 2, or 3, they draw 2 cards. If they roll a 4, 5, or 6, they discard 2 random cards."
+ },
+ "Moriana the Bejeweled": {
+  "effect": "[fanfare] If Sanguine is active for you, give your leader [defense]+3 and draw a card."
+ },
+ "Mr. Heinlein, Shadow Mage": {
+  "effect": "[fanfare] Put the top 4 cards of your deck into your cemetery. Recover X play points. X equals the number of spells put into your cemetery by this ability. [act][engage], discard a spell: Select an enemy follower on the field and deal it 4 damage."
+ },
+ "Ms. Miranda, Adored Academic": {
+  "effect": "[fanfare] Discard an Academic card: Draw 2 cards."
+ },
+ "Mukan, Shadowcrypt Ward": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Mukan, Shadowcrypt Ward Evolved": {
+  "effect": "Whenever a Departed follower is put onto your field, give your leader [defense]+1. On Evolve - Select a Departed follower in your cemetery that costs 3 or less and summon it. On Super-Evolve - Select a Departed follower in your cemetery that costs 3 or less. Summon it and give it Assail."
+ },
+ "Mysterian Knowledge": {
+  "effect": "As an additional cost to play this card, reveal 2 Academic cards from your hand. ---------- Draw a card. Put a Mysterian Missile token into your EX area."
+ },
+ "Mysterian Missile TOKEN": {
+  "effect": "Select an enemy follower on the field and deal it 3 damage. If there are at least 10 Academic cards in your cemetery, deal 2 damage to its leader."
+ },
+ "Mysterian Whitewyrm Evolved": {
+  "effect": "Ward. On Evolve - Give your leader [defense]+3."
+ },
+ "Mysterian Wyrmist": {
+  "effect": "[evolve] [cost02]: Evolve this follower into a Mysterian Whitewyrm or Mysterian Blackwyrm. Activate only if there are at least 5 Academic cards in your cemetery. [fanfare] You may discard an Academic card. If you do, draw a card. If you don't, bury this card."
+ },
+ "Mystic King": {
+  "effect": "[evolve][cost02]: Evolve this follower. [act] Put another Chess follower from your field into its owner's cemetery: Select an enemy follower on the field and deal it 5 damage. For the rest of this turn, this card's [act] abilities except [evolve] can't be activated."
+ },
+ "Necrocarnival": {
+  "effect": "Choose one of the following. Necrocharge (10): Choose up to 2 instead. (1) Select a follower that costs 2 play points or less in your cemetery and put it onto your field. (2) Summon 2 Ghost tokens."
+ },
+ "Nirle, Draconic Prodigy Evolved": {
+  "effect": "On Evolve - Select a Wasteland follower on your field with [evolve] not named Nirle, Draconic Prodigy and evolve it."
+ },
+ "Old Man and Old Woman": {
+  "effect": "Bane."
+ },
+ "Oldblood King": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Summon 2 Forest Bat tokens. While this card is on your field, each Forest Bat on your field has Rush and Assail."
+ },
+ "Oldblood King Evolved": {
+  "effect": "On Evolve - Give each Forest Bat on your field [attack]+1. While this card is on your field, each Forest Bat on your field has Rush and Assail."
+ },
+ "Olivia, Heroic Dark Angel": {
+  "effect": "[evolve] [cost01]: Evolve this. Ward. [fanfare] Draw a card."
+ },
+ "Olivia, Heroic Dark Angel Evolved": {
+  "effect": "Ward. On Evolve - Select an enemy follower on the field and deal it 5 damage. On Super-Evolve - Give your leader [defense]+3. Recover 3 play points."
+ },
+ "Onion Patch": {
+  "effect": "Rush. While there are at least 5 cards named Onion Patch in your cemetery, this follower has Storm and \"Strike - Select an enemy follower on the field and deal it 1 damage.\" ---------- You can put up to 50 of this card into your deck."
+ },
+ "Orator of the Bones": {
+  "effect": "[evolve] [cost01]: Evolve this follower."
+ },
+ "Orthrus, Hellhound Blader Evolved": {
+  "effect": "On Evolve - Choose 1. (1) Select an enemy follower on the field. Necrocharge (10) - Deal it 5 damage. (2) Bury the top 2 cards of your deck."
+ },
+ "Owen, Knight of Mysteria": {
+  "effect": "Rush. [fanfare] If there are at least 5 Academic cards in your cemetery, give this follower [attack]+1/[defense]+1 and Assail. Strike - Put a Mysterian Missile token into your EX area."
+ },
+ "Palla, Student Teacher": {
+  "effect": "[fanfare] Draw a card. If there are at least 5 Academic cards in your cemetery, recover 1 play point."
+ },
+ "Penelope, Potions Prodigy": {
+  "effect": "[evolve] [cost01]: Evolve this. [fanfare] Summon a Magic Sediment token."
+ },
+ "Penelope, Potions Prodigy Evolved": {
+  "effect": "On Evolve - Give your leader [defense]+2. Add 1 to a Stack on your field."
+ },
+ "Phantom Blade Wielder": {
+  "effect": "[evolve] [cost01]: Evolve this follower. At the start of your end phase, if you have at least 2 play points, select an enemy follower on the field and deal it 2 damage."
+ },
+ "Phildau, Lionheart Ward Evolved": {
+  "effect": "Ward. On Evolve - Select an enemy follower on the field and deal it 3 damage. On Super-Evolve - Select an enemy card on the field and destroy it."
+ },
+ "Phoenix Empress": {
+  "effect": "Rush. [lastwords] Decrease your max play points by 1: Put this card onto its owner's field engaged."
+ },
+ "Poseidon": {
+  "effect": "Ward. [fanfare] Search your deck for up to 2 Draconic Duelist followers with different names that cost 2 or less, summon them, then shuffle your deck."
+ },
+ "Precious Bloodfangs": {
+  "effect": "Choose one of the following. (1) Summon X Forest Bat tokens. X equals the number of enemy cards on the field. (2) Give each Forest Bat token on your field [attack]+1/[defense]+1."
+ },
+ "Pure-Voiced Dragoon": {
+  "effect": "[fanfare] Search your deck for a Draconic Duelist follower that costs 4 or less, summon it, then shuffle your deck. If Overflow is active for you, give your leader [defense]+3."
+ },
+ "Rabbit Ear Attendant": {
+  "effect": "[fanfare] If there is another Fable follower on your field, draw a card."
+ },
+ "Radiance Angel": {
+  "effect": "[evolve][cost01]: Evolve this follower. Ward. [fanfare] Draw a card."
+ },
+ "Radiance Angel Evolved": {
+  "effect": "Ward. On Evolve: Give your leader [defense]+2."
+ },
+ "Raven, Eventide Vampire": {
+  "effect": "[act] [engage], bury a Forest Bat: Choose one of the following. (1) Select an enemy follower on the field. Deal it 4 damage and draw a card. (2) Deal 2 damage to each enemy leader. Give your leader [defense]+2. Draw a card."
+ },
+ "Raven, Midnight Vampire": {
+  "effect": "[fanfare] Put a Forest Bat token into your EX area. Once on each of your turns, when a Forest Bat is put onto your field, deal 1 damage to each enemy leader."
+ },
+ "Raven, Noontide Vampire": {
+  "effect": "[fanfare] Put a Forest Bat token into your EX area. Once on each of your turns, when a Forest Bat is put onto your field, give your leader [defense]+1."
+ },
+ "Reno, Luxwing Featherfolk": {
+  "effect": "Rush. Strike - Deal 1 damage to each enemy leader. [fanfare] If this was put onto the field by an ability, give it Assail and, for the rest of this turn, \"This doesn't take damage.\""
+ },
+ "Romelia, Lightning Striker": {
+  "effect": "[evolve] [cost01]: Evolve this follower. Bane. [lastwords] If there's an Aftershock on your field, place a lightning counter on each Aftershock on your field. If not, summon one."
+ },
+ "Romelia, Lightning Striker Evolved": {
+  "effect": "Assail. Bane. On Evolve - Select an enemy follower on the field and, if there's an amulet on your field, deal it 3 damage. [lastwords] If there's an Aftershock on your field, place a lightning counter on each Aftershock on your field. If not, summon one."
+ },
+ "Ronavero, Darkhaven Ward": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Ronavero, Darkhaven Ward Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field. Change its attack to 0 and its defense to 1, and engage it. On Super-Evolve - Select a Faith spell or Faith amulet in your cemetery that costs 4 or less and put it into your EX area. It costs 4 less to play this turn."
+ },
+ "Rookie Succubus": {
+  "effect": "[fanfare][lastwords] Summon a Forest Bat token."
+ },
+ "Roy, Dragoncleaver": {
+  "effect": "[evolve] [cost01]: Evolve this follower. [fanfare] Search your deck for a 2-cost [dragoncraft] spell, reveal it, add it to your hand, then shuffle your deck."
+ },
+ "Roy, Dragoncleaver Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it 2 damage. If it's a Wyrmkin follower, deal 5 damage instead."
+ },
+ "Ruler of Cocytus": {
+  "effect": "[fanfare] Deal 6 damage to your leader. Put a Silent Rider, Servant of Cocytus, Demon of Purgatory, and Astaroth's Reckoning token into your EX area."
+ },
+ "Saintly Leader": {
+  "effect": "Ward. [act] [engage], banish 3 followers with Ward from your cemetery: Select an enemy follower on the field and banish it."
+ },
+ "Sapphire Priestess": {
+  "effect": "At the start of your end phase, if your followers attacked at least 3 times this turn, draw 3 cards."
+ },
+ "Sektor": {
+  "effect": "[evolve][cost03]: Evolve this follower."
+ },
+ "Sektor Evolved": {
+  "effect": "Ward."
+ },
+ "Sentry Gate": {
+  "effect": "Whenever an enemy follower on the field attacks, its controller may pay [cost02] to destroy this amulet. If they don't pay, deal 2 damage to the follower."
+ },
+ "Serene Sanctuary": {
+  "effect": "[fanfare] Search your deck for a Luminary amulet, reveal it, add it to your hand, then shuffle. [act] [engage]: Bury this. Activate only if this has a prayer counter. [lastwords] Give your leader [defense]+1."
+ },
+ "Shadowcrypt Memorial": {
+  "effect": "[fanfare] Bury the top card of your deck. [act] [engage], bury this: Summon a Ghost token. Activate only if a follower on your field evolved this turn."
+ },
+ "Shikigami Summons": {
+  "effect": "Summon a Paper Shikigami token. If there are at least 7 spells and Onmyoji cards in your cemetery, draw a card."
+ },
+ "Shuten-Doji": {
+  "effect": "[evolve] [cost01]: Evolve this follower. Bane. [fanfare] Banish 2 Yokai cards from your cemetery: Evolve this follower."
+ },
+ "Sky Sprite": {
+  "effect": "[fanfare] Select another follower on your field that was put onto the field this turn and give it [attack]+2/[defense]+2."
+ },
+ "Snowman King": {
+  "effect": "While this card is on the field, followers that cost 3 or less on the field can't attack enemies. [lastwords] Give your leader [defense]+3."
+ },
+ "Soul Collector": {
+  "effect": "[evolve][cost01]: Evolve this follower. [fanfare] Select an enemy follower that costs 4 play points or less on the field and banish it."
+ },
+ "Soul Collector Evolved": {
+  "effect": "On Evolve: Select a [havencraft] follower in your cemetery and add it to your hand."
+ },
+ "Soul Dealer Evolved": {
+  "effect": "Ward. On Evolve: Select an enemy follower on the field. Destroy it and give your leader [defense]+X. X equals the selected follower's attack."
+ },
+ "Soul Predation": {
+  "effect": "Select an enemy follower on the field and a follower on your field. Destroy them and draw a card."
+ },
+ "Starry-Eyed Penguin Wizard": {
+  "effect": "[evolve] [cost01]: Evolve this."
+ },
+ "Summoning Drills": {
+  "effect": "Stack. [fanfare] Summon a Guardform Golem token. [fanfare] Discard a card: Put a Strikeform Golem token into your EX area. Give each Golem follower on your field and in your EX area [attack]+1."
+ },
+ "Surefire Bullet": {
+  "effect": "[quick] Select an enemy follower on the field and deal it 3 damage. If it's an evolved follower, deal 4 damage instead."
+ },
+ "Swordsnout Trencher": {
+  "effect": "Rush. While Overflow is active for you, this has Storm."
+ },
+ "Swordwhip Dragoon": {
+  "effect": "[fanfare] Select up to 2 enemy followers on the field and deal 2 damage divided between them. If Overflow is active for you, deal 4 damage divided between them instead."
+ },
+ "Talisman Disciple": {
+  "effect": "[lastwords] Search your deck for a Shikigami Summons, reveal it, add it to your hand, then shuffle your deck."
+ },
+ "Tico, Mysterian Spellnerd": {
+  "effect": "Ward. [lastwords] Look at the top card of your deck. If it's an Academic card, you may reveal it and add it to your hand."
+ },
+ "Traditional Sorcerer": {
+  "effect": "Whenever a Shikigami follower is put onto your field, give it Ward. [fanfare] If there are at least 7 spells and Onmyoji cards in your cemetery, summon a Paper Shikigami token and give your leader [defense]+2."
+ },
+ "Truth Summons": {
+  "effect": "Earth Rite: Summon a Guardian Golem token."
+ },
+ "Underworld Watchman Khawy": {
+  "effect": "Ward. [lastwords] Select an enemy follower on the field. Destroy it and give your leader [defense]+X. X equals the selected follower's attack."
+ },
+ "Unicorn Dancer Unica": {
+  "effect": "[evolve][cost01]: Evolve this follower. Strike: Give your leader [defense]+2."
+ },
+ "Unicorn Dancer Unica Evolved": {
+  "effect": "Strike: Give your leader [defense]+2."
+ },
+ "Valiant Fencer": {
+  "effect": "[evolve][cost01]: Evolve this follower. This ability can be activated if there are 2 cards or less in your hand. [fanfare] Search your deck for a Heroic card with a different name from this card, reveal it, and add it to your hand."
+ },
+ "Valiant Fencer Evolved": {
+  "effect": "On Evolve: Select a Heroic follower with [evolve] on your field and evolve it."
+ },
+ "Vampiric Fortress": {
+  "effect": "[fanfare] Look at the top 3 cards of your deck. You may reveal a Vampire card from among them and add it to your hand. Put the remaining cards on the bottom of your deck in any order. [act][cost01], [engage], put this card into its owner's cemetery: Summon a Forest Bat token."
+ },
+ "Vania, Nightshade Vampire": {
+  "effect": "[evolve] [cost01]: Evolve this follower into a Vania, Kind Queen. [evolve] [cost03]: Evolve this follower into a Vania, Blood Queen. Activate only if there are at least 5 Vampire cards in your cemetery. [fanfare] Put a Forest Bat token into your EX area."
+ },
+ "Vayle, Mysterian Summoner": {
+  "effect": "[evolve] [cost01]: Evolve this follower."
+ },
+ "Vayle, Mysterian Summoner Evolved": {
+  "effect": "On Evolve - Look at the top 5 cards of your deck. You may put up to 2 Academic cards that cost 2 or less from among them into your EX area. They cost 2 less to play this turn. Put the rest on the bottom of your deck in any order."
+ },
+ "Veight, Vampire Noble": {
+  "effect": "[evolve][cost01]: Evolve this follower. Strike: Summon a Forest Bat token."
+ },
+ "Veight, Vampire Noble Evolved": {
+  "effect": "On Evolve: Put a Forest Bat token into your EX area. Strike: Summon a Forest Bat token."
+ },
+ "Virtuous Lindworm Evolved": {
+  "effect": "Ward. At the start of your end phase, give your leader [defense]+6 and draw 3 cards."
+ },
+ "Vlad, Impaler Evolved": {
+  "effect": "Storm. Drain."
+ },
+ "Waters of the Megalorca": {
+  "effect": "Summon a Megalorca token. If Overflow is active for you, summon 2 instead."
+ },
+ "Whitefang Temple": {
+  "effect": "At the start of your end phase, place a prayer counter on this card and give your leader [defense]+1. At the start of your main phase, if this card has at least 3 prayer counters, bury it, then search your deck for a Faith follower that costs 4 or less, summon it, and shuffle your deck."
+ },
+ "Whitefrost Whisper": {
+  "effect": "This card costs 1 less to play if Overflow is active for you. ---------- Select an engaged enemy follower on the field and destroy it. If there's a Filene, Whitefrost Dragonewt on your field, deal 2 damage to the selected follower's leader."
+ },
+ "Wilbert, Grand Knight": {
+  "effect": "Ward. [fanfare] Look at the top 5 cards of your deck. From among them, you may summon a follower with Ward not named Wilbert, Grand Knight that costs 5 or less. Put the rest on the bottom of your deck in any order. Whenever a follower with Ward is put from your field into the cemetery, deal 1 damage to each enemy leader."
+ },
+ "Winged Staff Priestess": {
+  "effect": "Ward. [lastwords] Search your deck for a Winged Staff Priestess, reveal it, add it to your hand, then shuffle your deck."
+ },
+ "Witch of Calamity, Millie Parfait": {
+  "effect": "[fanfare] Summon a Magic Sediment token. Add 1 to a Stack on your field. Draw a card. [q][act] Earth Rite: The next spell you play this turn costs 4 less. This ability can be activated once per turn."
+ },
+ "Wizardess of Oz": {
+  "effect": "[fanfare] Summon a Magic Sediment token. Add 1 to a Stack on your field. Draw a card. [q][act] Earth Rite: The next spell you play this turn costs 4 less. This ability can be activated once per turn."
+ },
+ "Wyrm God of the Skies": {
+  "effect": "This card can only be played from hand. ---------- [evolve] [cost01]: Evolve this follower. [act] [cost02], bury this card from your EX area: Select a follower on your field and give it [attack]+4/[defense]+4. For the rest of this turn, it can't attack enemies."
+ },
+ "Wyrm God of the Skies Evolved": {
+  "effect": "On Evolve - Give your leader [defense]+3. [lastwords] Put this card into its owner's EX area."
+ },
+ "Young Ogrehunter Momo": {
+  "effect": "Assail. [fanfare] If there is another Fable follower on your field, give this follower Rush. Follower Strike: If the enemy follower has 5 defense or less, draw a card, then discard a card."
+ },
+ "Yuna, Occult Hunter": {
+  "effect": "[fanfare] Put 2 Ghost or Forest Bat tokens into your EX area."
+ },
+ "Yuzuki, Righteous Demon": {
+  "effect": "Bane. [fanfare] Each opponent buries a follower. Necrocharge (10) - They bury 2 instead. [act] [cost03], discard this card: Select an enemy follower on the field. Deal it 5 damage and bury the top card of your deck."
+ },
+ "Zashiki-Warashi": {
+  "effect": "[evolve] [cost01]: Evolve this follower."
+ },
+ "Zell, Windreader": {
+  "effect": "[fanfare] Select a [dragoncraft] follower on your field and, if you have 10 max play points, give it Storm."
+ },
+ "Zirnitra, Dragon's Flame": {
+  "effect": "When playing this card, bury a follower with \"Zirnitra\" in its name: This card costs 3 less to play. ---------- [fanfare] Summon a Dragon token. Draw a card for every Wyrmkin token on your field. While this card is on your field, each Wyrmkin token on your field has Storm."
+ },
+ "Zizdvend, Fate's Arbiter Evolved": {
+  "effect": "On Evolve - Select an enemy follower on the field and deal it damage equal to 2 times the number of Festive followers on your field. At the start of your end phase, deal each enemy leader damage equal to the number of other Festive followers on your field."
+ }
+}

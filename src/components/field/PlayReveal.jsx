@@ -89,7 +89,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
             >
               <img
                 src={src}
-                alt="banished card"
+                alt="被消失的卡"
                 style={{
                   height: bH,
                   width: "auto",
@@ -154,7 +154,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
           >
             <img
               src={src}
-              alt="milled card"
+              alt="被置入墓场的卡"
               style={{
                 height: "42vh",
                 width: "auto",
@@ -196,7 +196,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
           >
             <img
               src={src}
-              alt="equipped card"
+              alt="被装备的卡"
               style={{
                 height: "36vh",
                 width: "auto",
@@ -255,7 +255,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
           >
             <img
               src={src}
-              alt="revealed card"
+              alt="被展示的卡"
               style={{
                 height: "42vh",
                 width: "auto",
@@ -275,7 +275,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
                 textShadow: "0 2px 6px #000",
               }}
             >
-              REVEALED
+              已展示
             </div>
           </motion.div>
         </div>
@@ -303,7 +303,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
           >
             <img
               src={src}
-              alt="card to hand"
+              alt="加入手牌的卡"
               style={{
                 height: "42vh",
                 width: "auto",
@@ -336,7 +336,7 @@ function RevealCard({ src, side, target, source, size, kind }) {
         >
           <img
             src={src}
-            alt="played card"
+            alt="被打出的卡"
             style={{
               height: "42vh",
               width: "auto",

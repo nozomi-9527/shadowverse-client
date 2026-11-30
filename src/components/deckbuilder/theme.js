@@ -1,7 +1,10 @@
 // Shared visual constants for the deck builder, lifted from the palette already
 // used across the app (CreateDeck/Home) so the redesign stays consistent.
 
-export const FONT = "Noto Serif JP, serif";
+import { CLASS_LABELS_ZH, SET_CODE_LABELS_ZH } from "../../decks/zh/labels";
+
+export const FONT =
+  '"Noto Serif JP", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", serif';
 
 export const COLORS = {
   panel: "rgba(40, 44, 52, 0.72)", // column / card panels
@@ -17,20 +20,7 @@ export const COLORS = {
   danger: "#e0556b",
 };
 
-export const CLASS_LABELS = {
-  forest: "Forestcraft",
-  sword: "Swordcraft",
-  rune: "Runecraft",
-  dragon: "Dragoncraft",
-  abyss: "Abysscraft",
-  haven: "Havencraft",
-  neutral: "Neutral",
-  idolmaster: "THE IDOLM@STER CINDERELLA GIRLS",
-  umamusume: "Umamusume: Pretty Derby",
-  vanguard: "Cardfight!! Vanguard",
-  priconne: "Princess Connect! Re:Dive",
-  grandblue: "Grandblue Fantasy",
-};
+export const CLASS_LABELS = CLASS_LABELS_ZH;
 
 // Class accent colors for chips / borders.
 export const CLASS_COLORS = {
@@ -50,36 +40,36 @@ export const CLASS_COLORS = {
 
 // Human-readable set names, keyed by the filter value used in CreateDeck.
 export const SET_LABELS = {
-  main: "Main Sets (BP01–18)",
-  "set 05": "Granblue Fantasy",
-  "set 22": "Dusk of Calamity",
-  "set 21": "Academy Royale",
-  "set 20": "Omens and Heirs",
-  "set 19": "Eightfold Retribution",
-  "set 18": "Neometropolis",
-  "set 17": "Convergent Destinies",
-  "set 16": "New World Genesis",
-  "set 15": "Trial of the Omens",
-  "set 14": "Banquet of Dreams",
-  uma2: "Umamusume: Pretty Derby EX",
-  "set 13": "Dominion of Darkness",
-  "set 12": "Worldreaver's Descent",
-  sea: "Seaside Memories",
-  "set 11": "Bullet of Fate",
-  vg: "Cardfight!! Vanguard",
-  "set 10": "Gods of the Arcana",
-  "set 9": "Duet of Dawn and Dusk",
-  "set 8": "Alterchaotica",
-  "set 7": "Verdant Steel",
-  idol: "iDOLM@STER Cinderella Girls",
-  idol2: "iDOLM@STER Cinderella Girls EX",
-  "set 6": "Paragons of the Colosseum",
-  "set 5": "Omens Eternal",
-  "set 4": "Cosmic Mythos",
-  "set 3": "Flame of Lævateinn",
-  uma: "Umamusume: Pretty Derby",
-  "set 2": "Reign of Bahamut",
-  "set 1": "Advent of Genesis",
+  main: "主系列卡包 (BP01–18)",
+  "set 05": "碧蓝幻想",
+  "set 22": "灾厄黄昏",
+  "set 21": "皇家学园",
+  "set 20": "兆与继承者",
+  "set 19": "八重制裁",
+  "set 18": "新兴都市",
+  "set 17": "命运交汇",
+  "set 16": "新世界创生",
+  "set 15": "预兆的试炼",
+  "set 14": "梦之盛宴",
+  uma2: "赛马娘 EX",
+  "set 13": "黑暗支配",
+  "set 12": "弑世者降临",
+  sea: "海滨回忆",
+  "set 11": "命运之弹",
+  vg: "卡片战斗先导者",
+  "set 10": "秘仪之神",
+  "set 9": "晨昏二重奏",
+  "set 8": "异变混沌",
+  "set 7": "苍翠钢铁",
+  idol: "偶像大师 灰姑娘女孩",
+  idol2: "偶像大师 CG EX",
+  "set 6": "斗技场的俊杰",
+  "set 5": "永劫之兆",
+  "set 4": "宇宙神话",
+  "set 3": "莱瓦汀之炎",
+  uma: "赛马娘 Pretty Derby",
+  "set 2": "巴哈姆特君临",
+  "set 1": "创世之始",
 };
 
 // Ordered list of sets for the dropdown (newest first, matching the old UI).
@@ -113,42 +103,7 @@ export const SET_CODE_ORDER = [
 export const displayName = (n) =>
   (n || "").replace(/ ADVANCED$/, "").replace(/ TOKEN$/, "");
 
-export const SET_CODE_LABELS = {
-  CP05: "Granblue Fantasy",
-  BP22: "Dusk of Calamity",
-  BP21: "Academy Royale",
-  BP20: "Omens and Heirs",
-  BP19: "Eightfold Retribution",
-  BP18: "Neometropolis",
-  BP17: "Convergent Destinies", BP16: "New World Genesis", BP15: "Trial of the Omens",
-  BP14: "Banquet of Dreams", BP13: "Dominion of Darkness", BP12: "Worldreaver's Descent",
-  BP11: "Bullet of Fate", BP10: "Gods of the Arcana", BP09: "Duet of Dawn and Dusk",
-  BP08: "Alterchaotica", BP07: "Verdant Steel", BP06: "Paragons of the Colosseum",
-  BP05: "Omens Eternal", BP04: "Cosmic Mythos", BP03: "Flame of Lævateinn",
-  BP02: "Reign of Bahamut", BP01: "Advent of Genesis",
-  ECP02: "iDOLM@STER CG EX", ECP01: "Umamusume: Pretty Derby EX",
-  CP04: "Princess Connect! Re:Dive",
-  CP03: "Cardfight!! Vanguard", CP02: "iDOLM@STER Cinderella Girls", CP01: "Umamusume: Pretty Derby",
-  SP01: "Seaside Memories",
-  GFB01: "Gloryfinder Bundle #1", GFD02: "Gloryfinder: Treacherous Ambitions",
-  GFD01: "Gloryfinder: Luxheart Legends",
-  SS02: "Worlds Beyond: Dragoncraft", SS01: "Worlds Beyond: Swordcraft",
-  SDD01: "Showdown: Forestcraft", SDD02: "Showdown: Swordcraft", SDD03: "Showdown: Runecraft",
-  SDD04: "Showdown: Dragoncraft", SDD05: "Showdown: Abysscraft", SDD06: "Showdown: Havencraft",
-  SD01: "Starter: Regal Fairy Princess", SD02: "Starter: Blade of Resentment",
-  SD03: "Starter: Mysteries of Conjuration", SD04: "Starter: Wrath of the Greatwyrm",
-  SD05: "Starter: Waltz of the Undying Night", SD06: "Starter: Maculate Ablution",
-  CSD03: "Crossover Starter: Knight/Apocalypse", CSD02: "Crossover Starter: Cute/Cool/Passion",
-  CSD01: "Crossover Starter: Umamusume", PR: "Promo Cards",
-  SCS01: "Special Card Selection Vol.1",
-  PCS01: "Premium Set: Princess Connect!",
-  EBD01: "EX Beginner: Forestcraft", EBD02: "EX Beginner: Runecraft",
-  EBD03: "EX Beginner: Abysscraft", EBD04: "EX Beginner: Havencraft",
-  SD07: "Starter: A New Battlefield", SD08: "Starter: Unquenchable Flame",
-  DSD01: "DX Starter: Mysteria / Martial Thunder",
-  ETD01: "Entry Deck: Light Tenryu", ETD02: "Entry Deck: Subaru Makabe",
-  ETD03: "Entry Deck: Itsuki Mitsutagawa",
-};
+export const SET_CODE_LABELS = SET_CODE_LABELS_ZH;
 
 // Class filter pills in the card pool: crafts only.
 export const CLASS_ORDER = [

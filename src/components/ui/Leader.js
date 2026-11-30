@@ -189,7 +189,7 @@ export default function Leader({
       <img
         src={image}
         className={`leaderArt ${active ? "" : "leaderArtInactive"}`}
-        alt="Leader"
+        alt="主战者"
         style={{ opacity: spineReady ? 0 : 1 }}
       />
       {hasSpine && !spineFailed && (

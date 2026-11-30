@@ -2,9 +2,9 @@ import { useEffect, useCallback } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { socket } from "../../sockets";
 import { applyEnginePayload } from "../../engine/sync";
-import { setGameMode } from "../../redux/GameStateSlice";
+import { setGameMode, setPlayerSlot } from "../../redux/GameStateSlice";
 
-export function useEngineSync() {
+export function useEngineSync(practice = false) {
   const dispatch = useDispatch();
   const gameMode = useSelector((s) => s.gameState.gameMode);
   const playerSlot = useSelector((s) => s.gameState.playerSlot);
@@ -17,8 +17,8 @@ export function useEngineSync() {
   );
 
   useEffect(() => {
-    dispatch(setGameMode("manual"));
-  }, [dispatch]);
+    dispatch(setGameMode(practice ? "automated" : "manual"));
+  }, [dispatch, practice]);
 
   useEffect(() => {
     if (gameMode !== "automated") return;
@@ -27,6 +27,9 @@ export function useEngineSync() {
     const onPlayerView = (view) => applyView(view);
     const onJoined = ({ slot, automated, serverMode }) => {
       if (!automated) return;
+      // 记录自己的座位号：引擎广播同时含 0/1 两个视图，没有 slot 就无法
+      // 从中挑出自己的视图，导致首帧 engine_state 被丢弃（练习模式黑屏）。
+      if (slot != null) dispatch(setPlayerSlot(slot));
       if (serverMode !== "authoritative") {
         console.warn(
           "Connected server does not support Rules Enforced mode. Run: npm run server",

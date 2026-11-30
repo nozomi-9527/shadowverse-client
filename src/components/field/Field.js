@@ -1822,16 +1822,16 @@ export default function Field({
   const getEvolveOptionsForFieldCard = (fieldInstanceId) => {
     const opts = [];
     if (legalActions.includes(`EVOLVE:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: false, useSuperEvo: false, label: "Evolve" });
+      opts.push({ useEvoPoint: false, useSuperEvo: false, label: "进化" });
     }
     if (legalActions.includes(`SUPER_EVOLVE:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: false, useSuperEvo: true, label: "Super Evolve" });
+      opts.push({ useEvoPoint: false, useSuperEvo: true, label: "超级进化" });
     }
     if (legalActions.includes(`EVOLVE_EP:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: true, useSuperEvo: false, label: "Evolve (use EP)" });
+      opts.push({ useEvoPoint: true, useSuperEvo: false, label: "进化（消耗EP）" });
     }
     if (legalActions.includes(`SUPER_EVOLVE_EP:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: true, useSuperEvo: true, label: "Super Evolve (use EP)" });
+      opts.push({ useEvoPoint: true, useSuperEvo: true, label: "超级进化（消耗EP）" });
     }
     return opts;
   };
@@ -1865,10 +1865,10 @@ export default function Field({
   const getActivateOptionsForFieldCard = (fieldInstanceId) => {
     const opts = [];
     if (legalActions.includes(`ACTIVATE:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: false, label: "Activate" });
+      opts.push({ useEvoPoint: false, label: "起动" });
     }
     if (legalActions.includes(`ACTIVATE_EP:${fieldInstanceId}`)) {
-      opts.push({ useEvoPoint: true, label: "Activate (use EP)" });
+      opts.push({ useEvoPoint: true, label: "起动（消耗EP）" });
     }
     return opts;
   };
@@ -1994,7 +1994,7 @@ export default function Field({
         {automatedFieldMenu &&
           automatedFieldMenu.idx >= 5 &&
           legalActions.includes(`ACTIVATE_EXAREA:${automatedFieldMenu.instanceId}`) && (
-            <MenuItem onClick={handleAutomatedActivateExArea}>Activate</MenuItem>
+            <MenuItem onClick={handleAutomatedActivateExArea}>起动</MenuItem>
           )}
         {automatedFieldMenu &&
           getEvolveOptionsForFieldCard(automatedFieldMenu.instanceId).map((opt) => (
@@ -2018,59 +2018,59 @@ export default function Field({
       >
         {isAdvanced(name) && (
           <MenuItem onClick={() => handleReturnAdvancedToEvolveDeck()}>
-            Return
+            返回
           </MenuItem>
         )}
         {name === WHITE_PSALM && (
           <MenuItem onClick={() => handleSummonPsalm(BLACK_PSALM)}>
-            Summon Black Psalm
+            召唤 Black Psalm
           </MenuItem>
         )}
         {name === BLACK_PSALM && (
           <MenuItem onClick={() => handleSummonPsalm(WHITE_PSALM)}>
-            Summon White Psalm
+            召唤 White Psalm
           </MenuItem>
         )}
         {isToken(name) && (
-          <MenuItem onClick={handleRemoveTokenFromField}>Remove</MenuItem>
+          <MenuItem onClick={handleRemoveTokenFromField}>移除</MenuItem>
         )}
         {isToken(name) && (
-          <MenuItem onClick={handleDuplicateToken}>Duplicate</MenuItem>
+          <MenuItem onClick={handleDuplicateToken}>复制</MenuItem>
         )}
         {!isToken(name) && !isAdvanced(name) && (
-          <MenuItem onClick={handleCardToCemetery}>Cemetery</MenuItem>
+          <MenuItem onClick={handleCardToCemetery}>墓场</MenuItem>
         )}
         {hasEquipAt(index) && (
-          <MenuItem onClick={handleRemoveEquipment}>Remove Equipment</MenuItem>
+          <MenuItem onClick={handleRemoveEquipment}>移除装备</MenuItem>
         )}
         {!reduxCustomValues[index].showAtk && (
-          <MenuItem onClick={handleShowAtkDef}>Modify Atk/Def</MenuItem>
+          <MenuItem onClick={handleShowAtkDef}>修改攻击/生命</MenuItem>
         )}
         {reduxCustomValues[index].showAtk && (
-          <MenuItem onClick={handleHideAtkDef}>Hide Atk/Def</MenuItem>
+          <MenuItem onClick={handleHideAtkDef}>隐藏攻击/生命</MenuItem>
         )}
         {reduxCounterField[index] < 1 && (
-          <MenuItem onClick={handleAddCounter}>Add Counter</MenuItem>
+          <MenuItem onClick={handleAddCounter}>添加指示物</MenuItem>
         )}
         {!isToken(name) && !isAdvanced(name) && (
-          <MenuItem onClick={handleCardToHandFromField}>Hand</MenuItem>
+          <MenuItem onClick={handleCardToHandFromField}>手牌</MenuItem>
         )}
-        <MenuItem onClick={handleMoveOnField}>Move</MenuItem>
+        <MenuItem onClick={handleMoveOnField}>移动</MenuItem>
         {!isToken(name) && !isAdvanced(name) && (
-          <MenuItem onClick={handleCardToTopDeck}>Top of Deck</MenuItem>
-        )}
-        {!isToken(name) && !isAdvanced(name) && (
-          <MenuItem onClick={handleCardToBotDeck}>Bot of Deck</MenuItem>
+          <MenuItem onClick={handleCardToTopDeck}>牌堆顶</MenuItem>
         )}
         {!isToken(name) && !isAdvanced(name) && (
-          <MenuItem onClick={handleCardToBanish}>Banish</MenuItem>
+          <MenuItem onClick={handleCardToBotDeck}>牌堆底</MenuItem>
+        )}
+        {!isToken(name) && !isAdvanced(name) && (
+          <MenuItem onClick={handleCardToBanish}>消失</MenuItem>
         )}
 
         {!reduxCustomStatus[index] && (
-          <MenuItem onClick={handleShowStatus}>Add Status</MenuItem>
+          <MenuItem onClick={handleShowStatus}>添加状态</MenuItem>
         )}
         {reduxCustomStatus[index] && (
-          <MenuItem onClick={handleHideStatus}>Hide Status</MenuItem>
+          <MenuItem onClick={handleHideStatus}>隐藏状态</MenuItem>
         )}
         {reduxCustomStatus[index] &&
           KEYWORDS.map((kw) => (
@@ -2090,28 +2090,28 @@ export default function Field({
             : undefined
         }
       >
-        <MenuItem onClick={() => handleReturnToEvolveDeck()}>Return</MenuItem>
+        <MenuItem onClick={() => handleReturnToEvolveDeck()}>返回</MenuItem>
         {doubleEvoOtherSide(name) && (
-          <MenuItem onClick={handleSwitchEvoSide}>Switch Side</MenuItem>
+          <MenuItem onClick={handleSwitchEvoSide}>交换朝向</MenuItem>
         )}
         {hasEquipAt(index) && (
-          <MenuItem onClick={handleRemoveEquipment}>Remove Equipment</MenuItem>
+          <MenuItem onClick={handleRemoveEquipment}>移除装备</MenuItem>
         )}
-        <MenuItem onClick={handleMoveEvoOnField}>Move</MenuItem>
+        <MenuItem onClick={handleMoveEvoOnField}>移动</MenuItem>
         {!reduxCustomValues[index].showAtk && (
-          <MenuItem onClick={handleShowAtkDef}>Modify Atk/Def</MenuItem>
+          <MenuItem onClick={handleShowAtkDef}>修改攻击/生命</MenuItem>
         )}
         {reduxCustomValues[index].showAtk && (
-          <MenuItem onClick={handleHideAtkDef}>Hide Atk/Def</MenuItem>
+          <MenuItem onClick={handleHideAtkDef}>隐藏攻击/生命</MenuItem>
         )}
         {!reduxCustomStatus[index] && (
-          <MenuItem onClick={handleShowStatus}>Add Status</MenuItem>
+          <MenuItem onClick={handleShowStatus}>添加状态</MenuItem>
         )}
         {reduxCustomStatus[index] && (
-          <MenuItem onClick={handleHideStatus}>Hide Status</MenuItem>
+          <MenuItem onClick={handleHideStatus}>隐藏状态</MenuItem>
         )}
         {reduxCounterField[index] < 1 && reduxCustomStatus[index] && (
-          <MenuItem onClick={handleAddCounter}>Add Counter</MenuItem>
+          <MenuItem onClick={handleAddCounter}>添加指示物</MenuItem>
         )}
         {reduxCustomStatus[index] &&
           KEYWORDS.map((kw) => (
@@ -2219,7 +2219,7 @@ export default function Field({
             variant="h6"
             component="h2"
           >
-            Viewing Opponent's Top Cards
+            查看对手牌堆顶的卡
           </Typography>
           <CardMUI
             sx={{

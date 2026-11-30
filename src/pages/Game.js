@@ -25,6 +25,7 @@ import { useEngineSync } from "../components/hooks/useEngineSync";
 import { setLeader, setMatchStart } from "../redux/CardSlice";
 import { randomLeaderForClass } from "../decks/classLeaders";
 import MatchTimer from "../components/ui/MatchTimer";
+import EndTurnButton from "../components/ui/EndTurnButton";
 import initialWallpaper from "../../src/assets/wallpapers/3.png";
 
 const RIGHT_CHAT_MIN_HEIGHT = 160;
@@ -33,13 +34,13 @@ const ENEMY_UI_LIFT = 16;
 const RIGHT_UI_MIN_SCALE = 0.25;
 
 export default function Game(callback) {
-  useEngineSync();
+  const location = useLocation();
+  useEngineSync(!!location.state?.practice);
   const [wallpaper, setWallpaper] = useState(initialWallpaper);
   const reduxLeader = useSelector((state) => state.card.leader);
   const [selectedOption, setSelectedOption] = useState(reduxLeader || "Galmieux");
   const reduxDeckClass = useSelector((state) => state.card.deckClass);
   const dispatch = useDispatch();
-  const location = useLocation();
 
   useEffect(() => {
     if (reduxLeader) setSelectedOption(reduxLeader);
@@ -333,6 +334,8 @@ export default function Game(callback) {
       {/* Right side */}
       {!uiChromeHidden && <ChoiceModal setHovering={setHovering} />}
       {!uiChromeHidden && <AutomatedControls />}
+      {/* 结束回合按钮：固定在左下角手牌旁，避免鼠标长距离移动到左上角 */}
+      {!uiChromeHidden && <EndTurnButton />}
 
       {!uiChromeHidden && chatExpanded && (
         /* Expanded-log view: minimal stat bars — opponent pinned to the top,

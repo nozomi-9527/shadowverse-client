@@ -4,6 +4,7 @@ const http = require("http");
 const { Server } = require("socket.io");
 const cors = require("cors");
 const { GameRoom } = require("./gameRoom");
+const { getPracticeAiDeck } = require("./ai-decks");
 
 app.use(cors());
 
@@ -527,11 +528,60 @@ io.on("connection", (socket) => {
       return;
     }
     io.to(room).emit("engine_state", result.views);
+
+    // 单人练习：玩家动作后让 AI 自动回应
+    if (gameRoom.isPractice && gameRoom.isPractice()) {
+      setTimeout(() => {
+        const ai = gameRoom.takeAiTurn();
+        if (ai) io.to(room).emit("engine_state", ai.views);
+      }, 700);
+    }
+  });
+
+  // 单人练习：创建只用玩家卡组的 automated 房间，AI 自动操控对手。
+  socket.on("start_practice", (payload) => {
+    const deck = payload && payload.deck ? payload.deck : null;
+    if (!deck) {
+      socket.emit("join_error", { error: "需要选择卡组" });
+      return;
+    }
+    const roomId = "practice_" + socket.id;
+    const gameRoom = getOrCreateEngineRoom(roomId, true);
+    gameRoom.practice = true;
+    gameRoom.players.clear();
+    gameRoom.addPlayer(socket.id, payload.playerId || socket.id);
+    socket.join(roomId);
+    socket.data.room = roomId;
+    socket.data.playerId = payload.playerId || socket.id;
+    socket.data.slot = 0;
+    socket.data.automated = true;
+
+    socket.emit("joined", {
+      room: roomId,
+      slot: 0,
+      automated: true,
+      serverMode: "authoritative",
+    });
+
+    // AI 用独立预设卡组（不是玩家的镜像卡组），更接近真实对战
+    const aiDeck = getPracticeAiDeck();
+    const views = gameRoom.startAutomatedGame([deck, aiDeck]);
+    if (views) io.to(roomId).emit("engine_state", views);
   });
 
   socket.on("request_engine_state", () => {
     const room = socket.data.room;
     if (!room) return;
+    // 重连/换页后前端会错过初次 joined，这里补发座位号，
+    // 否则 engine_state 广播含 0/1 两个视图时前端无法确定自己是哪一个。
+    if (socket.data.slot != null) {
+      socket.emit("joined", {
+        room,
+        slot: socket.data.slot,
+        automated: !!socket.data.automated,
+        serverMode: "authoritative",
+      });
+    }
     const gameRoom = engineRooms.get(room);
     if (!gameRoom?.state) return;
 

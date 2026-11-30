@@ -319,20 +319,20 @@ export default function Scoreboard({ name }) {
           className={`nextTurnContainer${canNextTurn ? "" : " turnDisabled"}`}
           onClick={() => canNextTurn && nextTurn()}
         >
-          <div className="buttonText">Next Turn</div>
+          <div className="buttonText">下一回合</div>
         </div>
         <div
           className={`endTurnContainer${canEndTurn ? "" : " turnDisabled"}`}
           onClick={() => canEndTurn && endTurn()}
         >
-          <div className="buttonText">End Turn</div>
+          <div className="buttonText">结束回合</div>
         </div>
       </div>
       )}
       {automated && (
         <div className="turnContainer">
           <div className="points" style={{ color: "white", marginTop: 8 }}>
-            PP automated
+            PP 自动模式
           </div>
         </div>
       )}

@@ -274,7 +274,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Deck"}
+          message={"正在查看卡组"}
         />
       </Snackbar>
       <Snackbar
@@ -292,7 +292,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Cemetery"}
+          message={"正在查看墓场"}
         />
       </Snackbar>
       <Snackbar
@@ -310,7 +310,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Evolve Deck"}
+          message={"正在查看进化卡组"}
         />
       </Snackbar>
       <Snackbar
@@ -328,7 +328,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Opponent's Cemetery"}
+          message={"正在查看对手的墓场"}
         />
       </Snackbar>
       <Snackbar
@@ -346,7 +346,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Opponent's Evo Deck"}
+          message={"正在查看对手的进化卡组"}
         />
       </Snackbar>
       <Snackbar
@@ -364,7 +364,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Viewing Top Cards"}
+          message={"正在查看牌顶"}
         />
       </Snackbar>
       <Snackbar
@@ -384,7 +384,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontFamily: "Noto Serif JP, serif",
             cursor: "pointer",
           }}
-          message={"Viewing Opponent's Top Cards"}
+          message={"正在查看对手的牌顶"}
         />
       </Snackbar>
       <Snackbar
@@ -402,7 +402,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
             fontWeight: "bold",
             fontFamily: "Noto Serif JP, serif",
           }}
-          message={"Opponent left the game"}
+          message={"对手已退出对局"}
         />
       </Snackbar>
     </>
@@ -440,7 +440,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
           />
         </div>
         <div className="turnRow">
-          <span className="turnLabel">Turn</span>
+          <span className="turnLabel">回合</span>
           <span className="turnValue">{reduxEnemyTurn}</span>
         </div>
       </div>
@@ -449,7 +449,7 @@ export default function EnemyUI({ compact = false, stageScale }) {
         <img
           src={reduxEnemySuperEvo ? sepOn : sepOff}
           className={reduxEnemySuperEvo ? undefined : "sepOff"}
-          alt="super evo"
+          alt="超进化"
         />
       </div>
 

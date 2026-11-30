@@ -3,6 +3,7 @@ import Tooltip, { tooltipClasses } from "@mui/material/Tooltip";
 import { styled } from "@mui/material/styles";
 import { iconUrl } from "./icons";
 import keywords from "../../decks/keywords.json";
+import keywordsZh from "../../decks/zh/keywordsZh.json";
 import { COLORS, FONT } from "./theme";
 
 // A large, dark panel with a gold keyword header — matching the Shadowverse:
@@ -51,14 +52,15 @@ const TOKEN_KEYWORD = {
   "[quick]": "Quick",
 };
 
-// Plain-text keyword matcher, built from the manifest. Longest names first so
-// multi-word keywords ("Earth Rite", "Last Words") win over any substring, and
-// "(X)" forms ("Combo (2)") match on their base name. Case-sensitive: keyword
-// abilities are always capitalized on cards, which avoids false positives on
-// ordinary words. \b boundaries keep "Evolve" from matching inside "Evolved".
-const KEYWORD_NAMES = Object.keys(keywords).sort((a, b) => b.length - a.length);
-const KEYWORD_RE = new RegExp(
-  "\\b(" + KEYWORD_NAMES.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")\\b"
+// 中文关键词显示名（label）与描述，来自 zh/keywordsZh.json。键仍为英文关键词。
+const kwLabel = (name) =>
+  (keywordsZh[name] && keywordsZh[name].label) || name;
+const kwDesc = (name) =>
+  (keywordsZh[name] && keywordsZh[name].desc) || keywords[name] || "";
+
+// 中文 label -> 英文键（用于把中文文本里匹配到的关键词映射回定义）。
+const ZH_LABEL_TO_EN = Object.fromEntries(
+  Object.entries(keywordsZh).map(([en, v]) => [v.label, en])
 );
 
 // The tooltip body: the keyword name as a gold header above its definition.
@@ -75,15 +77,29 @@ function gloss(name) {
           letterSpacing: 0.3,
         }}
       >
-        {name}
+        {kwLabel(name)}
+        {kwLabel(name) !== name && (
+          <span
+            style={{
+              fontWeight: 400,
+              fontSize: 12,
+              color: COLORS.textDim,
+              marginLeft: 8,
+              letterSpacing: 0.5,
+            }}
+          >
+            {name}
+          </span>
+        )}
       </span>
-      {keywords[name]}
+      {kwDesc(name)}
     </>
   );
 }
 
 // A keyword word styled to read as hoverable (dotted gold underline + help
-// cursor), wrapped in a tooltip carrying its definition.
+// cursor), wrapped in a tooltip carrying its definition. `name` is the English
+// key; the visible text is its Chinese label.
 function KeywordSpan({ name }) {
   return (
     <KeywordTooltip title={gloss(name)}>
@@ -95,15 +111,31 @@ function KeywordSpan({ name }) {
           cursor: "help",
         }}
       >
-        {name}
+        {kwLabel(name)}
       </span>
     </KeywordTooltip>
   );
 }
 
 // Split a plain text run on keyword occurrences, wrapping each match in a
-// KeywordSpan and leaving the rest as text. Returns the original string when
-// tooltips are off or there's nothing to match.
+// KeywordSpan and leaving the rest as text. Matches both English keyword names
+// and their Chinese labels (中文卡面文本走后者). Returns the original string
+// when tooltips are off or there's nothing to match.
+// English names: longest first so multi-word keywords ("Earth Rite", "Last
+// Words") win over substrings; case-sensitive to avoid false positives.
+const KEYWORD_NAMES = Object.keys(keywords).sort((a, b) => b.length - a.length);
+const ZH_LABEL_NAMES = Object.keys(ZH_LABEL_TO_EN).sort(
+  (a, b) => b.length - a.length
+);
+const KEYWORD_RE = new RegExp(
+  "(\\b(?:" +
+    KEYWORD_NAMES.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") +
+    ")\\b|" +
+    ZH_LABEL_NAMES.map((k) => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") +
+    ")"
+);
+const keywordKeyFor = (matched) => ZH_LABEL_TO_EN[matched] || matched;
+
 function withKeywordTooltips(text, keyBase) {
   const re = new RegExp(KEYWORD_RE.source, "g");
   const out = [];
@@ -112,8 +144,10 @@ function withKeywordTooltips(text, keyBase) {
   let n = 0;
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(text.slice(last, m.index));
-    out.push(<KeywordSpan key={`${keyBase}-kw${n++}`} name={m[1]} />);
-    last = m.index + m[1].length;
+    out.push(
+      <KeywordSpan key={`${keyBase}-kw${n++}`} name={keywordKeyFor(m[0])} />
+    );
+    last = m.index + m[0].length;
   }
   if (out.length === 0) return text;
   if (last < text.length) out.push(text.slice(last));
@@ -151,14 +185,24 @@ const LEAD = [
 const TOKEN_BREAK = new RegExp("([.!?])\\s*(\\[(?:" + ABILITY_TOKENS + ")\\])", "gi");
 const LEAD_BREAK = new RegExp("([.!?])\\s*(" + LEAD + ")", "g");
 
+// 中文（官方简中卡面）断行：句号/叹号/问号之后紧跟《入场曲》等能力标记时换行。
+const ZH_ABILITY_MARKS =
+  "入场曲|谢幕曲|起动|进化时|超进化|必杀|喂食|骑乘|快速|横置|暴走";
+const ZH_TOKEN_BREAK = new RegExp(
+  "([。！？])\\s*(《(?:" + ZH_ABILITY_MARKS + ")》)",
+  "g"
+);
+
 // Turn the run-on effect string into one with explicit "\n" between abilities:
 // section separators ("----"), bracketed ability keywords starting a new
-// sentence, and plain-text ability lead-ins starting a new sentence.
+// sentence, plain-text ability lead-ins starting a new sentence, and the
+// Chinese 《能力》 markers following a sentence end.
 function withLineBreaks(text) {
   return text
     .replace(/\s*-{3,}\s*/g, "\n")
     .replace(TOKEN_BREAK, "$1\n$2")
     .replace(LEAD_BREAK, "$1\n$2")
+    .replace(ZH_TOKEN_BREAK, "$1\n$2")
     .replace(/[ \t]*\n[ \t]*/g, "\n")
     .replace(/\n{2,}/g, "\n")
     .replace(/^\n+|\n+$/g, "");

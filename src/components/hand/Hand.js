@@ -17,6 +17,7 @@ import { registerHand } from "../field/handDrag";
 import { triggerPlayedZoneReveal } from "../field/cardRevealBus";
 import { HandFx, useShuffleHandActive } from "../field/GameFx";
 import { primaryType } from "../../decks/cardDetails";
+import { loadSettings, subscribeSettings } from "../../settings/clientSettings";
 
 export default function Hand({
   constraintsRef,
@@ -35,6 +36,16 @@ export default function Hand({
   const automated = gameMode === "automated";
   const dispatch = useDispatch();
   const { sendAction } = useEngineSync();
+
+  // 手牌缩放设置（设置面板调整，localStorage 持久化）
+  const [handScale, setHandScale] = useState(() => loadSettings().handScale ?? 1);
+  useEffect(
+    () =>
+      subscribeSettings((next) => {
+        if (next?.handScale != null) setHandScale(next.handScale);
+      }),
+    [],
+  );
   // While the hand is being shuffled, hide the real cards (the riffle overlay
   // plays in their place) and bring them back when it finishes.
   const shuffling = useShuffleHandActive("player");
@@ -208,9 +219,9 @@ export default function Hand({
   const getAutomatedHandTitle = (index) => {
     const playMode = getPlayMode(index);
     const activate = canActivateHand(index);
-    if (playMode && activate) return "Click to play; right-click for Activate";
-    if (playMode) return "Click to play";
-    if (activate) return "Click to activate";
+    if (playMode && activate) return "点击打出；右键为起动";
+    if (playMode) return "点击打出";
+    if (activate) return "点击起动";
     return undefined;
   };
 
@@ -252,7 +263,7 @@ export default function Hand({
                   handleClose();
                 }}
               >
-                Quick Play
+                快速打出
               </MenuItem>
             )}
             {leaderActive &&
@@ -264,27 +275,27 @@ export default function Hand({
                     handleClose();
                   }}
                 >
-                  Play
+                  打出
                 </MenuItem>
               )}
             {canActivateHand(cardIndex) && (
               <MenuItem onClick={() => handleAutomatedActivateHand(cardIndex)}>
-                Activate
+                起动
               </MenuItem>
             )}
           </>
         ) : (
           <>
             {primaryType(name) !== "Spell" && (
-              <MenuItem onClick={handleCardToField}>Field</MenuItem>
+              <MenuItem onClick={handleCardToField}>场地</MenuItem>
             )}
             {primaryType(name) === "Spell" && (
-              <MenuItem onClick={handleCardToPlayedZone}>Play</MenuItem>
+              <MenuItem onClick={handleCardToPlayedZone}>打出</MenuItem>
             )}
-            <MenuItem onClick={handleCardToCemetery}>Cemetery</MenuItem>
-            <MenuItem onClick={handleCardToBanish}>Banish</MenuItem>
-            <MenuItem onClick={handleCardToTopOfDeck}>Top of Deck</MenuItem>
-            <MenuItem onClick={handleCardToBotOfDeck}>Bot of Deck</MenuItem>
+            <MenuItem onClick={handleCardToCemetery}>墓场</MenuItem>
+            <MenuItem onClick={handleCardToBanish}>消失</MenuItem>
+            <MenuItem onClick={handleCardToTopOfDeck}>牌堆顶</MenuItem>
+            <MenuItem onClick={handleCardToBotOfDeck}>牌堆底</MenuItem>
           </>
         )}
       </Menu>
@@ -303,8 +314,11 @@ export default function Hand({
           // column above it and shoving the whole board. A constant height keeps
           // the board (and every other div) fixed; the populated look is
           // unchanged. overflow stays visible so a hover-lifted card isn't clipped.
-          height: "161px",
           width: "50vw",
+          // 手牌缩放：以顶部中点为原点缩放整排卡片，容器高度同步放大避免被裁切
+          height: `${161 * handScale}px`,
+          transform: handScale !== 1 ? `scale(${handScale})` : undefined,
+          transformOrigin: "top center",
           alignItems: "start",
           // "safe center" keeps the hand centered when it fits, but falls back
           // to flex-start when the cards overflow. Plain "center" made the

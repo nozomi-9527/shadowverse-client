@@ -109,21 +109,21 @@ export default function FieldDropHints() {
   return createPortal(
     <div style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 99999 }}>
       {cem && drag.showCemetery && (
-        <div style={zoneStyle(cem, drag.cemetery, "Cemetery")}>
-          {!drag.cemetery && "Cemetery"}
+        <div style={zoneStyle(cem, drag.cemetery, "墓场")}>
+          {!drag.cemetery && "墓场"}
         </div>
       )}
       {played && drag.showPlayed && (
         <div style={zoneStyle(played, drag.played)} />
       )}
       {reveal && drag.showReveal && (
-        <div style={zoneStyle(reveal, drag.reveal, "Reveal", false)}>
-          {!drag.reveal && "Reveal"}
+        <div style={zoneStyle(reveal, drag.reveal, "展示区", false)}>
+          {!drag.reveal && "展示区"}
         </div>
       )}
       {evoDeck && drag.showEvoDeck && (
-        <div style={zoneStyle(evoDeck, drag.evoDeck, "Evolve Deck")}>
-          {!drag.evoDeck && "Evolve Deck"}
+        <div style={zoneStyle(evoDeck, drag.evoDeck, "进化卡组")}>
+          {!drag.evoDeck && "进化卡组"}
         </div>
       )}
       {hand && drag.showHand && <div style={zoneStyle(hand, drag.hand)} />}
@@ -132,9 +132,9 @@ export default function FieldDropHints() {
       )}
       {deck && drag.showDeck && (
         <>
-          <div style={deckHalfStyle(deck, "top", drag.deck === "top")}>Top</div>
+          <div style={deckHalfStyle(deck, "top", drag.deck === "top")}>顶</div>
           <div style={deckHalfStyle(deck, "bottom", drag.deck === "bottom")}>
-            Bottom
+            底
           </div>
         </>
       )}

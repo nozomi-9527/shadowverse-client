@@ -280,7 +280,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                 <ListItemIcon>
                   <img src={dragon} height={30} alt={dragon} />
                 </ListItemIcon>
-                <ListItemText primary={"Change Class"} />
+                <ListItemText primary={"更换职业"} />
               </ListItemButton>
             </ListItem>
           </List>
@@ -291,9 +291,9 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
             <ListItem key={"text"} disablePadding>
               <ListItemButton onClick={handleCardBackModalOpen}>
                 <ListItemIcon>
-                  <img src={defaultCardBack} height={30} alt={"cardback"} />
+                  <img src={defaultCardBack} height={30} alt={"卡背"} />
                 </ListItemIcon>
-                <ListItemText primary={"Change Cardback"} />
+                <ListItemText primary={"更换卡背"} />
               </ListItemButton>
             </ListItem>
           </List>
@@ -320,7 +320,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                 </ListItemIcon>
                 <ListItemText
                   primary={
-                    chatExpanded ? "Standard Log View" : "Expanded Log View"
+                    chatExpanded ? "标准日志视图" : "展开日志视图"
                   }
                 />
               </ListItemButton>
@@ -346,7 +346,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                 <ListItemIcon>
                   <ReplayIcon sx={{ color: "white" }} />
                 </ListItemIcon>
-                <ListItemText primary={"Rematch"} />
+                <ListItemText primary={"再来一局"} />
               </ListItemButton>
             </ListItem>
           </List>
@@ -360,7 +360,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                     <ListItemIcon>
                       <StyleIcon sx={{ color: "white" }} />
                     </ListItemIcon>
-                    <ListItemText primary={"Swap Deck"} />
+                    <ListItemText primary={"更换卡组"} />
                   </ListItemButton>
                 </ListItem>
               </List>
@@ -381,7 +381,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                     <ListItemIcon>
                       <FlagIcon sx={{ color: "white" }} />
                     </ListItemIcon>
-                    <ListItemText primary={"Concede"} />
+                    <ListItemText primary={"认输"} />
                   </ListItemButton>
                 </ListItem>
               </List>
@@ -395,7 +395,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                 <ListItemIcon>
                   <ExitToAppIcon sx={{ color: "white" }} />
                 </ListItemIcon>
-                <ListItemText primary={"Exit Game"} />
+                <ListItemText primary={"退出对局"} />
               </ListItemButton>
             </ListItem>
           </List>
@@ -424,42 +424,42 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
         {/* has not sent or received a rematch request */}
         {!acceptRematch && !reduxEnemyRematchStatus && (
           <DialogTitle id="responsive-dialog-title">
-            {"Rematch Request"}
+            {"再来一局请求"}
           </DialogTitle>
         )}
 
         {/* has sent a rematch request */}
         {acceptRematch && !reduxEnemyRematchStatus && (
           <DialogTitle id="responsive-dialog-title">
-            {"Sent Rematch Request"}
+            {"已发送再来一局请求"}
           </DialogTitle>
         )}
 
         {/* has received a rematch request */}
         {!acceptRematch && reduxEnemyRematchStatus && (
           <DialogTitle id="responsive-dialog-title">
-            {"Rematch Request Received"}
+            {"收到再来一局请求"}
           </DialogTitle>
         )}
         <DialogContent>
           {/* has not sent or received a rematch request */}
           {!acceptRematch && !reduxEnemyRematchStatus && (
             <DialogContentText>
-              Send a Rematch Request to your Opponent?
+              向对手发送再来一局请求？
             </DialogContentText>
           )}
 
           {/* has sent a rematch request */}
           {acceptRematch && !reduxEnemyRematchStatus && (
             <DialogContentText>
-              Waiting for Opponent to accept Rematch Request...
+              正在等待对手接受再来一局请求…
             </DialogContentText>
           )}
 
           {/* has received a rematch request */}
           {!acceptRematch && reduxEnemyRematchStatus && (
             <DialogContentText>
-              Opponent has asked for a Rematch
+              对手请求再来一局
             </DialogContentText>
           )}
 
@@ -488,29 +488,29 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
           {/* has not sent or received a rematch request */}
           {!acceptRematch && !reduxEnemyRematchStatus && (
             <Button autoFocus onClick={handleCloseRematchDialog}>
-              No
+              取消
             </Button>
           )}
           {!acceptRematch && !reduxEnemyRematchStatus && (
             <Button onClick={handleAcceptRematchUI} autoFocus>
-              Yes
+              确定
             </Button>
           )}
           {/* has sent a rematch request */}
           {acceptRematch && !reduxEnemyRematchStatus && (
             <Button onClick={handleDeclineRematchUI} autoFocus>
-              Cancel
+              取消
             </Button>
           )}
           {/* has received a rematch request */}
           {!acceptRematch && reduxEnemyRematchStatus && (
             <Button autoFocus onClick={handleCloseRematchDialog}>
-              No
+              取消
             </Button>
           )}
           {!acceptRematch && reduxEnemyRematchStatus && (
             <Button autoFocus onClick={handleAcceptRematchUI}>
-              Yes
+              确定
             </Button>
           )}
         </DialogActions>
@@ -526,14 +526,14 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
           <ModalHideUiRow />
           <div style={deckModalToolbar}>
             <span id="swap-deck-title" style={deckModalTitle}>
-              SWAP DECK
+              更换卡组
             </span>
-            <span style={deckModalCount}>{savedDecks.length} SAVED</span>
+            <span style={deckModalCount}>已保存 {savedDecks.length} 套</span>
             <Button
               onClick={handleSwapDeckClose}
               sx={{ ...ghostButtonSx, marginLeft: "auto" }}
             >
-              Close
+              关闭
             </Button>
           </div>
           <Card
@@ -554,7 +554,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                   padding: "2em 0",
                 }}
               >
-                No saved decks found.
+                未找到已保存的卡组。
               </div>
             ) : (
               savedDecks.map((d, i) => {
@@ -625,7 +625,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
                         lineHeight: 1.3,
                       }}
                     >
-                      {d.name || "Unnamed deck"}
+                      {d.name || "未命名卡组"}
                     </span>
                     <span
                       style={{
@@ -673,7 +673,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
       >
         <HideUiButton size="medium" />
         <IconButton
-          aria-label="open menu"
+          aria-label="打开菜单"
           onClick={handleDrawerOpen}
           sx={{
             color: "#eaf6ff",
@@ -691,16 +691,7 @@ export default function Selection({ setSelectedOption, setHovering, setPreviewDe
         >
           <MenuIcon sx={{ width: 30, height: 30 }} />
         </IconButton>
-        {gameMode === "automated" && leaderActive && legalActions.includes("END_MAIN") && (
-          <Button
-            variant="contained"
-            size="large"
-            onClick={() => sendAction({ type: "END_MAIN" })}
-            sx={{ fontSize: "1.05rem", px: 3, py: 1.25, fontWeight: 600 }}
-          >
-            End Turn
-          </Button>
-        )}
+        {/* 结束回合按钮已移到左下角手牌旁（EndTurnButton），此处不再重复渲染 */}
       </Stack>
       <Modal
         open={open}

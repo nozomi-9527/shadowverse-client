@@ -1,7 +1,8 @@
 import React from "react";
 import { artThumb, artImage, cardImageSrc, cardNoImage } from "../../decks/getCards";
 import { compareCardsByCost } from "../../decks/cardDetails";
-import { COLORS, FONT, displayName } from "./theme";
+import { COLORS, FONT } from "./theme";
+import { cardDisplayName } from "../../decks/zh";
 
 // Full-art deck grid: the look of Home's Preview modal (big card art with a
 // copy-count badge in the corner) laid out as a responsive grid rather than a
@@ -84,7 +85,7 @@ export default function DeckArtGrid({
         <div
           key={name}
           onClick={() => onInspect && onInspect(name)}
-          title={displayName(name)}
+          title={cardDisplayName(name)}
           style={{
             position: "relative",
             width: "100%",
